@@ -101,7 +101,7 @@ Auckland,ATP 250,2026/01/13,Hard,R32,3,Alejandro Tabilo,Camilo Ugo Carabelli,6-4
 Adelaide,ATP 250,2026/01/13,Hard,R32,3,Tomas Machac,James Duckworth,6-3 6-3,35,86,1360,694
 Adelaide,ATP 250,2026/01/13,Hard,R32,3,Quentin Halys,Jacob Fearnley,6-3 6-4,85,77,697,752
 Adelaide,ATP 250,2026/01/13,Hard,R32,3,Rinky Hijikata,Tristan Schoolkate,6-4 6-4,115,97,527,641
-Adelaide,ATP 250,2026/01/13,Hard,R32,3,Aleksandr Shevchenko,Damir Dzumhur,4-6 6-4 7-5,104,66,597,837
+Adelaide,ATP 250,2026/01/13,Hard,R32,3,Alexander Shevchenko,Damir Dzumhur,4-6 6-4 7-5,104,66,597,837
 Auckland,ATP 250,2026/01/13,Hard,R32,3,Nuno Borges,Tomas Martin Etcheverry,7-5 3-6 7-6(2),46,61,1070,895
 Adelaide,ATP 250,2026/01/13,Hard,R32,3,Aleksandar Vukic,Stefanos Tsitsipas,7-6(3) 7-6(5),87,33,693,1455
 Adelaide,ATP 250,2026/01/13,Hard,R32,3,Marton Fucsovics,Ethan Quinn,6-4 6-4,55,78,949,733
@@ -120,12 +120,12 @@ Adelaide,ATP 250,2026/01/14,Hard,R16,3,Jaume Munar,Francisco Cerundolo,3-6 7-5 6
 Adelaide,ATP 250,2026/01/14,Hard,R16,3,Ugo Humbert,Tallon Griekspoor,6-4 6-1,36,25,1355,1565
 Adelaide,ATP 250,2026/01/14,Hard,R16,3,Valentin Vacherot,Thanasi Kokkinakis,W/O,32,670,1469,50
 Adelaide,ATP 250,2026/01/14,Hard,R16,3,Tomas Machac,Quentin Halys,6-4 6-2,35,85,1360,697
-Adelaide,ATP 250,2026/01/14,Hard,R16,3,Aleksandr Shevchenko,Marton Fucsovics,6-3 7-6(6),104,55,597,949
+Adelaide,ATP 250,2026/01/14,Hard,R16,3,Alexander Shevchenko,Marton Fucsovics,6-3 7-6(6),104,55,597,949
 Adelaide,ATP 250,2026/01/14,Hard,R16,3,Aleksandar Vukic,Andrea Vavassori,6-2 7-6(5),87,336,693,147
 Auckland,ATP 250,2026/01/15,Hard,QF,3,Marcos Giron,Luciano Darderi,1-6 7-5 6-4,60,24,895,1579
 Adelaide,ATP 250,2026/01/15,Hard,QF,3,Tomas Machac,Jaume Munar,6-4 6-4,35,38,1360,1295
 Adelaide,ATP 250,2026/01/15,Hard,QF,3,Tommy Paul,Aleksandar Vukic,6-3 6-2,21,87,2000,693
-Adelaide,ATP 250,2026/01/15,Hard,QF,3,Ugo Humbert,Aleksandr Shevchenko,6-0 6-3,36,104,1355,597
+Adelaide,ATP 250,2026/01/15,Hard,QF,3,Ugo Humbert,Alexander Shevchenko,6-0 6-3,36,104,1355,597
 Adelaide,ATP 250,2026/01/15,Hard,QF,3,Alejandro Davidovich Fokina,Valentin Vacherot,7-6(4) 6-2,15,32,2585,1469
 Auckland,ATP 250,2026/01/16,Hard,QF,3,Sebastian Baez,Ben Shelton,7-5 6-3,39,8,1250,3960
 Auckland,ATP 250,2026/01/16,Hard,QF,3,Jakub Mensik,Giovanni Mpetshi Perricard,6-4 6-2,18,63,2125,865
@@ -158,7 +158,7 @@ Australian Open,Grand Slam,2026/01/19,Hard,R128,5,Daniil Medvedev,Jesper De Jong
 Australian Open,Grand Slam,2026/01/19,Hard,R128,5,Tommy Paul,Aleksandar Kovacevic,6-4 6-3 6-3,20,56,2050,964
 Australian Open,Grand Slam,2026/01/19,Hard,R128,5,Hamad Medjedovic,Mariano Navone,6-2 6-7(3) 6-4 6-2,90,74,681,760
 Australian Open,Grand Slam,2026/01/19,Hard,R128,5,Reilly Opelka,Nicolai Budkov Kjaer,6-4 6-3 6-4,63,135,873,446
-Australian Open,Grand Slam,2026/01/19,Hard,R128,5,Aleksandr Shevchenko,Elias Ymer,3-6 7-5 6-4 6-1,97,175,650,337
+Australian Open,Grand Slam,2026/01/19,Hard,R128,5,Alexander Shevchenko,Elias Ymer,3-6 7-5 6-4 6-1,97,175,650,337
 Australian Open,Grand Slam,2026/01/19,Hard,R128,5,Alex De Minaur,Mackenzie Mcdonald,6-2 6-2 6-3,6,113,4080,546
 Australian Open,Grand Slam,2026/01/19,Hard,R128,5,Andrey Rublev,Matteo Arnaldi,6-4 6-2 6-3,15,65,2600,858
 Australian Open,Grand Slam,2026/01/19,Hard,R128,5,Alejandro Davidovich Fokina,Filip Misolic,6-2 6-3 6-3,14,84,2635,725
@@ -209,7 +209,7 @@ Australian Open,Grand Slam,2026/01/21,Hard,R64,5,Tomas Martin Etcheverry,Arthur 
 Australian Open,Grand Slam,2026/01/21,Hard,R64,5,Carlos Alcaraz,Yannick Hanfmann,7-6(4) 6-4 6-3,1,102,12050,611
 Australian Open,Grand Slam,2026/01/21,Hard,R64,5,Alexander Bublik,Marton Fucsovics,7-5 6-4 7-5,10,54,3065,967
 Australian Open,Grand Slam,2026/01/21,Hard,R64,5,Alejandro Davidovich Fokina,Reilly Opelka,6-3 7-6(3) 5-7 4-6 6-4,14,63,2635,873
-Australian Open,Grand Slam,2026/01/21,Hard,R64,5,Learner Tien,Aleksandr Shevchenko,6-2 5-7 6-1 6-0,29,97,1540,650
+Australian Open,Grand Slam,2026/01/21,Hard,R64,5,Learner Tien,Alexander Shevchenko,6-2 5-7 6-1 6-0,29,97,1540,650
 Australian Open,Grand Slam,2026/01/21,Hard,R64,5,Corentin Moutet,Michael Zheng,3-6 6-1 6-3 2-0 RET,37,174,1383,337
 Australian Open,Grand Slam,2026/01/21,Hard,R64,5,Nuno Borges,Jordan Thompson,6-7(9) 6-3 6-2 6-4,46,111,1070,548
 Australian Open,Grand Slam,2026/01/21,Hard,R64,5,Alexander Zverev,Alexandre Muller,6-3 4-6 6-3 6-4,3,52,5105,980
@@ -240,8 +240,8 @@ Australian Open,Grand Slam,2026/01/23,Hard,R32,5,Alexander Zverev,Cameron Norrie
 Australian Open,Grand Slam,2026/01/23,Hard,R32,5,Alex De Minaur,Frances Tiafoe,6-3 6-4 7-5,6,34,4080,1500
 Australian Open,Grand Slam,2026/01/23,Hard,R32,5,Francisco Cerundolo,Andrey Rublev,6-3 7-6(4) 6-3,21,15,2035,2600
 Australian Open,Grand Slam,2026/01/23,Hard,R32,5,Alexander Bublik,Tomas Martin Etcheverry,7-6(4) 7-6(5) 6-4,10,62,3065,895
-Australian Open,Grand Slam,2026/01/24,Hard,R32,5,Luciano Darderi,Karen Khachanov,7-6(5) 3-6 6-3 6-4,25,18,1599,2320
-Australian Open,Grand Slam,2026/01/24,Hard,R32,5,Lorenzo Musetti,Tomas Machac,5-7 6-4 6-2 5-7 6-2,5,24,4105,1610
+Australian Open,Grand Slam,2026/01/23,Hard,R32,5,Luciano Darderi,Karen Khachanov,7-6(5) 3-6 6-3 6-4,25,18,1599,2320
+Australian Open,Grand Slam,2026/01/23,Hard,R32,5,Lorenzo Musetti,Tomas Machac,5-7 6-4 6-2 5-7 6-2,5,24,4105,1610
 Australian Open,Grand Slam,2026/01/24,Hard,R32,5,Jannik Sinner,Eliot Spizzirri,4-6 6-3 6-4 6-4,2,85,11500,725
 Australian Open,Grand Slam,2026/01/24,Hard,R32,5,Ben Shelton,Valentin Vacherot,6-4 6-4 7-6(5),7,31,4000,1519
 Australian Open,Grand Slam,2026/01/24,Hard,R32,5,Taylor Fritz,Stan Wawrinka,7-6(5) 2-6 6-4 6-4,9,139,3840,437
@@ -254,7 +254,7 @@ Australian Open,Grand Slam,2026/01/25,Hard,R16,5,Alex De Minaur,Alexander Bublik
 Australian Open,Grand Slam,2026/01/25,Hard,R16,5,Learner Tien,Daniil Medvedev,6-4 6-0 6-3,29,12,1540,2910
 Australian Open,Grand Slam,2026/01/26,Hard,R16,5,Lorenzo Musetti,Taylor Fritz,6-2 7-5 6-4,5,9,4105,3840
 Australian Open,Grand Slam,2026/01/26,Hard,R16,5,Jannik Sinner,Luciano Darderi,6-1 6-3 7-6(2),2,25,11500,1599
-Australian Open,Grand Slam,2026/01/28,Hard,R16,5,Novak Djokovic,Jakub Mensik,W/O,4,17,4780,2345
+Australian Open,Grand Slam,2026/01/26,Hard,R16,5,Novak Djokovic,Jakub Mensik,W/O,4,17,4780,2345
 Australian Open,Grand Slam,2026/01/26,Hard,R16,5,Ben Shelton,Casper Ruud,3-6 6-4 6-3 6-4,7,13,4000,2795
 Australian Open,Grand Slam,2026/01/27,Hard,QF,5,Alexander Zverev,Learner Tien,6-3 6-7(5) 6-1 7-6(3),3,29,5105,1540
 Australian Open,Grand Slam,2026/01/27,Hard,QF,5,Carlos Alcaraz,Alex De Minaur,7-5 6-2 6-1,1,6,12050,4080
@@ -283,96 +283,96 @@ Montpellier,ATP 250,2026/02/05,Hard,R16,3,Luca Nardi,Flavio Cobolli,6-2 6-3,106,
 Montpellier,ATP 250,2026/02/05,Hard,R16,3,Tallon Griekspoor,Pablo Carreno Busta,6-4 6-4,29,100,1565,616
 Montpellier,ATP 250,2026/02/05,Hard,R16,3,Titouan Droguet,Aleksandar Kovacevic,4-6 7-6(5) 6-4,150,83,403,709
 Montpellier,ATP 250,2026/02/05,Hard,R16,3,Arthur Fils,Ugo Blanchet,7-6(4) 7-5,42,174,1110,343
-Montpellier,ATP 250,2026/02/07,Hard,QF,3,Titouan Droguet,Tallon Griekspoor,7-6(5) 7-6(1),150,29,403,1565
-Montpellier,ATP 250,2026/02/07,Hard,QF,3,Felix Auger Aliassime,Arthur Fils,6-4 6-2,8,42,3725,1110
-Montpellier,ATP 250,2026/02/07,Hard,QF,3,Martin Damm,Luca Nardi,6-3 7-6(8),160,106,373,571
-Montpellier,ATP 250,2026/02/07,Hard,QF,3,Adrian Mannarino,Arthur Gea,5-7 6-4 6-4,70,168,810,353
-Montpellier,ATP 250,2026/02/08,Hard,SF,3,Felix Auger Aliassime,Titouan Droguet,6-4 6-7(5) 6-1,8,150,3725,403
-Montpellier,ATP 250,2026/02/08,Hard,SF,3,Adrian Mannarino,Martin Damm,1-6 6-3 6-4,70,160,810,373
+Montpellier,ATP 250,2026/02/06,Hard,QF,3,Titouan Droguet,Tallon Griekspoor,7-6(5) 7-6(1),150,29,403,1565
+Montpellier,ATP 250,2026/02/06,Hard,QF,3,Felix Auger Aliassime,Arthur Fils,6-4 6-2,8,42,3725,1110
+Montpellier,ATP 250,2026/02/06,Hard,QF,3,Martin Damm,Luca Nardi,6-3 7-6(8),160,106,373,571
+Montpellier,ATP 250,2026/02/06,Hard,QF,3,Adrian Mannarino,Arthur Gea,5-7 6-4 6-4,70,168,810,353
+Montpellier,ATP 250,2026/02/07,Hard,SF,3,Felix Auger Aliassime,Titouan Droguet,6-4 6-7(5) 6-1,8,150,3725,403
+Montpellier,ATP 250,2026/02/07,Hard,SF,3,Adrian Mannarino,Martin Damm,1-6 6-3 6-4,70,160,810,373
 Montpellier,ATP 250,2026/02/08,Hard,F,3,Felix Auger Aliassime,Adrian Mannarino,6-3 7-6(4),8,70,3725,810
 Davis Cup Wg1 Po: Chn Vs Por,D,2026/02/06,Hard,RR,3,Henrique Rocha,Yunchaokete Bu,6-4 6-4,157,139,379,449
 Davis Cup Wg1 Po: Chn Vs Por,D,2026/02/06,Hard,RR,3,Yibing Wu,Nuno Borges,6-1 7-6(3),144,45,427,1070
-Davis Cup Wg1 Po: Chn Vs Por,D,2026/02/06,Hard,RR,3,Zhizhen Zhang,Nuno Borges,7-5 6-4,367,45,130,1070
+Davis Cup Wg1 Po: Chn Vs Por,D,2026/02/07,Hard,RR,3,Zhizhen Zhang,Nuno Borges,7-5 6-4,367,45,130,1070
 Davis Cup Qls R1: Nor Vs Gbr,D,2026/02/05,Hard,RR,3,Cameron Norrie,Nicolai Budkov Kjaer,6-4 6-4,26,133,1643,476
 Davis Cup Qls R1: Nor Vs Gbr,D,2026/02/05,Hard,RR,3,Jack Draper,Viktor Durasovic,6-2 6-2,13,313,2790,164
 Davis Cup Qls R1: Nor Vs Gbr,D,2026/02/06,Hard,RR,3,Jacob Fearnley,Nicolai Budkov Kjaer,3-6 6-3 [10-7],90,133,668,476
 Davis Cup Qls R1: Can Vs Bra,D,2026/02/06,Hard,RR,3,Gustavo Heide,Gabriel Diallo,7-6(4) 3-6 7-6(3),253,39,215,1175
 Davis Cup Qls R1: Can Vs Bra,D,2026/02/06,Hard,RR,3,Liam Draxl,Joao Lucas Reis Da Silva,6-3 6-3,146,207,422,291
-Davis Cup Qls R1: Can Vs Bra,D,2026/02/06,Hard,RR,3,Liam Draxl,Gustavo Heide,6-3 6-4,146,253,422,215
-Davis Cup Qls R1: Can Vs Bra,D,2026/02/06,Hard,RR,3,Gabriel Diallo,Matheus Pucinelli De Almeida,3-6 6-1 7-6(4),39,292,1175,180
+Davis Cup Qls R1: Can Vs Bra,D,2026/02/07,Hard,RR,3,Liam Draxl,Gustavo Heide,6-3 6-4,146,253,422,215
+Davis Cup Qls R1: Can Vs Bra,D,2026/02/07,Hard,RR,3,Gabriel Diallo,Matheus Pucinelli De Almeida,3-6 6-1 7-6(4),39,292,1175,180
 Davis Cup Qls R1: Chi Vs Srb,D,2026/02/06,Clay,RR,3,Alejandro Tabilo,Ognjen Milic,6-7(3) 6-2 6-4,73,462,774,95
 Davis Cup Qls R1: Chi Vs Srb,D,2026/02/06,Clay,RR,3,Tomas Barrios Vera,Dusan Lajovic,7-5 7-6(7),112,123,546,503
-Davis Cup Qls R1: Chi Vs Srb,D,2026/02/06,Clay,RR,3,Matias Soto,Branko Djuric,6-7(2) 7-6(4) [10-7],323,489,157,87
+Davis Cup Qls R1: Chi Vs Srb,D,2026/02/07,Clay,RR,3,Matias Soto,Branko Djuric,6-7(2) 7-6(4) [10-7],323,489,157,87
 Davis Cup Wg1 Po: Par Vs Rou,D,2026/02/06,Clay,RR,3,Adolfo Daniel Vallejo,Gabriel Ghetu,6-1 6-4,104,714,580,45
 Davis Cup Wg1 Po: Par Vs Rou,D,2026/02/06,Clay,RR,3,Radu David Turcanu,Alex Santino Nuñez Vera,6-1 3-6 7-6(2),667,1800,51,2
-Davis Cup Wg1 Po: Par Vs Rou,D,2026/02/06,Clay,RR,3,Adolfo Daniel Vallejo,Stefan Palosi,6-1 6-2,104,445,580,104
+Davis Cup Wg1 Po: Par Vs Rou,D,2026/02/07,Clay,RR,3,Adolfo Daniel Vallejo,Stefan Palosi,6-1 6-2,104,445,580,104
 Davis Cup Qls R1: Cro Vs Den,D,2026/02/06,Hard,RR,3,Elmer Moller,Matej Dodig,6-4 7-6(3),120,235,509,244
 Davis Cup Qls R1: Cro Vs Den,D,2026/02/06,Hard,RR,3,Dino Prizmic,August Holmgren,5-7 6-0 6-2,121,199,507,303
-Davis Cup Qls R1: Cro Vs Den,D,2026/02/06,Hard,RR,3,Dino Prizmic,Elmer Moller,7-6(5) 7-6(2),121,120,507,509
+Davis Cup Qls R1: Cro Vs Den,D,2026/02/07,Hard,RR,3,Dino Prizmic,Elmer Moller,7-6(5) 7-6(2),121,120,507,509
 Davis Cup Qls R1: Ger Vs Per,D,2026/02/06,Hard,RR,3,Yannick Hanfmann,Gonzalo Bueno,6-4 6-4,93,217,653,265
 Davis Cup Qls R1: Ger Vs Per,D,2026/02/06,Hard,RR,3,Jan Lennard Struff,Juan Pablo Varillas,6-4 6-2,84,284,706,184
-Davis Cup Qls R1: Ger Vs Per,D,2026/02/06,Hard,RR,3,Justin Engel,Gonzalo Bueno,6-3 6-7(4) [10-6],196,217,309,265
+Davis Cup Qls R1: Ger Vs Per,D,2026/02/07,Hard,RR,3,Justin Engel,Gonzalo Bueno,6-3 6-7(4) [10-6],196,217,309,265
 Davis Cup Wg1 Po: Slo Vs Tur,D,2026/02/06,Clay,RR,3,Yanki Erel,Bor Artnak,7-6(2) 6-1,436,467,107,94
 Davis Cup Wg1 Po: Slo Vs Tur,D,2026/02/06,Clay,RR,3,Mert Alkaya,Sebastian Dominko,7-5 7-6(4),376,1069,126,13
-Davis Cup Wg1 Po: Slo Vs Tur,D,2026/02/06,Clay,RR,3,Filip Jeff Planinsek,Kaan Isik Kosaner,6-7(4) 6-1 [10-4],578,,65,
+Davis Cup Wg1 Po: Slo Vs Tur,D,2026/02/07,Clay,RR,3,Filip Jeff Planinsek,Kaan Isik Kosaner,6-7(4) 6-1 [10-4],578,,65,
 Davis Cup Wg1 Po: Sui Vs Tun,D,2026/02/06,Hard,RR,3,Leandro Riedi,Alaa Trifi,6-1 6-0,171,1171,348,10
 Davis Cup Wg1 Po: Sui Vs Tun,D,2026/02/06,Hard,RR,3,Jerome Kym,Moez Echargui,7-6(2) 6-4,192,142,315,434
-Davis Cup Wg1 Po: Sui Vs Tun,D,2026/02/06,Hard,RR,3,Mika Brunold,Aziz Ouakaa,6-2 6-2,453,621,98,58
+Davis Cup Wg1 Po: Sui Vs Tun,D,2026/02/07,Hard,RR,3,Mika Brunold,Aziz Ouakaa,6-2 6-2,453,621,98,58
 Davis Cup Wg1 Po: Isr Vs Ltu,D,2026/02/06,Hard,RR,3,Vilius Gaubas,Ofek Shimanov,6-0 6-4,126,1210,495,8
 Davis Cup Wg1 Po: Isr Vs Ltu,D,2026/02/06,Hard,RR,3,Edas Butvilas,Amit Vales,7-6(3) 6-0,248,876,223,26
-Davis Cup Wg1 Po: Isr Vs Ltu,D,2026/02/06,Hard,RR,3,Vilius Gaubas,Amit Vales,6-1 3-6 6-2,126,876,495,26
+Davis Cup Wg1 Po: Isr Vs Ltu,D,2026/02/07,Hard,RR,3,Vilius Gaubas,Amit Vales,6-1 3-6 6-2,126,876,495,26
 Davis Cup Wg1 Po: Kaz Vs Mon,D,2026/02/06,Hard,RR,3,Alexander Bublik,Hugo Nys,6-0 6-3,10,,3235,
-Davis Cup Wg1 Po: Kaz Vs Mon,D,2026/02/06,Hard,RR,3,Valentin Vacherot,Aleksandr Shevchenko,6-0 6-3,27,87,1611,690
-Davis Cup Wg1 Po: Kaz Vs Mon,D,2026/02/06,Hard,RR,3,Valentin Vacherot,Alexander Bublik,7-6(4) 7-6(7),27,10,1611,3235
+Davis Cup Wg1 Po: Kaz Vs Mon,D,2026/02/06,Hard,RR,3,Valentin Vacherot,Alexander Shevchenko,6-0 6-3,27,87,1611,690
+Davis Cup Wg1 Po: Kaz Vs Mon,D,2026/02/07,Hard,RR,3,Valentin Vacherot,Alexander Bublik,7-6(4) 7-6(7),27,10,1611,3235
 Davis Cup Qls R1: Jpn Vs Aut,D,2026/02/06,Hard,RR,3,Jurij Rodionov,Shintaro Mochizuki,6-4 7-5,170,108,350,551
 Davis Cup Qls R1: Jpn Vs Aut,D,2026/02/06,Hard,RR,3,Yosuke Watanuki,Sebastian Ofner,6-3 6-4,166,135,356,471
-Davis Cup Qls R1: Jpn Vs Aut,D,2026/02/06,Hard,RR,3,Lukas Neumayer,Shintaro Mochizuki,6-3 6-3,223,108,255,551
-Davis Cup Qls R1: Jpn Vs Aut,D,2026/02/06,Hard,RR,3,Jurij Rodionov,Yoshihito Nishioka,5-7 6-1 6-0,170,131,350,486
-Davis Cup Qls R1: Ecu Vs Aus,D,2026/02/06,Clay,RR,3,Andres Andrade,James Duckworth,3-6 6-3 7-5,257,86,211,694
-Davis Cup Qls R1: Ecu Vs Aus,D,2026/02/06,Clay,RR,3,Alvaro Guillen Meza,Rinky Hijikata,6-4 1-6 6-4,201,103,298,584
-Davis Cup Qls R1: Ecu Vs Aus,D,2026/02/06,Clay,,3,Jason Kubler,Emilio Camacho,6-4 6-2,179,,339,
-Davis Cup Wg1 Po: Gre Vs Mex,D,2026/02/06,Hard,RR,3,Rodrigo Pacheco Mendez,Stefanos Sakellaridis,6-2 4-6 6-3,222,275,256,193
-Davis Cup Wg1 Po: Gre Vs Mex,D,2026/02/06,Hard,RR,3,Stefanos Tsitsipas,Alan Magadan,6-3 7-6(1),33,818,1495,32
-Davis Cup Wg1 Po: Gre Vs Mex,D,2026/02/06,Hard,RR,3,Stefanos Tsitsipas,Rodrigo Pacheco Mendez,6-1 7-5,33,222,1495,256
-Davis Cup Qls R1: Hun Vs Usa,D,2026/02/06,Clay,RR,3,Ethan Quinn,Fabian Marozsan,3-6 6-3 7-6(11),68,46,820,1065
-Davis Cup Qls R1: Hun Vs Usa,D,2026/02/06,Clay,RR,3,Tommy Paul,Zsombor Piros,7-6(3) 6-3,22,176,1850,341
-Davis Cup Qls R1: Hun Vs Usa,D,2026/02/06,Clay,RR,3,Emilio Nava,Matyas Fuele,6-2 6-3,82,781,710,35
-Davis Cup Qls R1: Bul Vs Bel,D,2026/02/06,Clay,RR,3,Alexander Blockx,Iliyan Radulov,6-7(3) 6-3 6-3,105,663,579,51
-Davis Cup Qls R1: Bul Vs Bel,D,2026/02/06,Clay,RR,3,Raphael Collignon,Alexander Vasilev,6-3 6-3,72,1025,777,15
-Davis Cup Qls R1: Bul Vs Bel,D,2026/02/06,Clay,RR,3,Raphael Collignon,Ivan Ivanov,6-2 6-2,72,780,777,35
-Davis Cup Wg1 Po: Lux Vs Ukr,D,2026/02/06,Hard,RR,3,Alex Knaff,Vladyslav Orlov,7-6(2) 6-2,687,499,48,84
-Davis Cup Wg1 Po: Lux Vs Ukr,D,2026/02/06,Hard,RR,3,Chris Rodesch,Oleksii Krutykh,6-3 6-1,138,569,456,67
-Davis Cup Wg1 Po: Lux Vs Ukr,D,2026/02/06,Hard,RR,3,Oleksandr Ovcharenko,Raphael Calzi,6-4 6-4,498,,84,
+Davis Cup Qls R1: Jpn Vs Aut,D,2026/02/07,Hard,RR,3,Lukas Neumayer,Shintaro Mochizuki,6-3 6-3,223,108,255,551
+Davis Cup Qls R1: Jpn Vs Aut,D,2026/02/07,Hard,RR,3,Jurij Rodionov,Yoshihito Nishioka,5-7 6-1 6-0,170,131,350,486
+Davis Cup Qls R1: Ecu Vs Aus,D,2026/02/07,Clay,RR,3,Andres Andrade,James Duckworth,3-6 6-3 7-5,257,86,211,694
+Davis Cup Qls R1: Ecu Vs Aus,D,2026/02/07,Clay,RR,3,Alvaro Guillen Meza,Rinky Hijikata,6-4 1-6 6-4,201,103,298,584
+Davis Cup Qls R1: Ecu Vs Aus,D,2026/02/08,Clay,RR,3,Jason Kubler,Emilio Camacho,6-4 6-2,179,,339,
+Davis Cup Wg1 Po: Gre Vs Mex,D,2026/02/07,Hard,RR,3,Rodrigo Pacheco Mendez,Stefanos Sakellaridis,6-2 4-6 6-3,222,275,256,193
+Davis Cup Wg1 Po: Gre Vs Mex,D,2026/02/07,Hard,RR,3,Stefanos Tsitsipas,Alan Magadan,6-3 7-6(1),33,818,1495,32
+Davis Cup Wg1 Po: Gre Vs Mex,D,2026/02/08,Hard,RR,3,Stefanos Tsitsipas,Rodrigo Pacheco Mendez,6-1 7-5,33,222,1495,256
+Davis Cup Qls R1: Hun Vs Usa,D,2026/02/07,Clay,RR,3,Ethan Quinn,Fabian Marozsan,3-6 6-3 7-6(11),68,46,820,1065
+Davis Cup Qls R1: Hun Vs Usa,D,2026/02/07,Clay,RR,3,Tommy Paul,Zsombor Piros,7-6(3) 6-3,22,176,1850,341
+Davis Cup Qls R1: Hun Vs Usa,D,2026/02/08,Clay,RR,3,Emilio Nava,Matyas Fuele,6-2 6-3,82,781,710,35
+Davis Cup Qls R1: Bul Vs Bel,D,2026/02/07,Clay,RR,3,Alexander Blockx,Iliyan Radulov,6-7(3) 6-3 6-3,105,663,579,51
+Davis Cup Qls R1: Bul Vs Bel,D,2026/02/07,Clay,RR,3,Raphael Collignon,Alexander Vasilev,6-3 6-3,72,1025,777,15
+Davis Cup Qls R1: Bul Vs Bel,D,2026/02/08,Clay,RR,3,Raphael Collignon,Ivan Ivanov,6-2 6-2,72,780,777,35
+Davis Cup Wg1 Po: Lux Vs Ukr,D,2026/02/07,Hard,RR,3,Alex Knaff,Vladyslav Orlov,7-6(2) 6-2,687,499,48,84
+Davis Cup Wg1 Po: Lux Vs Ukr,D,2026/02/07,Hard,RR,3,Chris Rodesch,Oleksii Krutykh,6-3 6-1,138,569,456,67
+Davis Cup Wg1 Po: Lux Vs Ukr,D,2026/02/08,Hard,RR,3,Oleksandr Ovcharenko,Raphael Calzi,6-4 6-4,498,,84,
 Davis Cup Qls R1: Cze Vs Swe,D,2026/02/06,Hard,RR,3,Dalibor Svrcina,Olle Wallin,6-1 6-3,96,408,643,116
 Davis Cup Qls R1: Cze Vs Swe,D,2026/02/06,Hard,RR,3,Jiri Lehecka,Dragos Nicolae Madaras,6-3 6-4,21,576,1900,65
-Davis Cup Qls R1: Cze Vs Swe,D,2026/02/06,Hard,RR,3,Olle Wallin,Maxim Mrva,6-4 7-6(1),408,324,116,156
-Davis Cup Qls R1: Ind Vs Ned,D,2026/02/06,Hard,RR,3,Dhakshineswar Suresh,Jesper De Jong,6-4 7-5,465,88,94,673
-Davis Cup Qls R1: Ind Vs Ned,D,2026/02/06,Hard,RR,3,Guy Den Ouden,Sumit Nagal,6-0 4-6 6-3,162,281,371,186
-Davis Cup Qls R1: Ind Vs Ned,D,2026/02/06,Hard,RR,3,Dhakshineswar Suresh,Guy Den Ouden,6-4 7-6(4),465,162,94,371
-Davis Cup Qls R1: Ind Vs Ned,D,2026/02/06,Hard,RR,3,Jesper De Jong,Sumit Nagal,5-7 6-1 6-4,88,281,673,186
+Davis Cup Qls R1: Cze Vs Swe,D,2026/02/07,Hard,RR,3,Olle Wallin,Maxim Mrva,6-4 7-6(1),408,324,116,156
+Davis Cup Qls R1: Ind Vs Ned,D,2026/02/07,Hard,RR,3,Dhakshineswar Suresh,Jesper De Jong,6-4 7-5,465,88,94,673
+Davis Cup Qls R1: Ind Vs Ned,D,2026/02/07,Hard,RR,3,Guy Den Ouden,Sumit Nagal,6-0 4-6 6-3,162,281,371,186
+Davis Cup Qls R1: Ind Vs Ned,D,2026/02/08,Hard,RR,3,Dhakshineswar Suresh,Guy Den Ouden,6-4 7-6(4),465,162,94,371
+Davis Cup Qls R1: Ind Vs Ned,D,2026/02/08,Hard,RR,3,Jesper De Jong,Sumit Nagal,5-7 6-1 6-4,88,281,673,186
 Davis Cup Qls R1: Fra Vs Svk,D,2026/02/06,Hard,RR,3,Alex Molcan,Alexandre Muller,6-4 6-4,200,49,302,1020
-Davis Cup Qls R1: Fra Vs Svk,D,2026/02/06,Hard,RR,3,Arthur Rinderknech,Norbert Gombos,7-6(1) 7-6(6),31,300,1542,175
+Davis Cup Qls R1: Fra Vs Svk,D,2026/02/07,Hard,RR,3,Arthur Rinderknech,Norbert Gombos,7-6(1) 7-6(6),31,300,1542,175
 Davis Cup Qls R1: Fra Vs Svk,D,2026/02/06,Hard,RR,3,Arthur Rinderknech,Alex Molcan,7-5 7-6(6),31,200,1542,302
-Davis Cup Wg1 Po: Mar Vs Col,D,2026/02/06,Clay,RR,3,Nicolas Mejia,Taha Baadi,6-3 6-2,177,582,341,65
-Davis Cup Wg1 Po: Mar Vs Col,D,2026/02/06,Clay,RR,3,Reda Bennani,Adria Soriano Barrera,7-6(4) 7-5,556,390,69,120
-Davis Cup Wg1 Po: Mar Vs Col,D,2026/02/06,Clay,RR,3,Nicolas Mejia,Reda Bennani,6-1 4-6 6-2,177,556,341,69
-Davis Cup Wg1 Po: Egy Vs Pol,D,2026/02/06,Clay,RR,3,Maks Kasnikowski,Michael Bassem Sobhy,6-1 7-6(7),416,690,113,48
-Davis Cup Wg1 Po: Egy Vs Pol,D,2026/02/06,Clay,RR,3,Karol Filar,Fares Zakaria,6-2 6-0,624,530,57,76
-Davis Cup Wg1 Po: Egy Vs Pol,D,2026/02/06,Clay,RR,3,Filip Pieczonka,Karim Ibrahim,7-5 6-2,1066,1045,13,15
-Davis Cup Wg1 Po: Fin Vs Hkg,D,2026/02/06,Hard,RR,3,Coleman Wong,Eero Vasa,6-4 6-2,136,476,466,91
-Davis Cup Wg1 Po: Fin Vs Hkg,D,2026/02/06,Hard,RR,3,Otto Virtanen,Siu Chi Nicholas Cheng,6-0 6-1,116,262,513,205
-Davis Cup Wg1 Po: Fin Vs Hkg,D,2026/02/06,Hard,RR,3,Otto Virtanen,Coleman Wong,7-5 6-2,116,136,513,466
+Davis Cup Wg1 Po: Mar Vs Col,D,2026/02/07,Clay,RR,3,Nicolas Mejia,Taha Baadi,6-3 6-2,177,582,341,65
+Davis Cup Wg1 Po: Mar Vs Col,D,2026/02/07,Clay,RR,3,Reda Bennani,Adria Soriano Barrera,7-6(4) 7-5,556,390,69,120
+Davis Cup Wg1 Po: Mar Vs Col,D,2026/02/08,Clay,RR,3,Nicolas Mejia,Reda Bennani,6-1 4-6 6-2,177,556,341,69
+Davis Cup Wg1 Po: Egy Vs Pol,D,2026/02/07,Clay,RR,3,Maks Kasnikowski,Michael Bassem Sobhy,6-1 7-6(7),416,690,113,48
+Davis Cup Wg1 Po: Egy Vs Pol,D,2026/02/07,Clay,RR,3,Karol Filar,Fares Zakaria,6-2 6-0,624,530,57,76
+Davis Cup Wg1 Po: Egy Vs Pol,D,2026/02/08,Clay,RR,3,Filip Pieczonka,Karim Ibrahim,7-5 6-2,1066,1045,13,15
+Davis Cup Wg1 Po: Fin Vs Hkg,D,2026/02/07,Hard,RR,3,Coleman Wong,Eero Vasa,6-4 6-2,136,476,466,91
+Davis Cup Wg1 Po: Fin Vs Hkg,D,2026/02/07,Hard,RR,3,Otto Virtanen,Siu Chi Nicholas Cheng,6-0 6-1,116,262,513,205
+Davis Cup Wg1 Po: Fin Vs Hkg,D,2026/02/08,Hard,RR,3,Otto Virtanen,Coleman Wong,7-5 6-2,116,136,513,466
 Davis Cup Qls R1: Kor Vs Arg,D,2026/02/06,Hard,RR,3,Soonwoo Kwon,Marco Trungelliti,7-6(6) 6-2,343,134,142,472
 Davis Cup Qls R1: Kor Vs Arg,D,2026/02/06,Hard,RR,3,Thiago Agustin Tirante,Hyeon Chung,2-6 7-5 7-6(5),95,392,647,120
-Davis Cup Qls R1: Kor Vs Arg,D,2026/02/06,Hard,RR,3,Soonwoo Kwon,Thiago Agustin Tirante,6-4 4-6 6-3,343,95,142,647
-Davis Cup Qls R1: Kor Vs Arg,D,2026/02/06,Hard,RR,3,Hyeon Chung,Marco Trungelliti,6-4 6-3,392,134,120,472
-Davis Cup Wg1 Po: Tpe Vs Lbn,D,2026/02/06,Hard,RR,3,Tung Lin Wu,Hady Habib,6-3 6-2,373,341,127,143
-Davis Cup Wg1 Po: Tpe Vs Lbn,D,2026/02/06,Hard,RR,3,Benjamin Hassan,Tsung Hao Huang,6-4 6-4,259,490,208,87
-Davis Cup Wg1 Po: Tpe Vs Lbn,D,2026/02/06,Hard,RR,3,Tung Lin Wu,Benjamin Hassan,6-3 6-4,373,259,127,208
-Davis Cup Wg1 Po: Nzl Vs Bih,D,2026/02/06,Hard,RR,3,Mirza Basic,James Watt,6-2 7-6(5),491,650,86,53
+Davis Cup Qls R1: Kor Vs Arg,D,2026/02/07,Hard,RR,3,Soonwoo Kwon,Thiago Agustin Tirante,6-4 4-6 6-3,343,95,142,647
+Davis Cup Qls R1: Kor Vs Arg,D,2026/02/07,Hard,RR,3,Hyeon Chung,Marco Trungelliti,6-4 6-3,392,134,120,472
+Davis Cup Wg1 Po: Tpe Vs Lbn,D,2026/02/07,Hard,RR,3,Tung Lin Wu,Hady Habib,6-3 6-2,373,341,127,143
+Davis Cup Wg1 Po: Tpe Vs Lbn,D,2026/02/07,Hard,RR,3,Benjamin Hassan,Tsung Hao Huang,6-4 6-4,259,490,208,87
+Davis Cup Wg1 Po: Tpe Vs Lbn,D,2026/02/08,Hard,RR,3,Tung Lin Wu,Benjamin Hassan,6-3 6-4,373,259,127,208
+Davis Cup Wg1 Po: Nzl Vs Bih,D,2026/02/07,Hard,RR,3,Mirza Basic,James Watt,6-2 7-6(5),491,650,86,53
 Davis Cup Wg1 Po: Nzl Vs Bih,D,2026/02/06,Hard,RR,3,Andrej Nedic,Anton Shepp,6-4 4-6 7-5,285,906,184,23
-Davis Cup Wg1 Po: Nzl Vs Bih,D,2026/02/06,Hard,RR,3,Anton Shepp,Mirza Basic,6-2 6-4,906,491,23,86
-Davis Cup Wg1 Po: Nzl Vs Bih,D,2026/02/06,Hard,RR,3,James Watt,Andrej Nedic,6-3 7-6(4),650,285,53,184
+Davis Cup Wg1 Po: Nzl Vs Bih,D,2026/02/08,Hard,RR,3,Anton Shepp,Mirza Basic,6-2 6-4,906,491,23,86
+Davis Cup Wg1 Po: Nzl Vs Bih,D,2026/02/08,Hard,RR,3,James Watt,Andrej Nedic,6-3 7-6(4),650,285,53,184
 Rotterdam,ATP 500,2026/02/09,Hard,R32,3,Botic Van De Zandschulp,Luka Pavlovic,7-6(5) 6-3,65,219,849,262
 Rotterdam,ATP 500,2026/02/09,Hard,R32,3,Ugo Humbert,Daniil Medvedev,7-6(4) 3-6 6-3,36,11,1335,3060
 Rotterdam,ATP 500,2026/02/09,Hard,R32,3,Cameron Norrie,Roberto Bautista Agut,7-6(3) 6-1,26,85,1603,685
@@ -380,12 +380,12 @@ Rotterdam,ATP 500,2026/02/09,Hard,R32,3,Christopher O'connell,Valentin Royer,6-4
 Dallas,ATP 500,2026/02/09,Hard,R32,3,Brandon Nakashima,Mattia Bellucci,6-3 6-4,29,107,1535,553
 Buenos Aires,ATP 250,2026/02/09,Clay,R32,3,Pedro Martinez,Lautaro Midon,6-4 6-1,94,229,636,245
 Buenos Aires,ATP 250,2026/02/09,Clay,R32,3,Hugo Dellien,Damir Dzumhur,6-4 6-1,167,62,355,877
-Rotterdam,ATP 500,2026/02/10,Hard,R32,3,Jaume Munar,Nicolai Budkov Kjaer,6-1 6-3,37,132,1185,476
-Dallas,ATP 500,2026/02/10,Hard,R32,3,Sebastian Korda,Michael Zheng,6-3 6-4,53,151,960,414
-Dallas,ATP 500,2026/02/10,Hard,R32,3,Alejandro Davidovich Fokina,Zachary Svajda,6-4 7-6(1),14,110,2535,551
-Dallas,ATP 500,2026/02/10,Hard,R32,3,Frances Tiafoe,Terence Atmane,4-6 6-2 6-2,30,64,1510,849
-Buenos Aires,ATP 250,2026/02/10,Clay,R32,3,Tomas Martin Etcheverry,Andrea Pellegrino,6-3 6-4,54,145,945,434
-Buenos Aires,ATP 250,2026/02/10,Clay,R32,3,Vit Kopriva,Alex Barrena,6-4 3-6 6-4,95,180,632,336
+Rotterdam,ATP 500,2026/02/09,Hard,R32,3,Jaume Munar,Nicolai Budkov Kjaer,6-1 6-3,37,132,1185,476
+Dallas,ATP 500,2026/02/09,Hard,R32,3,Sebastian Korda,Michael Zheng,6-3 6-4,53,151,960,414
+Dallas,ATP 500,2026/02/09,Hard,R32,3,Alejandro Davidovich Fokina,Zachary Svajda,6-4 7-6(1),14,110,2535,551
+Dallas,ATP 500,2026/02/09,Hard,R32,3,Frances Tiafoe,Terence Atmane,4-6 6-2 6-2,30,64,1510,849
+Buenos Aires,ATP 250,2026/02/09,Clay,R32,3,Tomas Martin Etcheverry,Andrea Pellegrino,6-3 6-4,54,145,945,434
+Buenos Aires,ATP 250,2026/02/09,Clay,R32,3,Vit Kopriva,Alex Barrena,6-4 3-6 6-4,95,180,632,336
 Rotterdam,ATP 500,2026/02/10,Hard,R32,3,Alex De Minaur,Arthur Fils,7-6(3) 6-2,8,42,3835,1110
 Rotterdam,ATP 500,2026/02/10,Hard,R32,3,Tallon Griekspoor,Giovanni Mpetshi Perricard,6-4 6-4,27,56,1585,905
 Rotterdam,ATP 500,2026/02/10,Hard,R32,3,Quentin Halys,Mees Rottgering,3-6 6-1 6-1,77,614,725,59
@@ -396,16 +396,16 @@ Buenos Aires,ATP 250,2026/02/10,Clay,R32,3,Roman Andres Burruchaga,Laslo Djere,6
 Buenos Aires,ATP 250,2026/02/10,Clay,R32,3,Juan Manuel Cerundolo,Daniel Altmaier,6-2 6-2,80,51,717,995
 Buenos Aires,ATP 250,2026/02/10,Clay,R32,3,Tomas Barrios Vera,Thiago Seyboth Wild,4-6 6-5 RET,114,197,546,305
 Buenos Aires,ATP 250,2026/02/10,Clay,R32,3,Alejandro Tabilo,Facundo Diaz Acosta,7-6(5) 6-3,71,285,774,182
-Rotterdam,ATP 500,2026/02/11,Hard,R32,3,Hamad Medjedovic,Zizou Bergs,7-6(5) 7-6(5),79,39,717,1170
-Dallas,ATP 500,2026/02/11,Hard,R32,3,Denis Shapovalov,Rafael Jodar,6-1 6-2,40,124,1160,498
-Dallas,ATP 500,2026/02/11,Hard,R32,3,Taylor Fritz,Marcos Giron,6-4 5-7 7-6(1),7,59,3940,895
-Dallas,ATP 500,2026/02/11,Hard,R32,3,Ben Shelton,Gabriel Diallo,6-4 6-4,9,38,3560,1175
-Dallas,ATP 500,2026/02/11,Hard,R32,3,Jack Pinnington Jones,Flavio Cobolli,6-2 6-2,181,20,331,1955
-Dallas,ATP 500,2026/02/11,Hard,R32,3,Aleksandar Kovacevic,Patrick Kypson,6-4 7-6(1),78,109,721,552
-Dallas,ATP 500,2026/02/11,Hard,R32,3,Alex Michelsen,Grigor Dimitrov,5-7 6-4 6-4,41,43,1160,1105
-Buenos Aires,ATP 250,2026/02/11,Clay,R32,3,Camilo Ugo Carabelli,Francisco Comesana,6-4 7-6(3),47,63,1028,869
-Buenos Aires,ATP 250,2026/02/11,Clay,R32,3,Matteo Berrettini,Federico Coria,7-5 7-5,58,322,895,156
-Buenos Aires,ATP 250,2026/02/11,Clay,R32,3,Ignacio Buse,Francesco Passaro,5-7 7-5 6-4,96,159,623,376
+Rotterdam,ATP 500,2026/02/10,Hard,R32,3,Hamad Medjedovic,Zizou Bergs,7-6(5) 7-6(5),79,39,717,1170
+Dallas,ATP 500,2026/02/10,Hard,R32,3,Denis Shapovalov,Rafael Jodar,6-1 6-2,40,124,1160,498
+Dallas,ATP 500,2026/02/10,Hard,R32,3,Taylor Fritz,Marcos Giron,6-4 5-7 7-6(1),7,59,3940,895
+Dallas,ATP 500,2026/02/10,Hard,R32,3,Ben Shelton,Gabriel Diallo,6-4 6-4,9,38,3560,1175
+Dallas,ATP 500,2026/02/10,Hard,R32,3,Jack Pinnington Jones,Flavio Cobolli,6-2 6-2,181,20,331,1955
+Dallas,ATP 500,2026/02/10,Hard,R32,3,Aleksandar Kovacevic,Patrick Kypson,6-4 7-6(1),78,109,721,552
+Dallas,ATP 500,2026/02/10,Hard,R32,3,Alex Michelsen,Grigor Dimitrov,5-7 6-4 6-4,41,43,1160,1105
+Buenos Aires,ATP 250,2026/02/10,Clay,R32,3,Camilo Ugo Carabelli,Francisco Comesana,6-4 7-6(3),47,63,1028,869
+Buenos Aires,ATP 250,2026/02/10,Clay,R32,3,Matteo Berrettini,Federico Coria,7-5 7-5,58,322,895,156
+Buenos Aires,ATP 250,2026/02/10,Clay,R32,3,Ignacio Buse,Francesco Passaro,5-7 7-5 6-4,96,159,623,376
 Rotterdam,ATP 500,2026/02/11,Hard,R32,3,Stan Wawrinka,Thijs Boogaard,6-3 6-4,106,1048,562,14
 Rotterdam,ATP 500,2026/02/11,Hard,R16,3,Christopher O'connell,Cameron Norrie,7-6(9) 6-4,119,26,511,1603
 Rotterdam,ATP 500,2026/02/11,Hard,R32,3,Alexander Bublik,Hubert Hurkacz,6-7(2) 7-6(1) 7-5,10,70,3235,775
@@ -413,52 +413,52 @@ Rotterdam,ATP 500,2026/02/11,Hard,R32,3,Karen Khachanov,Jesper De Jong,3-6 6-4 7
 Rotterdam,ATP 500,2026/02/11,Hard,R32,3,Stefanos Tsitsipas,Arthur Rinderknech,7-5 6-3,32,28,1445,1542
 Buenos Aires,ATP 250,2026/02/11,Clay,R32,3,Mariano Navone,Emilio Nava,6-2 6-1,73,81,760,710
 Rotterdam,ATP 500,2026/02/11,Hard,R32,3,Guy Den Ouden,Marton Fucsovics,7-6(5) 6-1,169,49,355,1009
-Rotterdam,ATP 500,2026/02/12,Hard,R16,3,Tallon Griekspoor,Quentin Halys,7-5 7-6(11),27,77,1585,725
-Rotterdam,ATP 500,2026/02/12,Hard,R32,3,Felix Auger Aliassime,Alexei Popyrin,7-5 6-3,6,50,3950,1000
-Dallas,ATP 500,2026/02/12,Hard,R16,3,Sebastian Korda,Frances Tiafoe,7-5 6-1,53,30,960,1510
-Dallas,ATP 500,2026/02/12,Hard,R16,3,Taylor Fritz,Brandon Nakashima,6-3 6-4,7,29,3940,1535
-Dallas,ATP 500,2026/02/12,Hard,R16,3,Alejandro Davidovich Fokina,Alex Michelsen,6-4 6-4,14,41,2535,1160
-Dallas,ATP 500,2026/02/12,Hard,R32,3,Tommy Paul,Jenson Brooksby,4-6 6-4 7-6(4),24,45,1700,1042
-Dallas,ATP 500,2026/02/12,Hard,R32,3,Adrian Mannarino,Adam Walton,6-4 6-2,52,93,975,643
-Dallas,ATP 500,2026/02/12,Hard,R32,3,Ethan Quinn,Trevor Svajda,7-6(3) 7-5,74,363,758,131
-Dallas,ATP 500,2026/02/12,Hard,R32,3,Eliot Spizzirri,James Duckworth,6-2 6-4,68,83,781,691
-Buenos Aires,ATP 250,2026/02/12,Clay,R16,3,Francisco Cerundolo,Hugo Dellien,6-0 7-6(6),19,167,2135,355
-Buenos Aires,ATP 250,2026/02/12,Clay,R16,3,Alejandro Tabilo,Joao Fonseca,6-3 3-6 7-5,71,33,774,1440
-Buenos Aires,ATP 250,2026/02/12,Clay,R16,3,Tomas Martin Etcheverry,Roman Andres Burruchaga,7-6(5) 6-7(3) 6-4,54,104,945,568
-Buenos Aires,ATP 250,2026/02/12,Clay,R16,3,Vit Kopriva,Matteo Berrettini,6-4 6-3,95,58,632,895
+Rotterdam,ATP 500,2026/02/11,Hard,R16,3,Tallon Griekspoor,Quentin Halys,7-5 7-6(11),27,77,1585,725
+Rotterdam,ATP 500,2026/02/11,Hard,R32,3,Felix Auger Aliassime,Alexei Popyrin,7-5 6-3,6,50,3950,1000
+Dallas,ATP 500,2026/02/11,Hard,R16,3,Sebastian Korda,Frances Tiafoe,7-5 6-1,53,30,960,1510
+Dallas,ATP 500,2026/02/11,Hard,R16,3,Taylor Fritz,Brandon Nakashima,6-3 6-4,7,29,3940,1535
+Dallas,ATP 500,2026/02/11,Hard,R16,3,Alejandro Davidovich Fokina,Alex Michelsen,6-4 6-4,14,41,2535,1160
+Dallas,ATP 500,2026/02/11,Hard,R32,3,Tommy Paul,Jenson Brooksby,4-6 6-4 7-6(4),24,45,1700,1042
+Dallas,ATP 500,2026/02/11,Hard,R32,3,Adrian Mannarino,Adam Walton,6-4 6-2,52,93,975,643
+Dallas,ATP 500,2026/02/11,Hard,R32,3,Ethan Quinn,Trevor Svajda,7-6(3) 7-5,74,363,758,131
+Dallas,ATP 500,2026/02/11,Hard,R32,3,Eliot Spizzirri,James Duckworth,6-2 6-4,68,83,781,691
+Buenos Aires,ATP 250,2026/02/11,Clay,R16,3,Francisco Cerundolo,Hugo Dellien,6-0 7-6(6),19,167,2135,355
+Buenos Aires,ATP 250,2026/02/11,Clay,R16,3,Alejandro Tabilo,Joao Fonseca,6-3 3-6 7-5,71,33,774,1440
+Buenos Aires,ATP 250,2026/02/11,Clay,R16,3,Tomas Martin Etcheverry,Roman Andres Burruchaga,7-6(5) 6-7(3) 6-4,54,104,945,568
+Buenos Aires,ATP 250,2026/02/11,Clay,R16,3,Vit Kopriva,Matteo Berrettini,6-4 6-3,95,58,632,895
 Rotterdam,ATP 500,2026/02/12,Hard,R16,3,Alex De Minaur,Stan Wawrinka,6-4 6-2,8,106,3835,562
 Rotterdam,ATP 500,2026/02/12,Hard,R16,3,Jaume Munar,Karen Khachanov,7-6(8) 3-6 6-3,37,18,1185,2320
 Rotterdam,ATP 500,2026/02/12,Hard,R16,3,Ugo Humbert,Guy Den Ouden,6-4 6-3,36,169,1335,355
 Rotterdam,ATP 500,2026/02/12,Hard,R16,3,Botic Van De Zandschulp,Stefanos Tsitsipas,6-4 7-6(4),65,32,849,1445
 Buenos Aires,ATP 250,2026/02/12,Clay,R16,3,Luciano Darderi,Tomas Barrios Vera,6-1 6-3,22,114,1789,546
-Rotterdam,ATP 500,2026/02/13,Hard,R16,3,Alexander Bublik,Jan Lennard Struff,7-6(2) 4-6 6-3,10,82,3235,706
-Rotterdam,ATP 500,2026/02/13,Hard,R16,3,Felix Auger Aliassime,Hamad Medjedovic,6-4 6-4,6,79,3950,717
-Dallas,ATP 500,2026/02/13,Hard,R16,3,Ben Shelton,Adrian Mannarino,7-6(2) 6-7(4) 6-3,9,52,3560,975
-Dallas,ATP 500,2026/02/13,Hard,R16,3,Denis Shapovalov,Aleksandar Kovacevic,6-4 6-4,40,78,1160,721
-Dallas,ATP 500,2026/02/13,Hard,R16,3,Marin Cilic,Ethan Quinn,7-6(4) 6-3,61,74,890,758
-Dallas,ATP 500,2026/02/13,Hard,R16,3,Jack Pinnington Jones,Eliot Spizzirri,7-6(5) 4-6 7-6(4),181,68,331,781
-Buenos Aires,ATP 250,2026/02/13,Clay,R16,3,Camilo Ugo Carabelli,Mariano Navone,6-2 7-5,47,73,1028,760
-Buenos Aires,ATP 250,2026/02/13,Clay,R16,3,Sebastian Baez,Ignacio Buse,6-4 6-3,34,96,1420,623
-Buenos Aires,ATP 250,2026/02/13,Clay,R16,3,Pedro Martinez,Juan Manuel Cerundolo,7-6(5) 6-4,94,80,636,717
+Rotterdam,ATP 500,2026/02/12,Hard,R16,3,Alexander Bublik,Jan Lennard Struff,7-6(2) 4-6 6-3,10,82,3235,706
+Rotterdam,ATP 500,2026/02/12,Hard,R16,3,Felix Auger Aliassime,Hamad Medjedovic,6-4 6-4,6,79,3950,717
+Dallas,ATP 500,2026/02/12,Hard,R16,3,Ben Shelton,Adrian Mannarino,7-6(2) 6-7(4) 6-3,9,52,3560,975
+Dallas,ATP 500,2026/02/12,Hard,R16,3,Denis Shapovalov,Aleksandar Kovacevic,6-4 6-4,40,78,1160,721
+Dallas,ATP 500,2026/02/12,Hard,R16,3,Marin Cilic,Ethan Quinn,7-6(4) 6-3,61,74,890,758
+Dallas,ATP 500,2026/02/12,Hard,R16,3,Jack Pinnington Jones,Eliot Spizzirri,7-6(5) 4-6 7-6(4),181,68,331,781
+Buenos Aires,ATP 250,2026/02/12,Clay,R16,3,Camilo Ugo Carabelli,Mariano Navone,6-2 7-5,47,73,1028,760
+Buenos Aires,ATP 250,2026/02/12,Clay,R16,3,Sebastian Baez,Ignacio Buse,6-4 6-3,34,96,1420,623
+Buenos Aires,ATP 250,2026/02/12,Clay,R16,3,Pedro Martinez,Juan Manuel Cerundolo,7-6(5) 6-4,94,80,636,717
 Rotterdam,ATP 500,2026/02/13,Hard,QF,3,Alex De Minaur,Botic Van De Zandschulp,3-6 7-6(4) 7-5,8,65,3835,849
 Rotterdam,ATP 500,2026/02/13,Hard,QF,3,Ugo Humbert,Christopher O'connell,6-4 6-1,36,119,1335,511
-Dallas,ATP 500,2026/02/13,Hard,R16,3,Miomir Kecmanovic,Tommy Paul,5-7 6-4 6-4,66,24,820,1700
+Dallas,ATP 500,2026/02/12,Hard,R16,3,Miomir Kecmanovic,Tommy Paul,5-7 6-4 6-4,66,24,820,1700
 Buenos Aires,ATP 250,2026/02/13,Clay,QF,3,Tomas Martin Etcheverry,Alejandro Tabilo,1-6 6-3 6-4,54,71,945,774
 Rotterdam,ATP 500,2026/02/13,Hard,QF,3,Felix Auger Aliassime,Tallon Griekspoor,7-6(2) 6-2,6,27,3950,1585
 Dallas,ATP 500,2026/02/13,Hard,QF,3,Taylor Fritz,Sebastian Korda,6-7(2) 6-4 7-6(5),7,53,3940,960
 Dallas,ATP 500,2026/02/13,Hard,QF,3,Marin Cilic,Jack Pinnington Jones,6-1 6-4,61,181,890,331
 Buenos Aires,ATP 250,2026/02/13,Clay,QF,3,Francisco Cerundolo,Vit Kopriva,6-4 6-3,19,95,2135,632
-Rotterdam,ATP 500,2026/02/14,Hard,QF,3,Alexander Bublik,Jaume Munar,6-4 6-7(4) 7-6(3),10,37,3235,1185
-Dallas,ATP 500,2026/02/14,Hard,QF,3,Ben Shelton,Miomir Kecmanovic,5-7 6-3 6-4,9,66,3560,820
-Dallas,ATP 500,2026/02/14,Hard,QF,3,Denis Shapovalov,Alejandro Davidovich Fokina,5-7 6-4 6-3,40,14,1160,2535
-Buenos Aires,ATP 250,2026/02/14,Clay,QF,3,Luciano Darderi,Pedro Martinez,7-5 6-1,22,94,1789,636
-Buenos Aires,ATP 250,2026/02/14,Clay,QF,3,Sebastian Baez,Camilo Ugo Carabelli,7-6(5) 6-2,34,47,1420,1028
+Rotterdam,ATP 500,2026/02/13,Hard,QF,3,Alexander Bublik,Jaume Munar,6-4 6-7(4) 7-6(3),10,37,3235,1185
+Dallas,ATP 500,2026/02/13,Hard,QF,3,Ben Shelton,Miomir Kecmanovic,5-7 6-3 6-4,9,66,3560,820
+Dallas,ATP 500,2026/02/13,Hard,QF,3,Denis Shapovalov,Alejandro Davidovich Fokina,5-7 6-4 6-3,40,14,1160,2535
+Buenos Aires,ATP 250,2026/02/13,Clay,QF,3,Luciano Darderi,Pedro Martinez,7-5 6-1,22,94,1789,636
+Buenos Aires,ATP 250,2026/02/13,Clay,QF,3,Sebastian Baez,Camilo Ugo Carabelli,7-6(5) 6-2,34,47,1420,1028
 Rotterdam,ATP 500,2026/02/14,Hard,SF,3,Alex De Minaur,Ugo Humbert,6-4 6-3,8,36,3835,1335
-Rotterdam,ATP 500,2026/02/15,Hard,SF,3,Felix Auger Aliassime,Alexander Bublik,6-1 6-2,6,10,3950,3235
-Dallas,ATP 500,2026/02/15,Hard,SF,3,Taylor Fritz,Marin Cilic,7-6(5) 7-6(3),7,61,3940,890
-Dallas,ATP 500,2026/02/15,Hard,SF,3,Ben Shelton,Denis Shapovalov,4-6 6-4 7-6(4),9,40,3560,1160
-Buenos Aires,ATP 250,2026/02/15,Clay,SF,3,Francisco Cerundolo,Tomas Martin Etcheverry,6-3 7-5,19,54,2135,945
-Buenos Aires,ATP 250,2026/02/15,Clay,SF,3,Luciano Darderi,Sebastian Baez,7-6(2) 6-1,22,34,1789,1420
+Rotterdam,ATP 500,2026/02/14,Hard,SF,3,Felix Auger Aliassime,Alexander Bublik,6-1 6-2,6,10,3950,3235
+Dallas,ATP 500,2026/02/14,Hard,SF,3,Taylor Fritz,Marin Cilic,7-6(5) 7-6(3),7,61,3940,890
+Dallas,ATP 500,2026/02/14,Hard,SF,3,Ben Shelton,Denis Shapovalov,4-6 6-4 7-6(4),9,40,3560,1160
+Buenos Aires,ATP 250,2026/02/14,Clay,SF,3,Francisco Cerundolo,Tomas Martin Etcheverry,6-3 7-5,19,54,2135,945
+Buenos Aires,ATP 250,2026/02/14,Clay,SF,3,Luciano Darderi,Sebastian Baez,7-6(2) 6-1,22,34,1789,1420
 Rotterdam,ATP 500,2026/02/15,Hard,F,3,Alex De Minaur,Felix Auger Aliassime,6-3 6-2,8,6,3835,3950
 Dallas,ATP 500,2026/02/15,Hard,F,3,Ben Shelton,Taylor Fritz,3-6 6-3 7-5,9,7,3560,3940
 Buenos Aires,ATP 250,2026/02/15,Clay,F,3,Francisco Cerundolo,Luciano Darderi,6-4 6-2,19,22,2135,1789
@@ -472,13 +472,13 @@ Delray Beach,ATP 250,2026/02/16,Hard,R32,3,Alex Michelsen,Valentin Vacherot,7-6(
 Delray Beach,ATP 250,2026/02/16,Hard,R32,3,Terence Atmane,Patrick Kypson,6-3 2-6 6-4,66,105,833,565
 Delray Beach,ATP 250,2026/02/16,Hard,R32,3,Coleman Wong,Nuno Borges,7-6(5) 4-6 6-3,137,45,458,1070
 Rio De Janeiro,ATP 500,2026/02/16,Clay,R32,3,Thiago Agustin Tirante,Cristian Garin,7-5 6-3,92,89,647,656
-Delray Beach,ATP 250,2026/02/17,Hard,R32,3,Frances Tiafoe,Rinky Hijikata,6-4 6-4,28,113,1550,546
-Delray Beach,ATP 250,2026/02/17,Hard,R32,3,Marcos Giron,Sho Shimabukuro,6-3 7-5,64,135,855,466
-Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Yannick Hanfmann,Joao Lucas Reis Da Silva,7-6(3) 6-4,90,207,653,291
-Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Dusan Lajovic,Daniel Altmaier,6-4 7-6(7),129,54,485,961
-Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Ignacio Buse,Igor Marcondes,4-6 7-5 6-4,91,348,648,138
-Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Vit Kopriva,Gustavo Heide,6-2 7-6(5),87,258,660,207
-Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Alejandro Tabilo,Emilio Nava,6-3 6-3,68,76,808,710
+Delray Beach,ATP 250,2026/02/16,Hard,R32,3,Frances Tiafoe,Rinky Hijikata,6-4 6-4,28,113,1550,546
+Delray Beach,ATP 250,2026/02/16,Hard,R32,3,Marcos Giron,Sho Shimabukuro,6-3 7-5,64,135,855,466
+Rio De Janeiro,ATP 500,2026/02/16,Clay,R32,3,Yannick Hanfmann,Joao Lucas Reis Da Silva,7-6(3) 6-4,90,207,653,291
+Rio De Janeiro,ATP 500,2026/02/16,Clay,R32,3,Dusan Lajovic,Daniel Altmaier,6-4 7-6(7),129,54,485,961
+Rio De Janeiro,ATP 500,2026/02/16,Clay,R32,3,Ignacio Buse,Igor Marcondes,4-6 7-5 6-4,91,348,648,138
+Rio De Janeiro,ATP 500,2026/02/16,Clay,R32,3,Vit Kopriva,Gustavo Heide,6-2 7-6(5),87,258,660,207
+Rio De Janeiro,ATP 500,2026/02/16,Clay,R32,3,Alejandro Tabilo,Emilio Nava,6-3 6-3,68,76,808,710
 Doha,ATP 500,2026/02/17,Hard,R32,3,Carlos Alcaraz,Arthur Rinderknech,6-4 7-6(5),1,30,13150,1530
 Doha,ATP 500,2026/02/17,Hard,R32,3,Karen Khachanov,Shintaro Mochizuki,6-1 3-6 6-4,17,117,2360,525
 Doha,ATP 500,2026/02/17,Hard,R32,3,Jiri Lehecka,Jenson Brooksby,6-3 6-3,22,47,1860,1042
@@ -488,24 +488,24 @@ Doha,ATP 500,2026/02/17,Hard,R32,3,Quentin Halys,Pablo Carreno Busta,4-6 7-5 6-3
 Doha,ATP 500,2026/02/17,Hard,R32,3,Fabian Marozsan,Ugo Humbert,6-3 6-1,48,36,1040,1285
 Doha,ATP 500,2026/02/17,Hard,R32,3,Stefanos Tsitsipas,Moez Echargui,6-4 6-4,33,139,1485,449
 Doha,ATP 500,2026/02/17,Hard,R32,3,Zhizhen Zhang,Roberto Carballes Baena,6-4 6-4,319,175,155,350
-Doha,ATP 500,2026/02/18,Hard,R32,3,Andrey Rublev,Jesper De Jong,6-4 6-3,14,86,2510,665
-Delray Beach,ATP 250,2026/02/18,Hard,R32,3,Miomir Kecmanovic,Mattia Bellucci,6-1 6-4,83,109,670,553
-Delray Beach,ATP 250,2026/02/18,Hard,R32,3,Brandon Nakashima,Marin Cilic,7-6(4) 7-6(5),29,43,1535,1090
-Delray Beach,ATP 250,2026/02/18,Hard,R32,3,Rafael Jodar,Ethan Quinn,6-2 6-3,118,70,523,776
-Delray Beach,ATP 250,2026/02/18,Hard,R32,3,Sebastian Korda,Mackenzie Mcdonald,6-4 7-5,50,116,1020,535
-Delray Beach,ATP 250,2026/02/18,Hard,R32,3,Zachary Svajda,Aleksandar Kovacevic,7-6(4) 6-3,106,75,563,746
-Delray Beach,ATP 250,2026/02/18,Hard,R32,3,Adam Walton,Gabriel Diallo,7-6(4) 6-3,93,39,643,1175
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Joao Fonseca,Thiago Monteiro,7-6(1) 6-1,38,208,1190,290
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Francisco Cerundolo,Mariano Navone,6-3 6-4,19,74,2220,750
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Juan Manuel Cerundolo,Luciano Darderi,6-1 3-6 6-4,78,21,706,1904
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Roman Andres Burruchaga,Camilo Ugo Carabelli,6-3 6-4,102,46,580,1068
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Tomas Martin Etcheverry,Francisco Comesana,3-6 6-3 6-4,51,63,1020,869
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Matteo Berrettini,Tomas Barrios Vera,7-6(1) 7-5,57,107,910,563
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Francesco Passaro,Dino Prizmic,6-3 6-4,163,122,376,507
-Delray Beach,ATP 250,2026/02/18,Hard,R32,3,Tommy Paul,Corentin Moutet,4-6 6-3 6-4,24,34,1700,1383
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Jaime Faria,Sebastian Baez,7-5 6-1,147,32,425,1495
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Damir Dzumhur,Pedro Martinez,0-6 7-6(5) 6-4,62,101,877,586
-Rio De Janeiro,ATP 500,2026/02/18,Clay,R32,3,Vilius Gaubas,Luis Guto Miguel,6-3 2-6 6-2,126,1593,490,3
+Doha,ATP 500,2026/02/17,Hard,R32,3,Andrey Rublev,Jesper De Jong,6-4 6-3,14,86,2510,665
+Delray Beach,ATP 250,2026/02/17,Hard,R32,3,Miomir Kecmanovic,Mattia Bellucci,6-1 6-4,83,109,670,553
+Delray Beach,ATP 250,2026/02/17,Hard,R32,3,Brandon Nakashima,Marin Cilic,7-6(4) 7-6(5),29,43,1535,1090
+Delray Beach,ATP 250,2026/02/17,Hard,R32,3,Rafael Jodar,Ethan Quinn,6-2 6-3,118,70,523,776
+Delray Beach,ATP 250,2026/02/17,Hard,R32,3,Sebastian Korda,Mackenzie Mcdonald,6-4 7-5,50,116,1020,535
+Delray Beach,ATP 250,2026/02/17,Hard,R32,3,Zachary Svajda,Aleksandar Kovacevic,7-6(4) 6-3,106,75,563,746
+Delray Beach,ATP 250,2026/02/17,Hard,R32,3,Adam Walton,Gabriel Diallo,7-6(4) 6-3,93,39,643,1175
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Joao Fonseca,Thiago Monteiro,7-6(1) 6-1,38,208,1190,290
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Francisco Cerundolo,Mariano Navone,6-3 6-4,19,74,2220,750
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Juan Manuel Cerundolo,Luciano Darderi,6-1 3-6 6-4,78,21,706,1904
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Roman Andres Burruchaga,Camilo Ugo Carabelli,6-3 6-4,102,46,580,1068
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Tomas Martin Etcheverry,Francisco Comesana,3-6 6-3 6-4,51,63,1020,869
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Matteo Berrettini,Tomas Barrios Vera,7-6(1) 7-5,57,107,910,563
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Francesco Passaro,Dino Prizmic,6-3 6-4,163,122,376,507
+Delray Beach,ATP 250,2026/02/17,Hard,R32,3,Tommy Paul,Corentin Moutet,4-6 6-3 6-4,24,34,1700,1383
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Jaime Faria,Sebastian Baez,7-5 6-1,147,32,425,1495
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Damir Dzumhur,Pedro Martinez,0-6 7-6(5) 6-4,62,101,877,586
+Rio De Janeiro,ATP 500,2026/02/17,Clay,R32,3,Vilius Gaubas,Luis Guto Miguel,6-3 2-6 6-2,126,1593,490,3
 Doha,ATP 500,2026/02/18,Hard,R16,3,Carlos Alcaraz,Valentin Royer,6-2 7-5,1,60,13150,897
 Doha,ATP 500,2026/02/18,Hard,R16,3,Jannik Sinner,Alexei Popyrin,6-3 7-5,2,53,10300,1000
 Doha,ATP 500,2026/02/18,Hard,R16,3,Stefanos Tsitsipas,Daniil Medvedev,6-3 6-4,33,11,1485,3010
@@ -519,58 +519,58 @@ Delray Beach,ATP 250,2026/02/18,Hard,R16,3,Flavio Cobolli,Terence Atmane,7-5 6-4
 Rio De Janeiro,ATP 500,2026/02/18,Clay,R16,3,Thiago Agustin Tirante,Francisco Cerundolo,6-2 3-1 RET,92,19,647,2220
 Rio De Janeiro,ATP 500,2026/02/18,Clay,R16,3,Juan Manuel Cerundolo,Yannick Hanfmann,6-4 6-7(1) 6-4,78,90,706,653
 Rio De Janeiro,ATP 500,2026/02/18,Clay,R16,3,Vit Kopriva,Roman Andres Burruchaga,6-3 6-1,87,102,660,580
-Delray Beach,ATP 250,2026/02/19,Hard,R16,3,Casper Ruud,Marcos Giron,4-6 7-6(6) 6-4,13,64,2625,855
-Delray Beach,ATP 250,2026/02/19,Hard,R16,3,Sebastian Korda,Alex Michelsen,6-3 7-6(6),50,41,1020,1110
-Rio De Janeiro,ATP 500,2026/02/19,Clay,R16,3,Alejandro Tabilo,Francesco Passaro,4-6 7-6(0) 6-2,68,163,808,376
+Delray Beach,ATP 250,2026/02/18,Hard,R16,3,Casper Ruud,Marcos Giron,4-6 7-6(6) 6-4,13,64,2625,855
+Delray Beach,ATP 250,2026/02/18,Hard,R16,3,Sebastian Korda,Alex Michelsen,6-3 7-6(6),50,41,1020,1110
+Rio De Janeiro,ATP 500,2026/02/18,Clay,R16,3,Alejandro Tabilo,Francesco Passaro,4-6 7-6(0) 6-2,68,163,808,376
 Doha,ATP 500,2026/02/19,Hard,QF,3,Arthur Fils,Jiri Lehecka,6-3 6-3,40,22,1110,1860
 Doha,ATP 500,2026/02/19,Hard,QF,3,Andrey Rublev,Stefanos Tsitsipas,6-3 7-6(2),14,33,2510,1485
 Doha,ATP 500,2026/02/19,Hard,QF,3,Carlos Alcaraz,Karen Khachanov,6-7(3) 6-4 6-3,1,17,13150,2360
 Doha,ATP 500,2026/02/19,Hard,QF,3,Jakub Mensik,Jannik Sinner,7-6(3) 2-6 6-3,16,2,2425,10300
 Delray Beach,ATP 250,2026/02/19,Hard,R16,3,Learner Tien,Miomir Kecmanovic,6-4 6-7(4) 7-6(5),23,83,1710,670
 Rio De Janeiro,ATP 500,2026/02/19,Clay,R16,3,Jaime Faria,Damir Dzumhur,7-6(1) 6-4,147,62,425,877
-Delray Beach,ATP 250,2026/02/20,Hard,R16,3,Taylor Fritz,Rafael Jodar,7-6(4) 6-4,8,118,4220,523
-Delray Beach,ATP 250,2026/02/20,Hard,R16,3,Tommy Paul,Adam Walton,7-6(11) 6-3,24,93,1700,643
-Delray Beach,ATP 250,2026/02/20,Hard,R16,3,Frances Tiafoe,Zachary Svajda,6-4 3-6 7-5,28,106,1550,563
-Rio De Janeiro,ATP 500,2026/02/20,Clay,R16,3,Ignacio Buse,Joao Fonseca,5-7 6-3 6-4,91,38,648,1190
-Rio De Janeiro,ATP 500,2026/02/20,Clay,R16,3,Tomas Martin Etcheverry,Vilius Gaubas,7-6(1) 6-4,51,126,1020,490
-Rio De Janeiro,ATP 500,2026/02/20,Clay,R16,3,Matteo Berrettini,Dusan Lajovic,3-6 6-4 6-2,57,129,910,485
+Delray Beach,ATP 250,2026/02/19,Hard,R16,3,Taylor Fritz,Rafael Jodar,7-6(4) 6-4,8,118,4220,523
+Delray Beach,ATP 250,2026/02/19,Hard,R16,3,Tommy Paul,Adam Walton,7-6(11) 6-3,24,93,1700,643
+Delray Beach,ATP 250,2026/02/19,Hard,R16,3,Frances Tiafoe,Zachary Svajda,6-4 3-6 7-5,28,106,1550,563
+Rio De Janeiro,ATP 500,2026/02/19,Clay,R16,3,Ignacio Buse,Joao Fonseca,5-7 6-3 6-4,91,38,648,1190
+Rio De Janeiro,ATP 500,2026/02/19,Clay,R16,3,Tomas Martin Etcheverry,Vilius Gaubas,7-6(1) 6-4,51,126,1020,490
+Rio De Janeiro,ATP 500,2026/02/19,Clay,R16,3,Matteo Berrettini,Dusan Lajovic,3-6 6-4 6-2,57,129,910,485
 Doha,ATP 500,2026/02/20,Hard,SF,3,Carlos Alcaraz,Andrey Rublev,7-6(3) 6-4,1,14,13150,2510
 Doha,ATP 500,2026/02/20,Hard,SF,3,Arthur Fils,Jakub Mensik,6-4 7-6(4),40,16,1110,2425
 Delray Beach,ATP 250,2026/02/20,Hard,QF,3,Flavio Cobolli,Coleman Wong,7-5 6-7(7) 6-2,20,137,1955,458
 Rio De Janeiro,ATP 500,2026/02/20,Clay,QF,3,Vit Kopriva,Juan Manuel Cerundolo,6-4 6-4,87,78,660,706
-Delray Beach,ATP 250,2026/02/21,Hard,QF,3,Tommy Paul,Taylor Fritz,6-4 6-3,24,8,1700,4220
-Delray Beach,ATP 250,2026/02/21,Hard,QF,3,Sebastian Korda,Casper Ruud,4-6 6-2 6-2,50,13,1020,2625
-Delray Beach,ATP 250,2026/02/21,Hard,QF,3,Learner Tien,Frances Tiafoe,7-6(5) 3-6 7-5,23,28,1710,1550
-Rio De Janeiro,ATP 500,2026/02/21,Clay,QF,3,Alejandro Tabilo,Thiago Agustin Tirante,7-6(2) 6-7(6) 6-1,68,92,808,647
-Rio De Janeiro,ATP 500,2026/02/21,Clay,QF,3,Tomas Martin Etcheverry,Jaime Faria,7-6(4) 6-4,51,147,1020,425
-Rio De Janeiro,ATP 500,2026/02/21,Clay,QF,3,Ignacio Buse,Matteo Berrettini,6-3 2-6 6-3,91,57,648,910
+Delray Beach,ATP 250,2026/02/20,Hard,QF,3,Tommy Paul,Taylor Fritz,6-4 6-3,24,8,1700,4220
+Delray Beach,ATP 250,2026/02/20,Hard,QF,3,Sebastian Korda,Casper Ruud,4-6 6-2 6-2,50,13,1020,2625
+Delray Beach,ATP 250,2026/02/20,Hard,QF,3,Learner Tien,Frances Tiafoe,7-6(5) 3-6 7-5,23,28,1710,1550
+Rio De Janeiro,ATP 500,2026/02/20,Clay,QF,3,Alejandro Tabilo,Thiago Agustin Tirante,7-6(2) 6-7(6) 6-1,68,92,808,647
+Rio De Janeiro,ATP 500,2026/02/20,Clay,QF,3,Tomas Martin Etcheverry,Jaime Faria,7-6(4) 6-4,51,147,1020,425
+Rio De Janeiro,ATP 500,2026/02/20,Clay,QF,3,Ignacio Buse,Matteo Berrettini,6-3 2-6 6-3,91,57,648,910
 Doha,ATP 500,2026/02/21,Hard,F,3,Carlos Alcaraz,Arthur Fils,6-2 6-1,1,40,13150,1110
-Delray Beach,ATP 250,2026/02/22,Hard,SF,3,Sebastian Korda,Flavio Cobolli,7-6(1) 6-1,50,20,1020,1955
-Delray Beach,ATP 250,2026/02/22,Hard,SF,3,Tommy Paul,Learner Tien,4-6 6-4 6-3,24,23,1700,1710
+Delray Beach,ATP 250,2026/02/21,Hard,SF,3,Sebastian Korda,Flavio Cobolli,7-6(1) 6-1,50,20,1020,1955
+Delray Beach,ATP 250,2026/02/21,Hard,SF,3,Tommy Paul,Learner Tien,4-6 6-4 6-3,24,23,1700,1710
 Rio De Janeiro,ATP 500,2026/02/22,Clay,SF,3,Tomas Martin Etcheverry,Vit Kopriva,4-6 7-6(2) 7-6(4),51,87,1020,660
 Rio De Janeiro,ATP 500,2026/02/22,Clay,SF,3,Alejandro Tabilo,Ignacio Buse,6-3 6-3,68,91,808,648
 Delray Beach,ATP 250,2026/02/22,Hard,F,3,Sebastian Korda,Tommy Paul,6-4 6-3,50,24,1020,1700
-Rio De Janeiro,ATP 500,2026/02/23,Clay,F,3,Tomas Martin Etcheverry,Alejandro Tabilo,3-6 7-6(3) 6-4,51,68,1020,808
+Rio De Janeiro,ATP 500,2026/02/22,Clay,F,3,Tomas Martin Etcheverry,Alejandro Tabilo,3-6 7-6(3) 6-4,51,68,1020,808
 Dubai,ATP 500,2026/02/23,Hard,R32,3,Giovanni Mpetshi Perricard,Moez Echargui,7-6(3) 6-7(3) 7-6(4),58,141,905,435
 Dubai,ATP 500,2026/02/23,Hard,R32,3,Stan Wawrinka,Benjamin Hassan,7-5 6-3,99,289,599,180
 Dubai,ATP 500,2026/02/23,Hard,R32,3,Felix Auger Aliassime,Zhizhen Zhang,6-3 7-6(4),8,263,4080,205
 Santiago,ATP 250,2026/02/23,Clay,R32,3,Yannick Hanfmann,Dusan Lajovic,6-0 6-3,81,116,695,541
 Dubai,ATP 500,2026/02/23,Hard,R32,3,Jack Draper,Quentin Halys,7-6(8) 6-3,15,68,2460,800
 Santiago,ATP 250,2026/02/23,Clay,R32,3,Andrea Pellegrino,Alex Barrena,6-2 2-6 6-1,137,183,447,336
-Acapulco,ATP 500,2026/02/24,Hard,R32,3,Rafael Jodar,Cameron Norrie,6-3 6-2,114,26,548,1603
-Acapulco,ATP 500,2026/02/24,Hard,R32,3,Patrick Kypson,Alex De Minaur,6-1 6-7(4) 7-6(4),103,6,565,4235
-Acapulco,ATP 500,2026/02/24,Hard,R32,3,Alejandro Davidovich Fokina,Daniel Altmaier,7-5 6-3,14,53,2470,961
-Acapulco,ATP 500,2026/02/24,Hard,R32,3,Valentin Vacherot,Coleman Wong,4-6 6-3 6-2,27,125,1591,515
-Acapulco,ATP 500,2026/02/24,Hard,R32,3,Miomir Kecmanovic,Tristan Schoolkate,6-2 6-2,84,108,685,556
-Acapulco,ATP 500,2026/02/24,Hard,R32,3,Aleksandar Kovacevic,Adam Walton,7-6(1) 7-6(3),75,87,746,669
-Acapulco,ATP 500,2026/02/24,Hard,R32,3,Brandon Nakashima,Elias Ymer,6-3 6-4,29,190,1535,328
-Santiago,ATP 250,2026/02/24,Clay,R32,3,Dino Prizmic,Nicolas Jarry,6-3 5-7 6-2,120,155,529,391
-Santiago,ATP 250,2026/02/24,Clay,R32,3,Francisco Comesana,Pedro Martinez,6-4 2-6 7-6(4),82,101,694,586
+Acapulco,ATP 500,2026/02/23,Hard,R32,3,Rafael Jodar,Cameron Norrie,6-3 6-2,114,26,548,1603
+Acapulco,ATP 500,2026/02/23,Hard,R32,3,Patrick Kypson,Alex De Minaur,6-1 6-7(4) 7-6(4),103,6,565,4235
+Acapulco,ATP 500,2026/02/23,Hard,R32,3,Alejandro Davidovich Fokina,Daniel Altmaier,7-5 6-3,14,53,2470,961
+Acapulco,ATP 500,2026/02/23,Hard,R32,3,Valentin Vacherot,Coleman Wong,4-6 6-3 6-2,27,125,1591,515
+Acapulco,ATP 500,2026/02/23,Hard,R32,3,Miomir Kecmanovic,Tristan Schoolkate,6-2 6-2,84,108,685,556
+Acapulco,ATP 500,2026/02/23,Hard,R32,3,Aleksandar Kovacevic,Adam Walton,7-6(1) 7-6(3),75,87,746,669
+Acapulco,ATP 500,2026/02/23,Hard,R32,3,Brandon Nakashima,Elias Ymer,6-3 6-4,29,190,1535,328
+Santiago,ATP 250,2026/02/23,Clay,R32,3,Dino Prizmic,Nicolas Jarry,6-3 5-7 6-2,120,155,529,391
+Santiago,ATP 250,2026/02/23,Clay,R32,3,Francisco Comesana,Pedro Martinez,6-4 2-6 7-6(4),82,101,694,586
 Dubai,ATP 500,2026/02/24,Hard,R32,3,Jenson Brooksby,Zizou Bergs,6-3 6-4,49,46,1042,1080
 Dubai,ATP 500,2026/02/24,Hard,R32,3,Daniil Medvedev,Juncheng Shang,6-1 6-3,11,262,2960,205
 Dubai,ATP 500,2026/02/24,Hard,R32,3,Pablo Carreno Busta,Denis Shapovalov,6-2 6-4,124,36,516,1350
 Dubai,ATP 500,2026/02/24,Hard,R32,3,Alexander Bublik,Jan Lennard Struff,6-3 6-4,10,80,3405,706
-Dubai,ATP 500,2026/02/24,Hard,R32,3,Karen Khachanov,Aleksandr Shevchenko,6-7(5) 6-2 6-3,16,92,2450,656
+Dubai,ATP 500,2026/02/24,Hard,R32,3,Karen Khachanov,Alexander Shevchenko,6-7(5) 6-2 6-3,16,92,2450,656
 Dubai,ATP 500,2026/02/24,Hard,R32,3,Jiri Lehecka,Luca Nardi,4-6 6-4 6-2,24,109,1760,554
 Dubai,ATP 500,2026/02/24,Hard,R32,3,Tallon Griekspoor,Otto Virtanen,6-3 6-4,25,131,1655,475
 Dubai,ATP 500,2026/02/24,Hard,R32,3,Ugo Humbert,Stefanos Tsitsipas,6-4 7-5,37,30,1285,1535
@@ -580,21 +580,21 @@ Dubai,ATP 500,2026/02/24,Hard,R32,3,Jakub Mensik,Hubert Hurkacz,6-4 7-6(7),13,73
 Dubai,ATP 500,2026/02/24,Hard,R32,3,Alexei Popyrin,Kamil Majchrzak,3-6 6-3 7-5,47,56,1050,920
 Santiago,ATP 250,2026/02/24,Clay,R32,3,Vilius Gaubas,Matias Soto,6-2 6-3,107,316,558,157
 Santiago,ATP 250,2026/02/24,Clay,R32,3,Elmer Moller,Roman Andres Burruchaga,7-6(4) 0-6 6-4,127,96,509,617
-Acapulco,ATP 500,2026/02/25,Hard,R32,3,Gael Monfils,Damir Dzumhur,6-4 7-6(5),170,60,360,877
-Acapulco,ATP 500,2026/02/25,Hard,R32,3,Alexander Zverev,Corentin Moutet,6-2 6-4,4,35,4555,1383
-Acapulco,ATP 500,2026/02/25,Hard,R32,3,Yibing Wu,Casper Ruud,7-6(2) 7-6(1),142,12,434,2665
-Acapulco,ATP 500,2026/02/25,Hard,R32,3,Flavio Cobolli,Rodrigo Pacheco Mendez,7-6(3) 7-6(3),20,218,2030,270
-Acapulco,ATP 500,2026/02/25,Hard,R32,3,Frances Tiafoe,Nuno Borges,6-4 6-4,28,48,1590,1045
-Acapulco,ATP 500,2026/02/25,Hard,R32,3,Terence Atmane,Grigor Dimitrov,6-3 6-3,63,44,858,1105
-Acapulco,ATP 500,2026/02/25,Hard,R32,3,Mattia Bellucci,Rinky Hijikata,7-6(5) 6-3,110,115,553,547
-Acapulco,ATP 500,2026/02/25,Hard,R32,3,Sho Shimabukuro,Adrian Mannarino,6-3 6-4,130,51,479,1025
-Acapulco,ATP 500,2026/02/25,Hard,R32,3,Dalibor Svrcina,James Duckworth,6-4 6-1,123,83,519,691
-Santiago,ATP 250,2026/02/25,Clay,R32,3,Alejandro Tabilo,Tomas Barrios Vera,7-5 6-3,42,112,1113,551
-Santiago,ATP 250,2026/02/25,Clay,R32,3,Emilio Nava,Matteo Berrettini,6-3 6-4,79,57,710,910
-Santiago,ATP 250,2026/02/25,Clay,R32,3,Cristian Garin,Juan Manuel Cerundolo,3-6 6-3 6-3,93,70,656,781
-Santiago,ATP 250,2026/02/25,Clay,R32,3,Mariano Navone,Vit Kopriva,3-6 6-0 3-1 RET,77,65,725,848
-Santiago,ATP 250,2026/02/25,Clay,R32,3,Thiago Agustin Tirante,Ignacio Buse,2-6 7-6(0) 7-6(2),76,66,739,848
-Santiago,ATP 250,2026/02/25,Clay,R32,3,Adolfo Daniel Vallejo,Francesco Passaro,6-3 3-3 RET,106,144,561,431
+Acapulco,ATP 500,2026/02/24,Hard,R32,3,Gael Monfils,Damir Dzumhur,6-4 7-6(5),170,60,360,877
+Acapulco,ATP 500,2026/02/24,Hard,R32,3,Alexander Zverev,Corentin Moutet,6-2 6-4,4,35,4555,1383
+Acapulco,ATP 500,2026/02/24,Hard,R32,3,Yibing Wu,Casper Ruud,7-6(2) 7-6(1),142,12,434,2665
+Acapulco,ATP 500,2026/02/24,Hard,R32,3,Flavio Cobolli,Rodrigo Pacheco Mendez,7-6(3) 7-6(3),20,218,2030,270
+Acapulco,ATP 500,2026/02/24,Hard,R32,3,Frances Tiafoe,Nuno Borges,6-4 6-4,28,48,1590,1045
+Acapulco,ATP 500,2026/02/24,Hard,R32,3,Terence Atmane,Grigor Dimitrov,6-3 6-3,63,44,858,1105
+Acapulco,ATP 500,2026/02/24,Hard,R32,3,Mattia Bellucci,Rinky Hijikata,7-6(5) 6-3,110,115,553,547
+Acapulco,ATP 500,2026/02/24,Hard,R32,3,Sho Shimabukuro,Adrian Mannarino,6-3 6-4,130,51,479,1025
+Acapulco,ATP 500,2026/02/24,Hard,R32,3,Dalibor Svrcina,James Duckworth,6-4 6-1,123,83,519,691
+Santiago,ATP 250,2026/02/24,Clay,R32,3,Alejandro Tabilo,Tomas Barrios Vera,7-5 6-3,42,112,1113,551
+Santiago,ATP 250,2026/02/24,Clay,R32,3,Emilio Nava,Matteo Berrettini,6-3 6-4,79,57,710,910
+Santiago,ATP 250,2026/02/24,Clay,R32,3,Cristian Garin,Juan Manuel Cerundolo,3-6 6-3 6-3,93,70,656,781
+Santiago,ATP 250,2026/02/24,Clay,R32,3,Mariano Navone,Vit Kopriva,3-6 6-0 3-1 RET,77,65,725,848
+Santiago,ATP 250,2026/02/24,Clay,R32,3,Thiago Agustin Tirante,Ignacio Buse,2-6 7-6(0) 7-6(2),76,66,739,848
+Santiago,ATP 250,2026/02/24,Clay,R32,3,Adolfo Daniel Vallejo,Francesco Passaro,6-3 3-3 RET,106,144,561,431
 Dubai,ATP 500,2026/02/25,Hard,R16,3,Daniil Medvedev,Stan Wawrinka,6-2 6-3,11,99,2960,599
 Dubai,ATP 500,2026/02/25,Hard,R16,3,Jakub Mensik,Alexei Popyrin,6-3 6-2,13,47,2595,1050
 Dubai,ATP 500,2026/02/25,Hard,R16,3,Felix Auger Aliassime,Giovanni Mpetshi Perricard,6-4 6-4,8,58,4080,905
@@ -603,43 +603,43 @@ Dubai,ATP 500,2026/02/25,Hard,R16,3,Jenson Brooksby,Karen Khachanov,7-6(6) 6-4,4
 Dubai,ATP 500,2026/02/25,Hard,R16,3,Jiri Lehecka,Pablo Carreno Busta,7-6(6) 6-4,24,124,1760,516
 Dubai,ATP 500,2026/02/25,Hard,R16,3,Andrey Rublev,Ugo Humbert,6-4 6-7(5) 6-3,18,37,2210,1285
 Santiago,ATP 250,2026/02/25,Clay,R16,3,Yannick Hanfmann,Camilo Ugo Carabelli,6-4 6-3,81,59,695,880
-Dubai,ATP 500,2026/02/26,Hard,R16,3,Arthur Rinderknech,Jack Draper,7-5 6-7(4) 6-4,31,15,1530,2460
-Acapulco,ATP 500,2026/02/26,Hard,R16,3,Valentin Vacherot,Gael Monfils,6-3 6-3,27,170,1591,360
-Acapulco,ATP 500,2026/02/26,Hard,R16,3,Miomir Kecmanovic,Alexander Zverev,6-3 6-7(3) 7-6(4),84,4,685,4555
-Acapulco,ATP 500,2026/02/26,Hard,R16,3,Mattia Bellucci,Alejandro Davidovich Fokina,6-3 6-3,110,14,553,2470
-Acapulco,ATP 500,2026/02/26,Hard,R16,3,Flavio Cobolli,Dalibor Svrcina,6-4 6-4,20,123,2030,519
-Acapulco,ATP 500,2026/02/26,Hard,R16,3,Frances Tiafoe,Aleksandar Kovacevic,6-4 3-6 7-6(7),28,75,1590,746
-Acapulco,ATP 500,2026/02/26,Hard,R16,3,Terence Atmane,Rafael Jodar,6-2 4-6 6-1,63,114,858,548
-Acapulco,ATP 500,2026/02/26,Hard,R16,3,Brandon Nakashima,Patrick Kypson,6-4 6-4,29,103,1535,565
-Acapulco,ATP 500,2026/02/26,Hard,R16,3,Yibing Wu,Sho Shimabukuro,6-3 7-6(4),142,130,434,479
-Santiago,ATP 250,2026/02/26,Clay,R16,3,Luciano Darderi,Mariano Navone,6-3 3-6 6-4,21,77,1904,725
-Santiago,ATP 250,2026/02/26,Clay,R16,3,Andrea Pellegrino,Francisco Comesana,7-6(3) 6-7(2) 6-3,137,82,447,694
-Santiago,ATP 250,2026/02/26,Clay,R16,3,Vilius Gaubas,Dino Prizmic,5-7 7-5 6-3,107,120,558,529
+Dubai,ATP 500,2026/02/25,Hard,R16,3,Arthur Rinderknech,Jack Draper,7-5 6-7(4) 6-4,31,15,1530,2460
+Acapulco,ATP 500,2026/02/25,Hard,R16,3,Valentin Vacherot,Gael Monfils,6-3 6-3,27,170,1591,360
+Acapulco,ATP 500,2026/02/25,Hard,R16,3,Miomir Kecmanovic,Alexander Zverev,6-3 6-7(3) 7-6(4),84,4,685,4555
+Acapulco,ATP 500,2026/02/25,Hard,R16,3,Mattia Bellucci,Alejandro Davidovich Fokina,6-3 6-3,110,14,553,2470
+Acapulco,ATP 500,2026/02/25,Hard,R16,3,Flavio Cobolli,Dalibor Svrcina,6-4 6-4,20,123,2030,519
+Acapulco,ATP 500,2026/02/25,Hard,R16,3,Frances Tiafoe,Aleksandar Kovacevic,6-4 3-6 7-6(7),28,75,1590,746
+Acapulco,ATP 500,2026/02/25,Hard,R16,3,Terence Atmane,Rafael Jodar,6-2 4-6 6-1,63,114,858,548
+Acapulco,ATP 500,2026/02/25,Hard,R16,3,Brandon Nakashima,Patrick Kypson,6-4 6-4,29,103,1535,565
+Acapulco,ATP 500,2026/02/25,Hard,R16,3,Yibing Wu,Sho Shimabukuro,6-3 7-6(4),142,130,434,479
+Santiago,ATP 250,2026/02/25,Clay,R16,3,Luciano Darderi,Mariano Navone,6-3 3-6 6-4,21,77,1904,725
+Santiago,ATP 250,2026/02/25,Clay,R16,3,Andrea Pellegrino,Francisco Comesana,7-6(3) 6-7(2) 6-3,137,82,447,694
+Santiago,ATP 250,2026/02/25,Clay,R16,3,Vilius Gaubas,Dino Prizmic,5-7 7-5 6-3,107,120,558,529
 Dubai,ATP 500,2026/02/26,Hard,QF,3,Daniil Medvedev,Jenson Brooksby,6-2 6-1,11,49,2960,1042
 Dubai,ATP 500,2026/02/26,Hard,QF,3,Andrey Rublev,Arthur Rinderknech,6-2 6-4,18,31,2210,1530
 Dubai,ATP 500,2026/02/26,Hard,QF,3,Felix Auger Aliassime,Jiri Lehecka,6-3 7-6(2),8,24,4080,1760
 Santiago,ATP 250,2026/02/26,Clay,R16,3,Emilio Nava,Adolfo Daniel Vallejo,7-5 6-3,79,106,710,561
 Dubai,ATP 500,2026/02/26,Hard,QF,3,Tallon Griekspoor,Jakub Mensik,6-3 3-6 6-2,25,13,1655,2595
 Santiago,ATP 250,2026/02/26,Clay,R16,3,Francisco Cerundolo,Elmer Moller,6-2 6-2,19,127,2170,509
-Acapulco,ATP 500,2026/02/27,Hard,QF,3,Brandon Nakashima,Valentin Vacherot,2-6 6-2 6-3,29,27,1535,1591
-Acapulco,ATP 500,2026/02/27,Hard,QF,3,Flavio Cobolli,Yibing Wu,7-6(4) 6-1,20,142,2030,434
-Acapulco,ATP 500,2026/02/27,Hard,QF,3,Frances Tiafoe,Mattia Bellucci,6-3 6-4,28,110,1590,553
-Acapulco,ATP 500,2026/02/27,Hard,QF,3,Miomir Kecmanovic,Terence Atmane,6-3 6-3,84,63,685,858
-Santiago,ATP 250,2026/02/27,Clay,R16,3,Alejandro Tabilo,Thiago Agustin Tirante,4-6 6-3 6-3,42,76,1113,739
-Santiago,ATP 250,2026/02/27,Clay,R16,3,Sebastian Baez,Cristian Garin,7-6(2) 1-6 7-5,52,93,1005,656
+Acapulco,ATP 500,2026/02/26,Hard,QF,3,Brandon Nakashima,Valentin Vacherot,2-6 6-2 6-3,29,27,1535,1591
+Acapulco,ATP 500,2026/02/26,Hard,QF,3,Flavio Cobolli,Yibing Wu,7-6(4) 6-1,20,142,2030,434
+Acapulco,ATP 500,2026/02/26,Hard,QF,3,Frances Tiafoe,Mattia Bellucci,6-3 6-4,28,110,1590,553
+Acapulco,ATP 500,2026/02/26,Hard,QF,3,Miomir Kecmanovic,Terence Atmane,6-3 6-3,84,63,685,858
+Santiago,ATP 250,2026/02/26,Clay,R16,3,Alejandro Tabilo,Thiago Agustin Tirante,4-6 6-3 6-3,42,76,1113,739
+Santiago,ATP 250,2026/02/26,Clay,R16,3,Sebastian Baez,Cristian Garin,7-6(2) 1-6 7-5,52,93,1005,656
 Dubai,ATP 500,2026/02/27,Hard,SF,3,Tallon Griekspoor,Andrey Rublev,7-5 7-6(6),25,18,1655,2210
 Dubai,ATP 500,2026/02/27,Hard,SF,3,Daniil Medvedev,Felix Auger Aliassime,6-4 6-2,11,8,2960,4080
 Santiago,ATP 250,2026/02/27,Clay,QF,3,Francisco Cerundolo,Emilio Nava,6-1 6-1,19,79,2170,710
 Santiago,ATP 250,2026/02/27,Clay,QF,3,Yannick Hanfmann,Vilius Gaubas,3-6 6-2 6-2,81,107,695,558
-Santiago,ATP 250,2026/02/28,Clay,QF,3,Luciano Darderi,Andrea Pellegrino,6-3 3-6 6-2,21,137,1904,447
-Acapulco,ATP 500,2026/02/28,Hard,SF,3,Frances Tiafoe,Brandon Nakashima,3-6 7-6(6) 6-4,28,29,1590,1535
-Acapulco,ATP 500,2026/02/28,Hard,SF,3,Flavio Cobolli,Miomir Kecmanovic,7-6(5) 3-6 6-4,20,84,2030,685
-Santiago,ATP 250,2026/02/28,Clay,QF,3,Sebastian Baez,Alejandro Tabilo,7-6(2) 6-1,52,42,1005,1113
+Santiago,ATP 250,2026/02/27,Clay,QF,3,Luciano Darderi,Andrea Pellegrino,6-3 3-6 6-2,21,137,1904,447
+Acapulco,ATP 500,2026/02/27,Hard,SF,3,Frances Tiafoe,Brandon Nakashima,3-6 7-6(6) 6-4,28,29,1590,1535
+Acapulco,ATP 500,2026/02/27,Hard,SF,3,Flavio Cobolli,Miomir Kecmanovic,7-6(5) 3-6 6-4,20,84,2030,685
+Santiago,ATP 250,2026/02/27,Clay,QF,3,Sebastian Baez,Alejandro Tabilo,7-6(2) 6-1,52,42,1005,1113
 Dubai,ATP 500,2026/02/28,Hard,F,3,Daniil Medvedev,Tallon Griekspoor,W/O,11,25,2960,1655
-Santiago,ATP 250,2026/03/01,Clay,SF,3,Yannick Hanfmann,Francisco Cerundolo,6-3 6-4,81,19,695,2170
-Santiago,ATP 250,2026/03/01,Clay,SF,3,Luciano Darderi,Sebastian Baez,6-4 6-3,21,52,1904,1005
-Acapulco,ATP 500,2026/03/01,Hard,F,3,Flavio Cobolli,Frances Tiafoe,7-6(4) 6-4,20,28,2030,1590
-Santiago,ATP 250,2026/03/02,Clay,F,3,Luciano Darderi,Yannick Hanfmann,7-6(6) 7-5,21,81,1904,695
+Santiago,ATP 250,2026/02/28,Clay,SF,3,Yannick Hanfmann,Francisco Cerundolo,6-3 6-4,81,19,695,2170
+Santiago,ATP 250,2026/02/28,Clay,SF,3,Luciano Darderi,Sebastian Baez,6-4 6-3,21,52,1904,1005
+Acapulco,ATP 500,2026/02/28,Hard,F,3,Flavio Cobolli,Frances Tiafoe,7-6(4) 6-4,20,28,2030,1590
+Santiago,ATP 250,2026/03/01,Clay,F,3,Luciano Darderi,Yannick Hanfmann,7-6(6) 7-5,21,81,1904,695
 Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Camilo Ugo Carabelli,Martin Damm,7-6(5) 6-3,67,129,790,477
 Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Adam Walton,Quentin Halys,6-3 6-3,91,102,650,600
 Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Reilly Opelka,Ethan Quinn,7-5 7-6(3),68,73,786,761
@@ -647,24 +647,24 @@ Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Zizou Bergs,Jan Lennard Str
 Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Marcos Giron,Mariano Navone,4-6 7-5 6-3,69,79,780,725
 Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Miomir Kecmanovic,Daniel Altmaier,6-3 1-0 RET,58,55,875,921
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Jenson Brooksby,Alexei Popyrin,6-3 6-4,41,45,1135,1050
-Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Gabriel Diallo,Mattia Bellucci,7-6(5) 6-4,38,94,1175,640
-Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Marton Fucsovics,Christopher O'connell,7-5 6-3,56,127,916,493
-Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Dalibor Svrcina,James Duckworth,6-2 6-4,109,83,569,691
+Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Gabriel Diallo,Mattia Bellucci,7-6(5) 6-4,38,94,1175,640
+Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Marton Fucsovics,Christopher O'connell,7-5 6-3,56,127,916,493
+Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Dalibor Svrcina,James Duckworth,6-2 6-4,109,83,569,691
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Gael Monfils,Alexis Galarneau,6-3 6-4,148,219,410,265
-Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Matteo Berrettini,Adrian Mannarino,4-6 7-5 7-5,66,48,820,1025
+Indian Wells Masters,ATP 1000,2026/03/04,Hard,R128,3,Matteo Berrettini,Adrian Mannarino,4-6 7-5 7-5,66,48,820,1025
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Dino Prizmic,Tristan Schoolkate,7-6(5) 3-6 7-5,119,118,541,547
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Joao Fonseca,Raphael Collignon,7-6(2) 6-4,35,77,1240,733
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Zachary Svajda,Marin Cilic,7-6(5) 6-4,99,51,614,990
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Denis Shapovalov,Stefanos Tsitsipas,6-2 3-6 6-4,39,43,1160,1085
-Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Aleksandr Shevchenko,Sho Shimabukuro,6-4 3-6 6-2,88,113,659,554
+Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Alexander Shevchenko,Sho Shimabukuro,6-4 3-6 6-2,88,113,659,554
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Kamil Majchrzak,Giovanni Mpetshi Perricard,6-3 1-6 7-5,57,54,895,930
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Aleksandar Kovacevic,Hubert Hurkacz,7-6(6) 7-6(4),72,71,771,775
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Sebastian Baez,Chun Hsin Tseng,6-3 6-2,53,144,940,414
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Grigor Dimitrov,Terence Atmane,6-4 5-7 6-4,42,52,1105,958
 Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Jacob Fearnley,Damir Dzumhur,6-3 6-3,87,64,662,840
-Indian Wells Masters,ATP 1000,2026/03/06,Hard,R128,3,Roberto Bautista Agut,Fabian Marozsan,6-4 6-7(2) 6-4,93,46,645,1040
-Indian Wells Masters,ATP 1000,2026/03/06,Hard,R128,3,Benjamin Bonzi,Valentin Royer,6-4 6-3,111,60,564,872
-Indian Wells Masters,ATP 1000,2026/03/06,Hard,R128,3,Alex Michelsen,Daniel Merida,6-3 6-4,44,139,1085,432
+Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Roberto Bautista Agut,Fabian Marozsan,6-4 6-7(2) 6-4,93,46,645,1040
+Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Benjamin Bonzi,Valentin Royer,6-4 6-3,111,60,564,872
+Indian Wells Masters,ATP 1000,2026/03/05,Hard,R128,3,Alex Michelsen,Daniel Merida,6-3 6-4,44,139,1085,432
 Indian Wells Masters,ATP 1000,2026/03/06,Hard,R128,3,Vit Kopriva,Michael Zheng,7-6(1) 7-5,62,145,848,414
 Indian Wells Masters,ATP 1000,2026/03/06,Hard,R128,3,Nuno Borges,Emilio Nava,7-6(9) 7-5,49,75,1020,753
 Indian Wells Masters,ATP 1000,2026/03/06,Hard,R128,3,Juan Manuel Cerundolo,Botic Van De Zandschulp,7-6(3) 6-7(5) 6-3,70,59,778,873
@@ -674,66 +674,66 @@ Indian Wells Masters,ATP 1000,2026/03/06,Hard,R128,3,Mackenzie Mcdonald,Matteo A
 Indian Wells Masters,ATP 1000,2026/03/06,Hard,R128,3,Alejandro Tabilo,Rafael Jodar,6-1 6-2,40,103,1138,594
 Indian Wells Masters,ATP 1000,2026/03/06,Hard,R64,3,Learner Tien,Adam Walton,7-6(3) 7-6(8),27,91,1685,650
 Indian Wells Masters,ATP 1000,2026/03/06,Hard,R64,3,Alexander Zverev,Matteo Berrettini,6-3 6-4,4,66,4555,820
-Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Marton Fucsovics,Lorenzo Musetti,7-5 6-1,56,5,916,4405
-Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Flavio Cobolli,Miomir Kecmanovic,3-6 6-3 6-4,15,58,2480,875
-Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Felix Auger Aliassime,Gael Monfils,6-7(5) 6-3 6-4,9,148,3950,410
-Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Ben Shelton,Reilly Opelka,6-7(3) 7-6(4) 6-3,8,68,4010,786
-Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Frances Tiafoe,Jenson Brooksby,6-4 6-2,22,41,1870,1135
-Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Brandon Nakashima,Camilo Ugo Carabelli,6-3 6-4,30,67,1535,790
-Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Arthur Fils,Dino Prizmic,6-2 3-2 RET,32,119,1440,541
+Indian Wells Masters,ATP 1000,2026/03/06,Hard,R64,3,Marton Fucsovics,Lorenzo Musetti,7-5 6-1,56,5,916,4405
+Indian Wells Masters,ATP 1000,2026/03/06,Hard,R64,3,Flavio Cobolli,Miomir Kecmanovic,3-6 6-3 6-4,15,58,2480,875
+Indian Wells Masters,ATP 1000,2026/03/06,Hard,R64,3,Felix Auger Aliassime,Gael Monfils,6-7(5) 6-3 6-4,9,148,3950,410
+Indian Wells Masters,ATP 1000,2026/03/06,Hard,R64,3,Ben Shelton,Reilly Opelka,6-7(3) 7-6(4) 6-3,8,68,4010,786
+Indian Wells Masters,ATP 1000,2026/03/06,Hard,R64,3,Frances Tiafoe,Jenson Brooksby,6-4 6-2,22,41,1870,1135
+Indian Wells Masters,ATP 1000,2026/03/06,Hard,R64,3,Brandon Nakashima,Camilo Ugo Carabelli,6-3 6-4,30,67,1535,790
+Indian Wells Masters,ATP 1000,2026/03/06,Hard,R64,3,Arthur Fils,Dino Prizmic,6-2 3-2 RET,32,119,1440,541
 Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Alejandro Davidovich Fokina,Zachary Svajda,7-6(0) 6-2,19,99,2190,614
 Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Jannik Sinner,Dalibor Svrcina,6-1 6-1,2,109,10400,569
 Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Jakub Mensik,Marcos Giron,7-5 7-6(4),12,69,2650,780
 Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Tommy Paul,Zizou Bergs,6-1 6-2,24,47,1815,1030
 Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Denis Shapovalov,Tomas Martin Etcheverry,6-3 2-6 7-6(5),39,31,1160,1445
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Valentin Vacherot,Nuno Borges,7-5 7-5,26,49,1691,1020
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Casper Ruud,Aleksandr Shevchenko,6-1 7-6(4),13,88,2625,659
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Jack Draper,Roberto Bautista Agut,3-6 6-3 6-2,14,93,2510,645
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Joao Fonseca,Karen Khachanov,4-6 7-6(7) 6-4,35,16,1240,2450
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Francisco Cerundolo,Benjamin Bonzi,6-4 5-7 7-6(5),20,111,2170,564
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Arthur Rinderknech,Juan Manuel Cerundolo,W/O,28,70,1617,778
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Aleksandar Kovacevic,Corentin Moutet,6-1 6-4,72,33,771,1383
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Gabriel Diallo,Andrey Rublev,6-7(4) 7-6(1) 6-3,38,17,1175,2400
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Novak Djokovic,Kamil Majchrzak,4-6 6-1 6-2,3,57,5280,895
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Valentin Vacherot,Nuno Borges,7-5 7-5,26,49,1691,1020
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Casper Ruud,Alexander Shevchenko,6-1 7-6(4),13,88,2625,659
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Jack Draper,Roberto Bautista Agut,3-6 6-3 6-2,14,93,2510,645
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Joao Fonseca,Karen Khachanov,4-6 7-6(7) 6-4,35,16,1240,2450
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Francisco Cerundolo,Benjamin Bonzi,6-4 5-7 7-6(5),20,111,2170,564
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Arthur Rinderknech,Juan Manuel Cerundolo,W/O,28,70,1617,778
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Aleksandar Kovacevic,Corentin Moutet,6-1 6-4,72,33,771,1383
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Gabriel Diallo,Andrey Rublev,6-7(4) 7-6(1) 6-3,38,17,1175,2400
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Novak Djokovic,Kamil Majchrzak,4-6 6-1 6-2,3,57,5280,895
 Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Carlos Alcaraz,Grigor Dimitrov,6-2 6-3,1,42,13550,1105
 Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Sebastian Baez,Jiri Lehecka,6-4 6-1,53,23,940,1850
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Alex De Minaur,Sebastian Korda,4-6 6-4 6-4,6,37,4235,1220
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Alex De Minaur,Sebastian Korda,4-6 6-4 6-4,6,37,4235,1220
 Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Taylor Fritz,Jacob Fearnley,6-3 6-7(8) 6-1,7,87,4220,662
-Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Rinky Hijikata,Luciano Darderi,4-6 6-2 6-4,117,21,547,2104
+Indian Wells Masters,ATP 1000,2026/03/07,Hard,R64,3,Rinky Hijikata,Luciano Darderi,4-6 6-2 6-4,117,21,547,2104
 Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Cameron Norrie,Mackenzie Mcdonald,6-2 6-3,29,126,1603,498
 Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Alex Michelsen,Ugo Humbert,7-5 6-7(5) 7-6(6),44,34,1085,1285
 Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Alexander Bublik,Vit Kopriva,3-6 7-6(3) 6-2,10,62,3405,848
 Indian Wells Masters,ATP 1000,2026/03/08,Hard,R64,3,Daniil Medvedev,Alejandro Tabilo,6-4 6-2,11,40,3360,1138
 Indian Wells Masters,ATP 1000,2026/03/08,Hard,R32,3,Alexander Zverev,Brandon Nakashima,7-6(2) 5-7 6-4,4,30,4555,1535
 Indian Wells Masters,ATP 1000,2026/03/08,Hard,R32,3,Learner Tien,Ben Shelton,7-6(3) 4-6 6-3,27,8,1685,4010
-Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Jannik Sinner,Denis Shapovalov,6-3 6-2,2,39,10400,1160
-Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Alejandro Davidovich Fokina,Jakub Mensik,6-2 4-6 6-2,19,12,2190,2650
+Indian Wells Masters,ATP 1000,2026/03/08,Hard,R32,3,Jannik Sinner,Denis Shapovalov,6-3 6-2,2,39,10400,1160
+Indian Wells Masters,ATP 1000,2026/03/08,Hard,R32,3,Alejandro Davidovich Fokina,Jakub Mensik,6-2 4-6 6-2,19,12,2190,2650
 Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Joao Fonseca,Tommy Paul,6-2 6-3,35,24,1240,1815
 Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Felix Auger Aliassime,Gabriel Diallo,6-7(5) 6-3 6-3,9,38,3950,1175
 Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Frances Tiafoe,Flavio Cobolli,6-1 6-2,22,15,1870,2480
-Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Arthur Fils,Marton Fucsovics,6-3 7-5,32,56,1440,916
+Indian Wells Masters,ATP 1000,2026/03/08,Hard,R32,3,Arthur Fils,Marton Fucsovics,6-3 7-5,32,56,1440,916
 Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Novak Djokovic,Aleksandar Kovacevic,6-4 1-6 6-4,3,72,5280,771
 Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Cameron Norrie,Alex De Minaur,6-4 6-4,29,6,1603,4235
 Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Rinky Hijikata,Alexander Bublik,6-7(3) 7-6(3) 6-3,117,10,547,3405
 Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Jack Draper,Francisco Cerundolo,6-1 7-5,14,20,2510,2170
-Indian Wells Masters,ATP 1000,2026/03/10,Hard,R32,3,Alex Michelsen,Taylor Fritz,6-4 7-6(6),44,7,1085,4220
-Indian Wells Masters,ATP 1000,2026/03/10,Hard,R32,3,Casper Ruud,Valentin Vacherot,3-6 6-3 6-4,13,26,2625,1691
+Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Alex Michelsen,Taylor Fritz,6-4 7-6(6),44,7,1085,4220
+Indian Wells Masters,ATP 1000,2026/03/09,Hard,R32,3,Casper Ruud,Valentin Vacherot,3-6 6-3 6-4,13,26,2625,1691
 Indian Wells Masters,ATP 1000,2026/03/10,Hard,R32,3,Carlos Alcaraz,Arthur Rinderknech,6-7(6) 6-3 6-2,1,28,13550,1617
 Indian Wells Masters,ATP 1000,2026/03/10,Hard,R32,3,Daniil Medvedev,Sebastian Baez,6-4 6-0,11,53,3360,940
 Indian Wells Masters,ATP 1000,2026/03/10,Hard,R16,3,Arthur Fils,Felix Auger Aliassime,6-3 7-6(9),32,9,1440,3950
 Indian Wells Masters,ATP 1000,2026/03/10,Hard,R16,3,Alexander Zverev,Frances Tiafoe,6-3 6-4,4,22,4555,1870
-Indian Wells Masters,ATP 1000,2026/03/11,Hard,R16,3,Learner Tien,Alejandro Davidovich Fokina,4-6 6-1 7-6(4),27,19,1685,2190
+Indian Wells Masters,ATP 1000,2026/03/10,Hard,R16,3,Learner Tien,Alejandro Davidovich Fokina,4-6 6-1 7-6(4),27,19,1685,2190
 Indian Wells Masters,ATP 1000,2026/03/11,Hard,R16,3,Jannik Sinner,Joao Fonseca,7-6(6) 7-6(4),2,35,10400,1240
 Indian Wells Masters,ATP 1000,2026/03/11,Hard,R16,3,Daniil Medvedev,Alex Michelsen,6-2 6-4,11,44,3360,1085
 Indian Wells Masters,ATP 1000,2026/03/11,Hard,R16,3,Cameron Norrie,Rinky Hijikata,6-4 6-2,29,117,1603,547
-Indian Wells Masters,ATP 1000,2026/03/12,Hard,R16,3,Carlos Alcaraz,Casper Ruud,6-1 7-6(2),1,13,13550,2625
+Indian Wells Masters,ATP 1000,2026/03/11,Hard,R16,3,Carlos Alcaraz,Casper Ruud,6-1 7-6(2),1,13,13550,2625
 Indian Wells Masters,ATP 1000,2026/03/12,Hard,R16,3,Jack Draper,Novak Djokovic,4-6 6-4 7-6(5),14,3,2510,5280
 Indian Wells Masters,ATP 1000,2026/03/12,Hard,QF,3,Alexander Zverev,Arthur Fils,6-2 6-3,4,32,4555,1440
-Indian Wells Masters,ATP 1000,2026/03/13,Hard,QF,3,Jannik Sinner,Learner Tien,6-1 6-2,2,27,10400,1685
+Indian Wells Masters,ATP 1000,2026/03/12,Hard,QF,3,Jannik Sinner,Learner Tien,6-1 6-2,2,27,10400,1685
 Indian Wells Masters,ATP 1000,2026/03/13,Hard,QF,3,Daniil Medvedev,Jack Draper,6-1 7-5,11,14,3360,2510
 Indian Wells Masters,ATP 1000,2026/03/13,Hard,QF,3,Carlos Alcaraz,Cameron Norrie,6-3 6-4,1,29,13550,1603
-Indian Wells Masters,ATP 1000,2026/03/15,Hard,SF,3,Daniil Medvedev,Carlos Alcaraz,6-3 7-6(3),11,1,3360,13550
-Indian Wells Masters,ATP 1000,2026/03/15,Hard,SF,3,Jannik Sinner,Alexander Zverev,6-2 6-4,2,4,10400,4555
+Indian Wells Masters,ATP 1000,2026/03/14,Hard,SF,3,Daniil Medvedev,Carlos Alcaraz,6-3 7-6(3),11,1,3360,13550
+Indian Wells Masters,ATP 1000,2026/03/14,Hard,SF,3,Jannik Sinner,Alexander Zverev,6-2 6-4,2,4,10400,4555
 Indian Wells Masters,ATP 1000,2026/03/15,Hard,F,3,Jannik Sinner,Daniil Medvedev,7-6(6) 7-6(4),2,11,10400,3360
 Miami Masters,ATP 1000,2026/03/19,Hard,R128,3,Roberto Bautista Agut,James Duckworth,7-6(3) 7-6(4),89,80,668,694
 Miami Masters,ATP 1000,2026/03/19,Hard,R128,3,Rafael Jodar,Yannick Hanfmann,6-4 4-6 6-1,109,64,588,835
@@ -755,32 +755,32 @@ Miami Masters,ATP 1000,2026/03/19,Hard,R128,3,Reilly Opelka,Nuno Borges,6-7(6) 6
 Miami Masters,ATP 1000,2026/03/19,Hard,R128,3,Stefanos Tsitsipas,Arthur Fery,6-1 7-6(4),51,174,995,342
 Miami Masters,ATP 1000,2026/03/19,Hard,R128,3,Damir Dzumhur,Ignacio Buse,6-7(6) 7-6(6) 6-1,76,63,723,836
 Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Alex Michelsen,Mattia Bellucci,6-2 6-1,40,77,1135,720
-Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Quentin Halys,Liam Draxl,6-7(4) 6-1 6-1,111,147,580,406
-Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Tomas Machac,Emilio Nava,2-6 6-4 6-1,48,74,1000,741
-Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Kamil Majchrzak,Miomir Kecmanovic,4-6 6-3 6-1,57,58,905,895
-Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Alejandro Tabilo,Francisco Comesana,6-4 6-2,41,82,1118,679
+Miami Masters,ATP 1000,2026/03/19,Hard,R128,3,Quentin Halys,Liam Draxl,6-7(4) 6-1 6-1,111,147,580,406
+Miami Masters,ATP 1000,2026/03/19,Hard,R128,3,Tomas Machac,Emilio Nava,2-6 6-4 6-1,48,74,1000,741
+Miami Masters,ATP 1000,2026/03/19,Hard,R128,3,Kamil Majchrzak,Miomir Kecmanovic,4-6 6-3 6-1,57,58,905,895
+Miami Masters,ATP 1000,2026/03/19,Hard,R128,3,Alejandro Tabilo,Francisco Comesana,6-4 6-2,41,82,1118,679
 Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Terence Atmane,Daniel Altmaier,6-4 6-2,53,55,968,906
 Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Rei Sakamoto,Aleksandar Kovacevic,6-4 3-6 7-6(7),164,92,366,661
 Miami Masters,ATP 1000,2026/03/20,Hard,R64,3,Tommy Paul,Adrian Mannarino,6-2 2-6 6-4,23,43,1765,1060
 Miami Masters,ATP 1000,2026/03/20,Hard,R64,3,Ethan Quinn,Casper Ruud,6-4 7-6(7),56,12,906,2715
 Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Marton Fucsovics,Christopher O'connell,7-6(6) 6-3,54,130,959,493
 Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Thiago Agustin Tirante,Valentin Royer,7-5 6-7(9) 7-6(5),81,69,691,795
-Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Taylor Fritz,Botic Van De Zandschulp,6-3 6-7(2) 6-3,7,65,4170,823
-Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Matteo Berrettini,Alexander Bublik,6-4 6-4,68,11,800,3385
-Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Karen Khachanov,Roberto Bautista Agut,6-3 6-3,15,89,2410,668
-Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Reilly Opelka,Jack Draper,7-6(3) 7-6(0),67,26,803,1710
-Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Arthur Fils,Darwin Blanch,6-2 6-3,31,272,1440,193
-Miami Masters,ATP 1000,2026/03/21,Hard,R128,3,Adam Walton,Sebastian Baez,6-2 6-2,85,52,674,980
+Miami Masters,ATP 1000,2026/03/20,Hard,R64,3,Taylor Fritz,Botic Van De Zandschulp,6-3 6-7(2) 6-3,7,65,4170,823
+Miami Masters,ATP 1000,2026/03/20,Hard,R64,3,Matteo Berrettini,Alexander Bublik,6-4 6-4,68,11,800,3385
+Miami Masters,ATP 1000,2026/03/20,Hard,R64,3,Karen Khachanov,Roberto Bautista Agut,6-3 6-3,15,89,2410,668
+Miami Masters,ATP 1000,2026/03/20,Hard,R64,3,Reilly Opelka,Jack Draper,7-6(3) 7-6(0),67,26,803,1710
+Miami Masters,ATP 1000,2026/03/20,Hard,R64,3,Arthur Fils,Darwin Blanch,6-2 6-3,31,272,1440,193
+Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Adam Walton,Sebastian Baez,6-2 6-2,85,52,674,980
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Carlos Alcaraz,Joao Fonseca,6-4 6-4,1,39,13550,1135
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Sebastian Korda,Camilo Ugo Carabelli,6-0 6-3,36,66,1200,810
-Miami Masters,ATP 1000,2026/03/21,Hard,R128,3,Arthur Cazaux,Tomas Barrios Vera,7-5 6-4,73,119,754,551
+Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Arthur Cazaux,Tomas Barrios Vera,7-5 6-4,73,119,754,551
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Martin Landaluce,Luciano Darderi,6-3 6-7(4) 6-4,151,18,394,2084
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Stefanos Tsitsipas,Alex De Minaur,6-3 7-6(3),51,6,995,4185
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Raphael Collignon,Flavio Cobolli,7-5 6-3,72,14,768,2520
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Jiri Lehecka,Moise Kouame,6-2 7-5,22,385,1850,122
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Valentin Vacherot,Mariano Navone,6-3 6-4,25,61,1741,855
-Miami Masters,ATP 1000,2026/03/21,Hard,R128,3,Gabriel Diallo,Yibing Wu,6-2 7-6(3),37,118,1185,559
-Miami Masters,ATP 1000,2026/03/21,Hard,R128,3,Aleksandr Shevchenko,Matteo Arnaldi,7-6(5) 6-7(5) 6-2,84,101,679,625
+Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Gabriel Diallo,Yibing Wu,6-2 7-6(3),37,118,1185,559
+Miami Masters,ATP 1000,2026/03/20,Hard,R128,3,Alexander Shevchenko,Matteo Arnaldi,7-6(5) 6-7(5) 6-2,84,101,679,625
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Kamil Majchrzak,Learner Tien,6-2 4-6 6-2,57,21,905,1860
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Rafael Jodar,Aleksandar Vukic,6-1 6-2,109,93,588,656
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Jannik Sinner,Damir Dzumhur,6-3 6-3,2,76,11400,723
@@ -789,55 +789,55 @@ Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Tomas Martin Etcheverry,Zizou Bergs
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Daniil Medvedev,Rei Sakamoto,6-7(10) 6-3 6-1,10,164,3610,366
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Felix Auger Aliassime,Marton Fucsovics,7-6(3) 7-5,8,54,4000,959
 Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Corentin Moutet,Tomas Machac,6-0 1-6 6-4,33,48,1383,1000
-Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Jakub Mensik,Adam Walton,3-6 6-2 6-4,13,85,2650,674
-Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Alejandro Tabilo,Andrey Rublev,6-7(5) 6-2 6-4,41,16,1118,2400
-Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Alex Michelsen,Cameron Norrie,7-5 6-7(4) 6-4,40,24,1135,1753
-Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Terence Atmane,Arthur Rinderknech,7-6(4) 6-3,53,27,968,1657
-Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Aleksandr Shevchenko,Ben Shelton,6-7(3) 7-6(3) 6-3,84,9,679,3860
-Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Francisco Cerundolo,Thiago Agustin Tirante,6-4 6-2,19,81,2020,691
-Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Frances Tiafoe,Arthur Cazaux,7-6(1) 6-1,20,73,1920,754
-Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Ugo Humbert,Gabriel Diallo,6-1 6-4,34,37,1245,1185
+Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Jakub Mensik,Adam Walton,3-6 6-2 6-4,13,85,2650,674
+Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Alejandro Tabilo,Andrey Rublev,6-7(5) 6-2 6-4,41,16,1118,2400
+Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Alex Michelsen,Cameron Norrie,7-5 6-7(4) 6-4,40,24,1135,1753
+Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Terence Atmane,Arthur Rinderknech,7-6(4) 6-3,53,27,968,1657
+Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Alexander Shevchenko,Ben Shelton,6-7(3) 7-6(3) 6-3,84,9,679,3860
+Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Francisco Cerundolo,Thiago Agustin Tirante,6-4 6-2,19,81,2020,691
+Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Frances Tiafoe,Arthur Cazaux,7-6(1) 6-1,20,73,1920,754
+Miami Masters,ATP 1000,2026/03/21,Hard,R64,3,Ugo Humbert,Gabriel Diallo,6-1 6-4,34,37,1245,1185
 Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Marin Cilic,Brandon Nakashima,2-6 6-4 7-6(7),49,30,1000,1485
 Miami Masters,ATP 1000,2026/03/22,Hard,R64,3,Alexander Zverev,Martin Damm,6-2 6-4,4,133,4905,469
 Miami Masters,ATP 1000,2026/03/22,Hard,R32,3,Jiri Lehecka,Ethan Quinn,6-3 7-6(6),22,56,1850,906
 Miami Masters,ATP 1000,2026/03/22,Hard,R32,3,Sebastian Korda,Carlos Alcaraz,6-3 5-7 6-4,36,1,1200,13550
 Miami Masters,ATP 1000,2026/03/22,Hard,R32,3,Taylor Fritz,Reilly Opelka,6-3 6-4,7,67,4170,803
 Miami Masters,ATP 1000,2026/03/22,Hard,R32,3,Tomas Martin Etcheverry,Rafael Jodar,7-5 6-4,32,109,1430,588
-Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Martin Landaluce,Karen Khachanov,6-3 7-6(2),151,15,394,2410
-Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Tommy Paul,Raphael Collignon,6-2 3-6 7-6(5),23,72,1765,768
+Miami Masters,ATP 1000,2026/03/22,Hard,R32,3,Martin Landaluce,Karen Khachanov,6-3 7-6(2),151,15,394,2410
+Miami Masters,ATP 1000,2026/03/22,Hard,R32,3,Tommy Paul,Raphael Collignon,6-2 3-6 7-6(5),23,72,1765,768
 Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Arthur Fils,Stefanos Tsitsipas,6-0 6-1,31,51,1440,995
 Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Valentin Vacherot,Matteo Berrettini,7-6(5) 6-4,25,68,1741,800
-Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Ugo Humbert,Aleksandr Shevchenko,6-4 7-6(2),34,84,1245,679
+Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Ugo Humbert,Alexander Shevchenko,6-4 7-6(2),34,84,1245,679
 Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Terence Atmane,Felix Auger Aliassime,6-3 1-6 6-3,53,8,968,4000
 Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Francisco Cerundolo,Daniil Medvedev,6-0 4-6 7-5,19,10,2020,3610
 Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Frances Tiafoe,Jakub Mensik,7-6(4) 4-6 7-6(11),20,13,1920,2650
-Miami Masters,ATP 1000,2026/03/24,Hard,R32,3,Jannik Sinner,Corentin Moutet,6-1 6-4,2,33,11400,1383
-Miami Masters,ATP 1000,2026/03/24,Hard,R32,3,Alexander Zverev,Marin Cilic,6-2 5-7 6-4,4,49,4905,1000
-Miami Masters,ATP 1000,2026/03/24,Hard,R32,3,Quentin Halys,Kamil Majchrzak,7-6(4) 6-1,111,57,580,905
-Miami Masters,ATP 1000,2026/03/24,Hard,R32,3,Alex Michelsen,Alejandro Tabilo,3-6 6-3 6-4,40,41,1135,1118
+Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Jannik Sinner,Corentin Moutet,6-1 6-4,2,33,11400,1383
+Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Alexander Zverev,Marin Cilic,6-2 5-7 6-4,4,49,4905,1000
+Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Quentin Halys,Kamil Majchrzak,7-6(4) 6-1,111,57,580,905
+Miami Masters,ATP 1000,2026/03/23,Hard,R32,3,Alex Michelsen,Alejandro Tabilo,3-6 6-3 6-4,40,41,1135,1118
 Miami Masters,ATP 1000,2026/03/24,Hard,R16,3,Martin Landaluce,Sebastian Korda,2-6 7-6(6) 6-4,151,36,394,1200
 Miami Masters,ATP 1000,2026/03/24,Hard,R16,3,Jiri Lehecka,Taylor Fritz,6-4 6-7(4) 6-2,22,7,1850,4170
 Miami Masters,ATP 1000,2026/03/24,Hard,R16,3,Arthur Fils,Valentin Vacherot,6-4 6-7(4) 6-4,31,25,1440,1741
 Miami Masters,ATP 1000,2026/03/24,Hard,R16,3,Jannik Sinner,Alex Michelsen,7-5 7-6(4),2,40,11400,1135
 Miami Masters,ATP 1000,2026/03/24,Hard,R16,3,Tommy Paul,Tomas Martin Etcheverry,6-1 6-3,23,32,1765,1430
-Miami Masters,ATP 1000,2026/03/25,Hard,R16,3,Frances Tiafoe,Terence Atmane,6-4 1-6 6-4,20,53,1920,968
+Miami Masters,ATP 1000,2026/03/24,Hard,R16,3,Frances Tiafoe,Terence Atmane,6-4 1-6 6-4,20,53,1920,968
 Miami Masters,ATP 1000,2026/03/25,Hard,R16,3,Francisco Cerundolo,Ugo Humbert,6-4 6-3,19,34,2020,1245
 Miami Masters,ATP 1000,2026/03/25,Hard,R16,3,Alexander Zverev,Quentin Halys,7-6(4) 7-6(1),4,111,4905,580
 Miami Masters,ATP 1000,2026/03/25,Hard,QF,3,Jiri Lehecka,Martin Landaluce,7-6(1) 7-5,22,151,1850,394
 Miami Masters,ATP 1000,2026/03/26,Hard,QF,3,Arthur Fils,Tommy Paul,6-7(3) 7-6(4) 7-6(6),31,23,1440,1765
 Miami Masters,ATP 1000,2026/03/26,Hard,QF,3,Jannik Sinner,Frances Tiafoe,6-2 6-2,2,20,11400,1920
-Miami Masters,ATP 1000,2026/03/27,Hard,QF,3,Alexander Zverev,Francisco Cerundolo,6-1 6-2,4,19,4905,2020
+Miami Masters,ATP 1000,2026/03/26,Hard,QF,3,Alexander Zverev,Francisco Cerundolo,6-1 6-2,4,19,4905,2020
 Miami Masters,ATP 1000,2026/03/27,Hard,SF,3,Jiri Lehecka,Arthur Fils,6-2 6-2,22,31,1850,1440
-Miami Masters,ATP 1000,2026/03/28,Hard,SF,3,Jannik Sinner,Alexander Zverev,6-3 7-6(4),2,4,11400,4905
+Miami Masters,ATP 1000,2026/03/27,Hard,SF,3,Jannik Sinner,Alexander Zverev,6-3 7-6(4),2,4,11400,4905
 Miami Masters,ATP 1000,2026/03/29,Hard,F,3,Jannik Sinner,Jiri Lehecka,6-4 6-4,2,22,11400,1850
 Marrakech,ATP 250,2026/03/30,Clay,R32,3,Yannick Hanfmann,Jesper De Jong,7-6(6) 6-4,61,99,857,625
 Marrakech,ATP 250,2026/03/30,Clay,R32,3,Taha Baadi,Aleksandar Vukic,6-2 3-6 6-1,587,84,64,663
 Marrakech,ATP 250,2026/03/30,Clay,R32,3,Karim Bennani,Quentin Halys,6-4 6-7(5) 6-2,731,90,41,650
-Houston,ATP 250,2026/03/31,Clay,R32,3,Thiago Agustin Tirante,Colton Smith,6-0 6-3,83,164,673,371
-Houston,ATP 250,2026/03/31,Clay,R32,3,Mackenzie Mcdonald,Jenson Brooksby,6-4 6-2,125,41,501,1115
-Houston,ATP 250,2026/03/31,Clay,R32,3,Alex Bolt,Yibing Wu,7-6(6) 6-2,165,118,369,559
-Houston,ATP 250,2026/03/31,Clay,R32,3,Zhizhen Zhang,Jack Pinnington Jones,6-1 6-3,263,138,205,456
-Houston,ATP 250,2026/03/31,Clay,R32,3,Adolfo Daniel Vallejo,Zachary Svajda,6-1 6-4,101,82,621,674
+Houston,ATP 250,2026/03/30,Clay,R32,3,Thiago Agustin Tirante,Colton Smith,6-0 6-3,83,164,673,371
+Houston,ATP 250,2026/03/30,Clay,R32,3,Mackenzie Mcdonald,Jenson Brooksby,6-4 6-2,125,41,501,1115
+Houston,ATP 250,2026/03/30,Clay,R32,3,Alex Bolt,Yibing Wu,7-6(6) 6-2,165,118,369,559
+Houston,ATP 250,2026/03/30,Clay,R32,3,Zhizhen Zhang,Jack Pinnington Jones,6-1 6-3,263,138,205,456
+Houston,ATP 250,2026/03/30,Clay,R32,3,Adolfo Daniel Vallejo,Zachary Svajda,6-1 6-4,101,82,621,674
 Marrakech,ATP 250,2026/03/31,Clay,R32,3,Kamil Majchrzak,Juan Manuel Cerundolo,7-6(3) 3-6 6-3,53,69,955,776
 Marrakech,ATP 250,2026/03/31,Clay,R32,3,Mattia Bellucci,Reda Bennani,6-3 3-6 6-4,73,555,740,70
 Marrakech,ATP 250,2026/03/31,Clay,R32,3,Alexandre Muller,Federico Cina,6-2 6-3,94,208,645,285
@@ -849,18 +849,18 @@ Bucharest,ATP 250,2026/03/31,Clay,R32,3,Titouan Droguet,Roberto Bautista Agut,6-
 Bucharest,ATP 250,2026/03/31,Clay,R32,3,Elmer Moller,Adrian Boitan,6-3 7-5,134,306,478,167
 Bucharest,ATP 250,2026/03/31,Clay,R32,3,Dino Prizmic,Nikoloz Basilashvili,6-4 6-2,112,129,585,493
 Bucharest,ATP 250,2026/03/31,Clay,R32,3,Stefanos Sakellaridis,Jan Choinski,6-3 6-4,225,120,252,534
-Bucharest,ATP 250,2026/03/31,Clay,R32,3,Aleksandr Shevchenko,Radu David Turcanu,6-2 6-4,76,659,716,52
-Marrakech,ATP 250,2026/04/01,Clay,R32,3,Ignacio Buse,Matteo Berrettini,7-6(5) 6-7(2) 6-4,59,91,864,650
-Marrakech,ATP 250,2026/04/01,Clay,R32,3,Rafael Jodar,Dusan Lajovic,6-3 6-4,89,132,652,486
-Marrakech,ATP 250,2026/04/01,Clay,R32,3,Camilo Ugo Carabelli,Timofey Skatov,6-7(2) 6-3 6-4,67,202,780,292
-Bucharest,ATP 250,2026/04/01,Clay,R32,3,Daniel Altmaier,Pedro Martinez,6-1 6-4,52,113,960,580
-Bucharest,ATP 250,2026/04/01,Clay,R32,3,Sebastian Baez,Vilius Gaubas,6-3 6-1,50,108,980,603
-Bucharest,ATP 250,2026/04/01,Clay,R32,3,Daniel Merida,Otto Virtanen,7-6(4) 5-7 7-5,136,123,458,512
-Bucharest,ATP 250,2026/04/01,Clay,R32,3,Alex Molcan,Matteo Arnaldi,6-3 6-1,189,107,314,605
-Houston,ATP 250,2026/04/01,Clay,R32,3,Brandon Nakashima,Martin Damm,7-6(0) 6-2,33,126,1395,499
-Houston,ATP 250,2026/04/01,Clay,R32,3,Nishesh Basavareddy,Liam Draxl,6-3 2-6 6-4,193,147,306,430
-Marrakech,ATP 250,2026/04/01,Clay,R32,3,Luca Van Assche,Hugo Gaston,6-4 7-6(5),109,116,601,564
-Houston,ATP 250,2026/04/01,Clay,R32,3,Alexei Popyrin,Patrick Kypson,4-6 6-4 6-3,45,96,1010,640
+Bucharest,ATP 250,2026/03/31,Clay,R32,3,Alexander Shevchenko,Radu David Turcanu,6-2 6-4,76,659,716,52
+Marrakech,ATP 250,2026/03/31,Clay,R32,3,Ignacio Buse,Matteo Berrettini,7-6(5) 6-7(2) 6-4,59,91,864,650
+Marrakech,ATP 250,2026/03/31,Clay,R32,3,Rafael Jodar,Dusan Lajovic,6-3 6-4,89,132,652,486
+Marrakech,ATP 250,2026/03/31,Clay,R32,3,Camilo Ugo Carabelli,Timofey Skatov,6-7(2) 6-3 6-4,67,202,780,292
+Bucharest,ATP 250,2026/03/31,Clay,R32,3,Daniel Altmaier,Pedro Martinez,6-1 6-4,52,113,960,580
+Bucharest,ATP 250,2026/03/31,Clay,R32,3,Sebastian Baez,Vilius Gaubas,6-3 6-1,50,108,980,603
+Bucharest,ATP 250,2026/03/31,Clay,R32,3,Daniel Merida,Otto Virtanen,7-6(4) 5-7 7-5,136,123,458,512
+Bucharest,ATP 250,2026/03/31,Clay,R32,3,Alex Molcan,Matteo Arnaldi,6-3 6-1,189,107,314,605
+Houston,ATP 250,2026/03/31,Clay,R32,3,Brandon Nakashima,Martin Damm,7-6(0) 6-2,33,126,1395,499
+Houston,ATP 250,2026/03/31,Clay,R32,3,Nishesh Basavareddy,Liam Draxl,6-3 2-6 6-4,193,147,306,430
+Marrakech,ATP 250,2026/03/31,Clay,R32,3,Luca Van Assche,Hugo Gaston,6-4 7-6(5),109,116,601,564
+Houston,ATP 250,2026/03/31,Clay,R32,3,Alexei Popyrin,Patrick Kypson,4-6 6-4 6-3,45,96,1010,640
 Marrakech,ATP 250,2026/04/01,Clay,R16,3,Yannick Hanfmann,Karim Bennani,6-4 6-7(3) 6-2,61,731,857,41
 Marrakech,ATP 250,2026/04/01,Clay,R16,3,Luciano Darderi,Mattia Bellucci,6-4 6-2,19,73,2050,740
 Marrakech,ATP 250,2026/04/01,Clay,R16,3,Corentin Moutet,Taha Baadi,6-0 6-2,32,587,1403,64
@@ -869,24 +869,24 @@ Marrakech,ATP 250,2026/04/01,Clay,R32,3,Vit Kopriva,Hamad Medjedovic,6-7(4) 7-5 
 Bucharest,ATP 250,2026/04/01,Clay,R16,3,Alex Molcan,Gabriel Diallo,6-2 6-2,189,36,314,1175
 Bucharest,ATP 250,2026/04/01,Clay,R16,3,Damir Dzumhur,Nuno Borges,7-6(1) 6-4,74,48,731,995
 Bucharest,ATP 250,2026/04/01,Clay,R16,3,Mariano Navone,Elmer Moller,6-2 6-1,60,134,860,478
-Bucharest,ATP 250,2026/04/01,Clay,R16,3,Botic Van De Zandschulp,Aleksandr Shevchenko,7-5 6-1,62,76,841,716
-Houston,ATP 250,2026/04/01,Clay,R32,3,Tomas Martin Etcheverry,Federico Agustin Gomez,1-6 6-1 6-4,31,182,1500,331
-Houston,ATP 250,2026/04/01,Clay,R32,3,Alex Michelsen,Coleman Wong,6-4 6-2,35,124,1225,503
-Houston,ATP 250,2026/04/01,Clay,R32,3,Rinky Hijikata,Aleksandar Kovacevic,6-4 6-2,102,85,619,661
+Bucharest,ATP 250,2026/04/01,Clay,R16,3,Botic Van De Zandschulp,Alexander Shevchenko,7-5 6-1,62,76,841,716
+Houston,ATP 250,2026/03/31,Clay,R32,3,Tomas Martin Etcheverry,Federico Agustin Gomez,1-6 6-1 6-4,31,182,1500,331
+Houston,ATP 250,2026/03/31,Clay,R32,3,Alex Michelsen,Coleman Wong,6-4 6-2,35,124,1225,503
+Houston,ATP 250,2026/03/31,Clay,R32,3,Rinky Hijikata,Aleksandar Kovacevic,6-4 6-2,102,85,619,661
 Houston,ATP 250,2026/04/01,Clay,R32,3,Roman Andres Burruchaga,Adam Walton,6-2 6-3,77,105,703,614
 Marrakech,ATP 250,2026/04/02,Clay,R16,3,Alexandre Muller,Vit Kopriva,6-3 7-6(3),94,70,645,763
-Houston,ATP 250,2026/04/02,Clay,R16,3,Tommy Paul,Adolfo Daniel Vallejo,3-6 6-4 6-4,21,101,1915,621
-Houston,ATP 250,2026/04/02,Clay,R16,3,Ben Shelton,Zhizhen Zhang,7-6(5) 7-6(3),9,263,3860,205
-Houston,ATP 250,2026/04/02,Clay,R16,3,Tomas Martin Etcheverry,Alex Bolt,6-7(5) 6-0 6-3,31,165,1500,369
-Houston,ATP 250,2026/04/02,Clay,R16,3,Thiago Agustin Tirante,Mackenzie Mcdonald,6-2 6-0,83,125,673,501
-Marrakech,ATP 250,2026/04/03,Clay,R16,3,Rafael Jodar,Tomas Machac,6-4 4-6 6-3,89,55,652,930
-Marrakech,ATP 250,2026/04/03,Clay,R16,3,Camilo Ugo Carabelli,Ignacio Buse,6-3 3-6 7-5,67,59,780,864
-Houston,ATP 250,2026/04/03,Clay,R16,3,Learner Tien,Nishesh Basavareddy,6-3 3-6 6-1,22,193,1845,306
-Houston,ATP 250,2026/04/03,Clay,R16,3,Roman Andres Burruchaga,Brandon Nakashima,6-4 2-6 6-4,77,33,703,1395
+Houston,ATP 250,2026/04/01,Clay,R16,3,Tommy Paul,Adolfo Daniel Vallejo,3-6 6-4 6-4,21,101,1915,621
+Houston,ATP 250,2026/04/01,Clay,R16,3,Ben Shelton,Zhizhen Zhang,7-6(5) 7-6(3),9,263,3860,205
+Houston,ATP 250,2026/04/01,Clay,R16,3,Tomas Martin Etcheverry,Alex Bolt,6-7(5) 6-0 6-3,31,165,1500,369
+Houston,ATP 250,2026/04/01,Clay,R16,3,Thiago Agustin Tirante,Mackenzie Mcdonald,6-2 6-0,83,125,673,501
+Marrakech,ATP 250,2026/04/02,Clay,R16,3,Rafael Jodar,Tomas Machac,6-4 4-6 6-3,89,55,652,930
+Marrakech,ATP 250,2026/04/02,Clay,R16,3,Camilo Ugo Carabelli,Ignacio Buse,6-3 3-6 7-5,67,59,780,864
+Houston,ATP 250,2026/04/02,Clay,R16,3,Learner Tien,Nishesh Basavareddy,6-3 3-6 6-1,22,193,1845,306
+Houston,ATP 250,2026/04/02,Clay,R16,3,Roman Andres Burruchaga,Brandon Nakashima,6-4 2-6 6-4,77,33,703,1395
 Marrakech,ATP 250,2026/04/03,Clay,QF,3,Luciano Darderi,Yannick Hanfmann,W/O,19,61,2050,857
-Marrakech,ATP 250,2026/04/03,Clay,R16,3,Luca Van Assche,Tallon Griekspoor,6-4 1-6 6-3,109,30,601,1585
-Houston,ATP 250,2026/04/03,Clay,R16,3,Alexei Popyrin,Alex Michelsen,6-0 4-6 6-1,45,35,1010,1225
-Houston,ATP 250,2026/04/03,Clay,R16,3,Frances Tiafoe,Rinky Hijikata,6-4 3-6 6-2,18,102,2070,619
+Marrakech,ATP 250,2026/04/02,Clay,R16,3,Luca Van Assche,Tallon Griekspoor,6-4 1-6 6-3,109,30,601,1585
+Houston,ATP 250,2026/04/02,Clay,R16,3,Alexei Popyrin,Alex Michelsen,6-0 4-6 6-1,45,35,1010,1225
+Houston,ATP 250,2026/04/02,Clay,R16,3,Frances Tiafoe,Rinky Hijikata,6-4 3-6 6-2,18,102,2070,619
 Marrakech,ATP 250,2026/04/03,Clay,QF,3,Camilo Ugo Carabelli,Luca Van Assche,0-6 6-3 6-2,67,109,780,601
 Marrakech,ATP 250,2026/04/03,Clay,QF,3,Marco Trungelliti,Corentin Moutet,4-6 6-3 6-4,117,32,561,1403
 Marrakech,ATP 250,2026/04/03,Clay,QF,3,Rafael Jodar,Alexandre Muller,6-2 2-0 RET,89,94,652,645
@@ -897,17 +897,17 @@ Bucharest,ATP 250,2026/04/03,Clay,R16,3,Daniel Merida,Adrian Mannarino,4-6 6-2 6
 Bucharest,ATP 250,2026/04/03,Clay,R16,3,Titouan Droguet,Sebastian Baez,6-4 6-4,122,50,528,980
 Bucharest,ATP 250,2026/04/03,Clay,R16,3,Fabian Marozsan,Stefanos Sakellaridis,7-6(3) 7-5,47,225,1005,252
 Bucharest,ATP 250,2026/04/03,Clay,R16,3,Daniel Altmaier,Dino Prizmic,3-6 7-6(1) 7-6(7),52,112,960,585
-Bucharest,ATP 250,2026/04/04,Clay,QF,3,Fabian Marozsan,Daniel Altmaier,6-2 7-6(5),47,52,1005,960
-Houston,ATP 250,2026/04/04,Clay,QF,3,Thiago Agustin Tirante,Ben Shelton,6-7(5) 6-3 6-4,83,9,673,3860
-Houston,ATP 250,2026/04/04,Clay,QF,3,Frances Tiafoe,Alexei Popyrin,3-6 6-4 7-6(6),18,45,2070,1010
-Houston,ATP 250,2026/04/04,Clay,QF,3,Roman Andres Burruchaga,Learner Tien,7-5 6-4,77,22,703,1845
-Houston,ATP 250,2026/04/04,Clay,QF,3,Tommy Paul,Tomas Martin Etcheverry,6-4 6-2,21,31,1915,1500
+Bucharest,ATP 250,2026/04/03,Clay,QF,3,Fabian Marozsan,Daniel Altmaier,6-2 7-6(5),47,52,1005,960
+Houston,ATP 250,2026/04/03,Clay,QF,3,Thiago Agustin Tirante,Ben Shelton,6-7(5) 6-3 6-4,83,9,673,3860
+Houston,ATP 250,2026/04/03,Clay,QF,3,Frances Tiafoe,Alexei Popyrin,3-6 6-4 7-6(6),18,45,2070,1010
+Houston,ATP 250,2026/04/03,Clay,QF,3,Roman Andres Burruchaga,Learner Tien,7-5 6-4,77,22,703,1845
+Houston,ATP 250,2026/04/03,Clay,QF,3,Tommy Paul,Tomas Martin Etcheverry,6-4 6-2,21,31,1915,1500
 Marrakech,ATP 250,2026/04/04,Clay,SF,3,Rafael Jodar,Camilo Ugo Carabelli,6-2 6-1,89,67,652,780
 Marrakech,ATP 250,2026/04/04,Clay,SF,3,Marco Trungelliti,Luciano Darderi,6-4 7-6(2),117,19,561,2050
 Bucharest,ATP 250,2026/04/04,Clay,SF,3,Daniel Merida,Fabian Marozsan,6-7(4) 6-3 6-1,136,47,458,1005
 Bucharest,ATP 250,2026/04/04,Clay,SF,3,Mariano Navone,Botic Van De Zandschulp,5-7 7-6(3) 7-5,60,62,860,841
-Houston,ATP 250,2026/04/05,Clay,SF,3,Tommy Paul,Frances Tiafoe,7-5 4-6 7-6(7),21,18,1915,2070
-Houston,ATP 250,2026/04/05,Clay,SF,3,Roman Andres Burruchaga,Thiago Agustin Tirante,6-1 6-1,77,83,703,673
+Houston,ATP 250,2026/04/04,Clay,SF,3,Tommy Paul,Frances Tiafoe,7-5 4-6 7-6(7),21,18,1915,2070
+Houston,ATP 250,2026/04/04,Clay,SF,3,Roman Andres Burruchaga,Thiago Agustin Tirante,6-1 6-1,77,83,703,673
 Marrakech,ATP 250,2026/04/05,Clay,F,3,Rafael Jodar,Marco Trungelliti,6-3 6-2,89,117,652,561
 Houston,ATP 250,2026/04/05,Clay,F,3,Tommy Paul,Roman Andres Burruchaga,6-1 3-6 7-5,21,77,1915,703
 Bucharest,ATP 250,2026/04/05,Clay,F,3,Mariano Navone,Daniel Merida,6-2 4-6 7-5,60,136,860,458
@@ -933,7 +933,7 @@ Monte Carlo,ATP 1000,2026/04/07,Clay,R64,3,Hubert Hurkacz,Luciano Darderi,7-6(4)
 Monte Carlo,ATP 1000,2026/04/07,Clay,R64,3,Tomas Martin Etcheverry,Grigor Dimitrov,6-4 2-6 6-3,30,93,1540,645
 Monte Carlo,ATP 1000,2026/04/07,Clay,R32,3,Carlos Alcaraz,Sebastian Baez,6-1 6-3,1,65,13590,840
 Monte Carlo,ATP 1000,2026/04/07,Clay,R64,3,Terence Atmane,Ethan Quinn,6-1 6-4,45,54,1058,911
-Monte Carlo,ATP 1000,2026/04/07,Clay,R64,3,Marin Cilic,Aleksandr Shevchenko,6-1 6-3,51,77,950,727
+Monte Carlo,ATP 1000,2026/04/07,Clay,R64,3,Marin Cilic,Alexander Shevchenko,6-1 6-3,51,77,950,727
 Monte Carlo,ATP 1000,2026/04/07,Clay,R64,3,Fabian Marozsan,Damir Dzumhur,6-2 6-1,43,81,1095,681
 Monte Carlo,ATP 1000,2026/04/07,Clay,R32,3,Alex De Minaur,Cameron Norrie,7-6(5) 2-6 6-2,6,24,4095,1753
 Monte Carlo,ATP 1000,2026/04/07,Clay,R32,3,Alexander Bublik,Gael Monfils,6-4 6-4,11,199,3345,290
@@ -1006,7 +1006,7 @@ Barcelona,ATP 500,2026/04/15,Clay,R16,3,Nuno Borges,Tomas Martin Etcheverry,6-3 
 Munich,ATP 500,2026/04/15,Clay,R16,3,Vit Kopriva,Luciano Darderi,2-6 6-4 6-1,78,21,738,1920
 Barcelona,ATP 500,2026/04/15,Clay,R16,3,Cameron Norrie,Ethan Quinn,6-3 4-6 6-4,24,50,1778,927
 Barcelona,ATP 500,2026/04/15,Clay,R16,3,Rafael Jodar,Camilo Ugo Carabelli,6-3 6-3,55,64,886,825
-Barcelona,ATP 500,2026/04/15,Clay,R16,3,Tomas Machac,Carlos Alcaraz,W/O,47,2,980,13240
+Barcelona,ATP 500,2026/04/16,Clay,R16,3,Tomas Machac,Carlos Alcaraz,W/O,47,2,980,13240
 Munich,ATP 500,2026/04/16,Clay,R16,3,Alexander Zverev,Gabriel Diallo,6-1 6-2,3,37,5555,1175
 Munich,ATP 500,2026/04/16,Clay,R16,3,Francisco Cerundolo,Botic Van De Zandschulp,6-3 6-0,19,49,2020,931
 Munich,ATP 500,2026/04/16,Clay,R16,3,Alex Molcan,Daniel Altmaier,6-4 7-6(10),166,56,376,880
@@ -1051,7 +1051,7 @@ Madrid Masters,ATP 1000,2026/04/23,Clay,R128,3,Pablo Carreno Busta,Marton Fucsov
 Madrid Masters,ATP 1000,2026/04/23,Clay,R128,3,Martin Damm,Alexei Popyrin,7-6(7) 6-4,126,56,499,870
 Madrid Masters,ATP 1000,2026/04/23,Clay,R128,3,Yannick Hanfmann,Marcos Giron,6-4 6-7(3) 7-5,60,76,857,750
 Madrid Masters,ATP 1000,2026/04/23,Clay,R128,3,Fabian Marozsan,Ethan Quinn,7-6(5) 7-6(6),50,48,955,977
-Madrid Masters,ATP 1000,2026/04/23,Clay,R128,3,Jaume Munar,Aleksandr Shevchenko,6-4 6-1,38,82,1135,704
+Madrid Masters,ATP 1000,2026/04/23,Clay,R128,3,Jaume Munar,Alexander Shevchenko,6-4 6-1,38,82,1135,704
 Madrid Masters,ATP 1000,2026/04/23,Clay,R128,3,Mariano Navone,Nuno Borges,6-3 6-4,45,49,1055,970
 Madrid Masters,ATP 1000,2026/04/23,Clay,R128,3,Juan Manuel Cerundolo,Daniel Altmaier,6-4 6-4,67,55,816,880
 Madrid Masters,ATP 1000,2026/04/23,Clay,R128,3,Vilius Gaubas,Sebastian Baez,7-5 6-1,124,64,503,840
@@ -1088,10 +1088,10 @@ Madrid Masters,ATP 1000,2026/04/25,Clay,R64,3,Alexander Blockx,Brandon Nakashima
 Madrid Masters,ATP 1000,2026/04/25,Clay,R64,3,Flavio Cobolli,Camilo Ugo Carabelli,6-7(7) 6-1 6-4,13,57,2600,865
 Madrid Masters,ATP 1000,2026/04/25,Clay,R64,3,Alexander Zverev,Mariano Navone,6-1 3-6 6-3,3,45,5255,1055
 Madrid Masters,ATP 1000,2026/04/25,Clay,R64,3,Adolfo Daniel Vallejo,Learner Tien,6-4 6-3,96,21,640,1885
-Madrid Masters,ATP 1000,2026/04/26,Clay,R64,3,Stefanos Tsitsipas,Alexander Bublik,6-2 7-5,80,11,715,3445
-Madrid Masters,ATP 1000,2026/04/26,Clay,R64,3,Daniil Medvedev,Fabian Marozsan,6-2 6-7(3) 6-4,10,50,3560,955
-Madrid Masters,ATP 1000,2026/04/26,Clay,R64,3,Daniel Merida,Corentin Moutet,6-3 6-4,102,30,632,1433
-Madrid Masters,ATP 1000,2026/04/26,Clay,R64,3,Nicolai Budkov Kjaer,Denis Shapovalov,6-2 6-1,140,35,451,1210
+Madrid Masters,ATP 1000,2026/04/25,Clay,R64,3,Stefanos Tsitsipas,Alexander Bublik,6-2 7-5,80,11,715,3445
+Madrid Masters,ATP 1000,2026/04/25,Clay,R64,3,Daniil Medvedev,Fabian Marozsan,6-2 6-7(3) 6-4,10,50,3560,955
+Madrid Masters,ATP 1000,2026/04/25,Clay,R64,3,Daniel Merida,Corentin Moutet,6-3 6-4,102,30,632,1433
+Madrid Masters,ATP 1000,2026/04/25,Clay,R64,3,Nicolai Budkov Kjaer,Denis Shapovalov,6-2 6-1,140,35,451,1210
 Madrid Masters,ATP 1000,2026/04/26,Clay,R32,3,Lorenzo Musetti,Tallon Griekspoor,6-4 7-5,9,33,3715,1340
 Madrid Masters,ATP 1000,2026/04/26,Clay,R32,3,Jiri Lehecka,Alex Michelsen,6-4 6-2,14,37,2540,1200
 Madrid Masters,ATP 1000,2026/04/26,Clay,R32,3,Jannik Sinner,Elmer Moller,6-2 6-3,1,169,13350,364
@@ -1099,7 +1099,7 @@ Madrid Masters,ATP 1000,2026/04/26,Clay,R32,3,Tomas Martin Etcheverry,Dino Prizm
 Madrid Masters,ATP 1000,2026/04/26,Clay,R32,3,Cameron Norrie,Thiago Agustin Tirante,7-5 7-6(5),23,75,1868,765
 Madrid Masters,ATP 1000,2026/04/26,Clay,R32,3,Arthur Fils,Emilio Nava,7-6(2) 6-3,25,116,1740,549
 Madrid Masters,ATP 1000,2026/04/26,Clay,R32,3,Vit Kopriva,Arthur Rinderknech,6-4 3-6 RET,66,26,826,1716
-Madrid Masters,ATP 1000,2026/04/27,Clay,R32,3,Rafael Jodar,Joao Fonseca,7-6(4) 4-6 6-1,42,31,1080,1415
+Madrid Masters,ATP 1000,2026/04/26,Clay,R32,3,Rafael Jodar,Joao Fonseca,7-6(4) 4-6 6-1,42,31,1080,1415
 Madrid Masters,ATP 1000,2026/04/27,Clay,R32,3,Casper Ruud,Alejandro Davidovich Fokina,6-3 6-1,15,24,2535,1820
 Madrid Masters,ATP 1000,2026/04/27,Clay,R32,3,Daniil Medvedev,Nicolai Budkov Kjaer,6-3 6-2,10,140,3560,451
 Madrid Masters,ATP 1000,2026/04/27,Clay,R32,3,Stefanos Tsitsipas,Daniel Merida,6-4 6-2,80,102,715,632
@@ -1114,8 +1114,8 @@ Madrid Masters,ATP 1000,2026/04/28,Clay,R16,3,Casper Ruud,Stefanos Tsitsipas,6-7
 Madrid Masters,ATP 1000,2026/04/28,Clay,R16,3,Jiri Lehecka,Lorenzo Musetti,6-3 6-3,14,9,2540,3715
 Madrid Masters,ATP 1000,2026/04/28,Clay,R16,3,Rafael Jodar,Vit Kopriva,7-5 6-0,42,66,1080,826
 Madrid Masters,ATP 1000,2026/04/28,Clay,R16,3,Alexander Blockx,Francisco Cerundolo,7-6(8) 6-2,69,20,814,1920
-Madrid Masters,ATP 1000,2026/04/29,Clay,R16,3,Alexander Zverev,Jakub Mensik,6-4 6-7(4) 6-3,3,27,5255,1700
-Madrid Masters,ATP 1000,2026/04/29,Clay,R16,3,Flavio Cobolli,Daniil Medvedev,6-3 5-7 6-4,13,10,2600,3560
+Madrid Masters,ATP 1000,2026/04/28,Clay,R16,3,Alexander Zverev,Jakub Mensik,6-4 6-7(4) 6-3,3,27,5255,1700
+Madrid Masters,ATP 1000,2026/04/28,Clay,R16,3,Flavio Cobolli,Daniil Medvedev,6-3 5-7 6-4,13,10,2600,3560
 Madrid Masters,ATP 1000,2026/04/29,Clay,QF,3,Jannik Sinner,Rafael Jodar,6-2 7-6(0),1,42,13350,1080
 Madrid Masters,ATP 1000,2026/04/29,Clay,QF,3,Arthur Fils,Jiri Lehecka,6-3 6-4,25,14,1740,2540
 Madrid Masters,ATP 1000,2026/04/30,Clay,QF,3,Alexander Blockx,Casper Ruud,6-4 6-4,69,15,814,2535
@@ -1133,7 +1133,7 @@ Rome Masters,ATP 1000,2026/05/06,Clay,R128,3,Yannick Hanfmann,Hubert Hurkacz,6-7
 Rome Masters,ATP 1000,2026/05/06,Clay,R128,3,Alejandro Tabilo,Pablo Carreno Busta,6-2 6-1,35,91,1248,663
 Rome Masters,ATP 1000,2026/05/06,Clay,R128,3,Matteo Arnaldi,Jaume Munar,6-3 3-6 6-3,106,38,596,1155
 Rome Masters,ATP 1000,2026/05/06,Clay,R128,3,Nuno Borges,Jesper De Jong,6-3 6-0,52,102,950,610
-Rome Masters,ATP 1000,2026/05/06,Clay,R128,3,Aleksandr Shevchenko,Camilo Ugo Carabelli,6-3 4-6 7-6(5),85,61,698,865
+Rome Masters,ATP 1000,2026/05/06,Clay,R128,3,Alexander Shevchenko,Camilo Ugo Carabelli,6-3 4-6 7-6(5),85,61,698,865
 Rome Masters,ATP 1000,2026/05/06,Clay,R128,3,Jan Lennard Struff,Francisco Comesana,6-2 6-4,83,114,709,570
 Rome Masters,ATP 1000,2026/05/06,Clay,R128,3,Aleksandar Vukic,Patrick Kypson,6-3 5-7 6-0,99,89,626,669
 Rome Masters,ATP 1000,2026/05/07,Clay,R128,3,Cristian Garin,Juan Manuel Cerundolo,7-6(2) 7-5,104,72,602,776
@@ -1156,7 +1156,7 @@ Rome Masters,ATP 1000,2026/05/07,Clay,R128,3,Sebastian Ofner,Alex Michelsen,6-3 
 Rome Masters,ATP 1000,2026/05/07,Clay,R128,3,Thiago Agustin Tirante,Gianluca Cadenasso,6-7(5) 6-4 6-0,69,196,801,297
 Rome Masters,ATP 1000,2026/05/07,Clay,R128,3,Andrea Pellegrino,Luca Nardi,4-6 6-3 6-3,155,151,393,409
 Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Matteo Arnaldi,Alex De Minaur,4-6 7-6(5) 6-4,106,8,596,3755
-Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Karen Khachanov,Aleksandr Shevchenko,6-4 6-4,15,85,2220,698
+Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Karen Khachanov,Alexander Shevchenko,6-4 6-4,15,85,2220,698
 Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Rafael Jodar,Nuno Borges,7-6(4) 6-4,34,52,1273,950
 Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Learner Tien,Damir Dzumhur,6-2 6-1,21,87,1870,674
 Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Alexander Zverev,Daniel Altmaier,7-5 6-3,3,64,5805,860
@@ -1169,8 +1169,8 @@ Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Dino Prizmic,Novak Djokovic,2-6 6-2 
 Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Tommy Paul,Aleksandar Vukic,6-4 6-2,18,99,1975,626
 Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Alexander Blockx,Tallon Griekspoor,6-7(5) 6-3 6-4,36,31,1200,1360
 Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Ugo Humbert,Vit Kopriva,6-3 6-2,33,55,1280,896
-Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Luciano Darderi,Yannick Hanfmann,6-4 6-4,20,59,1890,879
-Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Lorenzo Musetti,Giovanni Mpetshi Perricard,6-4 6-4,10,58,3415,880
+Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Luciano Darderi,Yannick Hanfmann,6-4 6-4,20,59,1890,879
+Rome Masters,ATP 1000,2026/05/08,Clay,R64,3,Lorenzo Musetti,Giovanni Mpetshi Perricard,6-4 6-4,10,58,3415,880
 Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Mariano Navone,Felix Auger Aliassime,7-6(4) 7-6(5),44,5,1046,4050
 Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Daniil Medvedev,Tomas Machac,W/O,9,41,3460,1100
 Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Andrey Rublev,Miomir Kecmanovic,6-4 6-4,14,70,2590,795
@@ -1186,7 +1186,7 @@ Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Jannik Sinner,Sebastian Ofner,6-3 6-
 Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Nikoloz Basilashvili,Ben Shelton,6-4 6-7(5) 6-3,117,6,539,4030
 Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Andrea Pellegrino,Arthur Fils,4-0 RET,155,17,393,2130
 Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Frances Tiafoe,Ignacio Buse,6-7(5) 6-3 6-2,22,62,1865,863
-Rome Masters,ATP 1000,2026/05/10,Clay,R64,3,Alexei Popyrin,Jakub Mensik,6-3 2-6 6-4,60,28,870,1600
+Rome Masters,ATP 1000,2026/05/09,Clay,R64,3,Alexei Popyrin,Jakub Mensik,6-3 2-6 6-4,60,28,870,1600
 Rome Masters,ATP 1000,2026/05/10,Clay,R32,3,Casper Ruud,Jiri Lehecka,6-3 6-4,25,13,1735,2715
 Rome Masters,ATP 1000,2026/05/10,Clay,R32,3,Alexander Zverev,Alexander Blockx,6-1 6-4,3,36,5805,1200
 Rome Masters,ATP 1000,2026/05/10,Clay,R32,3,Dino Prizmic,Ugo Humbert,6-1 7-5,79,33,740,1280
@@ -1212,21 +1212,21 @@ Rome Masters,ATP 1000,2026/05/12,Clay,R16,3,Andrey Rublev,Nikoloz Basilashvili,3
 Rome Masters,ATP 1000,2026/05/12,Clay,R16,3,Martin Landaluce,Hamad Medjedovic,7-5 6-4,94,67,639,804
 Rome Masters,ATP 1000,2026/05/12,Clay,R16,3,Daniil Medvedev,Thiago Agustin Tirante,6-3 6-2,9,69,3460,801
 Rome Masters,ATP 1000,2026/05/13,Clay,QF,3,Casper Ruud,Karen Khachanov,6-1 1-6 6-2,25,15,1735,2220
-Rome Masters,ATP 1000,2026/05/14,Clay,QF,3,Luciano Darderi,Rafael Jodar,7-6(5) 5-7 6-0,20,34,1890,1273
+Rome Masters,ATP 1000,2026/05/13,Clay,QF,3,Luciano Darderi,Rafael Jodar,7-6(5) 5-7 6-0,20,34,1890,1273
 Rome Masters,ATP 1000,2026/05/14,Clay,QF,3,Jannik Sinner,Andrey Rublev,6-2 6-4,1,14,14350,2590
 Rome Masters,ATP 1000,2026/05/14,Clay,QF,3,Daniil Medvedev,Martin Landaluce,1-6 6-4 7-5,9,94,3460,639
 Rome Masters,ATP 1000,2026/05/15,Clay,SF,3,Casper Ruud,Luciano Darderi,6-1 6-1,25,20,1735,1890
 Rome Masters,ATP 1000,2026/05/16,Clay,SF,3,Jannik Sinner,Daniil Medvedev,6-2 5-7 6-4,1,9,14350,3460
 Rome Masters,ATP 1000,2026/05/17,Clay,F,3,Jannik Sinner,Casper Ruud,6-4 6-4,1,25,14350,1735
 Geneva,ATP 250,2026/05/18,Clay,R32,3,Alex Michelsen,Sebastian Baez,7-5 6-3,41,62,1075,860
-Geneva,ATP 250,2026/05/18,Clay,R32,3,Mariano Navone,Marco Trungelliti,5-7 7-5 6-1,42,81,1066,731
+Geneva,ATP 250,2026/05/17,Clay,R32,3,Mariano Navone,Marco Trungelliti,5-7 7-5 6-1,42,81,1066,731
 Geneva,ATP 250,2026/05/18,Clay,R32,3,Arthur Rinderknech,Thiago Agustin Tirante,6-4 6-1,24,58,1711,887
 Geneva,ATP 250,2026/05/18,Clay,R32,3,Francisco Comesana,Valentin Royer,2-6 6-3 6-4,114,73,570,773
 Geneva,ATP 250,2026/05/18,Clay,R32,3,Stefanos Tsitsipas,Giovanni Mpetshi Perricard,6-4 7-6(8),82,80,725,735
 Geneva,ATP 250,2026/05/18,Clay,R32,3,Stan Wawrinka,Raul Brancaccio,6-2 4-6 7-6(5),119,241,528,236
 Geneva,ATP 250,2026/05/18,Clay,R32,3,Edas Butvilas,Lorenzo Sonego,6-3 6-1,253,69,215,815
-Hamburg,ATP 500,2026/05/18,Clay,R32,3,Tommy Paul,Ethan Quinn,6-1 6-3,26,49,1625,974
-Hamburg,ATP 500,2026/05/18,Clay,R32,3,Frances Tiafoe,Diego Dedura,6-4 6-4,21,281,1905,187
+Hamburg,ATP 500,2026/05/17,Clay,R32,3,Tommy Paul,Ethan Quinn,6-1 6-3,26,49,1625,974
+Hamburg,ATP 500,2026/05/17,Clay,R32,3,Frances Tiafoe,Diego Dedura,6-4 6-4,21,281,1905,187
 Hamburg,ATP 500,2026/05/18,Clay,R32,3,Alex De Minaur,Francisco Cerundolo,3-6 6-4 6-3,9,27,3665,1570
 Hamburg,ATP 500,2026/05/18,Clay,R32,3,Alejandro Davidovich Fokina,Corentin Moutet,6-4 6-4,23,32,1820,1323
 Hamburg,ATP 500,2026/05/18,Clay,R32,3,Camilo Ugo Carabelli,Kamil Majchrzak,1-6 6-2 6-3,68,77,825,747
@@ -1295,10 +1295,10 @@ Roland Garros,Grand Slam,2026/05/24,Clay,R128,5,Nishesh Basavareddy,Taylor Fritz
 Roland Garros,Grand Slam,2026/05/24,Clay,R128,5,Hamad Medjedovic,Yannick Hanfmann,6-3 6-4 6-7(1) 6-4,58,53,894,936
 Roland Garros,Grand Slam,2026/05/24,Clay,R128,5,Valentin Royer,Hugo Dellien,6-4 6-2 6-2,74,144,773,421
 Roland Garros,Grand Slam,2026/05/24,Clay,R128,5,Novak Djokovic,Giovanni Mpetshi Perricard,5-7 7-5 6-1 6-4,4,83,4460,710
-Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Lorenzo Sonego,Pierre Hugues Herbert,7-6(3) 5-7 6-2 1-6 6-4,70,220,815,259
+Roland Garros,Grand Slam,2026/05/24,Clay,R128,5,Lorenzo Sonego,Pierre Hugues Herbert,7-6(3) 5-7 6-2 1-6 6-4,70,220,815,259
 Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Alex De Minaur,Toby Samuel,6-4 6-4 6-2,7,159,3855,378
 Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Pablo Carreno Busta,Jiri Lehecka,6-3 7-6(3) 6-3,89,12,685,2665
-Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Alex Michelsen,Aleksandr Shevchenko,6-2 6-4 6-2,42,88,1115,689
+Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Alex Michelsen,Alexander Shevchenko,6-2 6-4 6-2,42,88,1115,689
 Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Frances Tiafoe,Eliot Spizzirri,6-3 6-7(5) 6-4 6-3,22,91,1905,660
 Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Arthur Rinderknech,Jurij Rodionov,7-6(5) 6-2 6-3,25,158,1736,379
 Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Rafael Jodar,Aleksandar Kovacevic,6-1 6-0 6-4,29,67,1461,837
@@ -1319,7 +1319,7 @@ Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Raphael Collignon,Aleksandar Vuk
 Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Hubert Hurkacz,Jaume Munar,6-3 6-3 2-6 6-3,99,41,600,1145
 Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Thanasi Kokkinakis,Terence Atmane,6-7(5) 6-2 4-6 6-3 7-5,855,52,29,938
 Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Yibing Wu,Marcos Giron,7-5 6-2 6-4,92,84,655,705
-Roland Garros,Grand Slam,2026/05/26,Clay,R128,5,Hugo Gaston,Gael Monfils,6-2 6-3 3-6 2-6 6-0,118,218,533,260
+Roland Garros,Grand Slam,2026/05/25,Clay,R128,5,Hugo Gaston,Gael Monfils,6-2 6-3 3-6 2-6 6-0,118,218,533,260
 Roland Garros,Grand Slam,2026/05/26,Clay,R128,5,Moise Kouame,Marin Cilic,7-6(4) 6-2 6-1,318,46,165,1010
 Roland Garros,Grand Slam,2026/05/26,Clay,R128,5,Alejandro Tabilo,Kamil Majchrzak,6-1 6-3 6-4,36,78,1278,747
 Roland Garros,Grand Slam,2026/05/26,Clay,R128,5,Adam Walton,Daniil Medvedev,6-2 1-6 6-1 1-6 6-4,97,8,614,3760
@@ -1340,7 +1340,7 @@ Roland Garros,Grand Slam,2026/05/26,Clay,R128,5,Juan Manuel Cerundolo,Jacob Fear
 Roland Garros,Grand Slam,2026/05/26,Clay,R128,5,Francisco Comesana,Ethan Quinn,6-4 7-6(8) 7-6(4),102,50,598,974
 Roland Garros,Grand Slam,2026/05/26,Clay,R128,5,Jaime Faria,Denis Shapovalov,6-4 7-5 6-4,115,39,548,1170
 Roland Garros,Grand Slam,2026/05/26,Clay,R128,5,Felix Auger Aliassime,Daniel Altmaier,4-6 6-4 4-6 6-1 7-6(7),6,57,4050,930
-Roland Garros,Grand Slam,2026/05/26,Clay,R64,5,Alex De Minaur,Alexander Blockx,W/O,7,37,3855,1238
+Roland Garros,Grand Slam,2026/05/27,Clay,R64,5,Alex De Minaur,Alexander Blockx,W/O,7,37,3855,1238
 Roland Garros,Grand Slam,2026/05/27,Clay,R64,5,Jesper De Jong,Federico Cina,6-3 6-1 6-3,106,238,580,242
 Roland Garros,Grand Slam,2026/05/27,Clay,R64,5,Karen Khachanov,Marco Trungelliti,7-6(5) 5-7 6-1 7-6(4),15,81,2320,731
 Roland Garros,Grand Slam,2026/05/27,Clay,R64,5,Thiago Agustin Tirante,Alejandro Davidovich Fokina,4-6 7-6(4) 6-1 6-3,60,23,887,1860
@@ -1366,12 +1366,12 @@ Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Frances Tiafoe,Hubert Hurkacz,6-7
 Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Francisco Cerundolo,Hugo Gaston,2-6 6-4 6-2 6-1,26,118,1570,533
 Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Moise Kouame,Adolfo Daniel Vallejo,6-3 7-5 3-6 2-6 7-6(8),318,71,165,786
 Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Martin Landaluce,Vit Kopriva,1-6 2-6 6-4 7-5 6-0,69,66,827,856
-Roland Garros,Grand Slam,2026/05/29,Clay,R64,5,Raphael Collignon,Ben Shelton,6-4 7-5 6-4,62,5,866,4070
-Roland Garros,Grand Slam,2026/05/29,Clay,R64,5,Francisco Comesana,Luciano Darderi,7-6(5) 4-6 6-4 2-6 6-4,102,17,598,2260
-Roland Garros,Grand Slam,2026/05/29,Clay,R64,5,Matteo Berrettini,Arthur Rinderknech,6-4 6-4 6-4,105,25,585,1736
-Roland Garros,Grand Slam,2026/05/29,Clay,R64,5,Brandon Nakashima,Luca Van Assche,6-7(5) 6-4 5-7 6-1 6-3,35,100,1295,599
-Roland Garros,Grand Slam,2026/05/29,Clay,R64,5,Matteo Arnaldi,Stefanos Tsitsipas,7-6(2) 5-7 6-3 6-2,104,79,586,740
-Roland Garros,Grand Slam,2026/05/29,Clay,R64,5,Alejandro Tabilo,Valentin Vacherot,W/O,36,19,1278,2103
+Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Raphael Collignon,Ben Shelton,6-4 7-5 6-4,62,5,866,4070
+Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Francisco Comesana,Luciano Darderi,7-6(5) 4-6 6-4 2-6 6-4,102,17,598,2260
+Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Matteo Berrettini,Arthur Rinderknech,6-4 6-4 6-4,105,25,585,1736
+Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Brandon Nakashima,Luca Van Assche,6-7(5) 6-4 5-7 6-1 6-3,35,100,1295,599
+Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Matteo Arnaldi,Stefanos Tsitsipas,7-6(2) 5-7 6-3 6-2,104,79,586,740
+Roland Garros,Grand Slam,2026/05/28,Clay,R64,5,Alejandro Tabilo,Valentin Vacherot,W/O,36,19,1278,2103
 Roland Garros,Grand Slam,2026/05/29,Clay,R32,5,Andrey Rublev,Nuno Borges,7-5 7-6(2) 7-6(2),13,51,2460,970
 Roland Garros,Grand Slam,2026/05/29,Clay,R32,5,Pablo Carreno Busta,Thiago Agustin Tirante,7-6(0) 7-5 3-6 6-4,89,60,685,887
 Roland Garros,Grand Slam,2026/05/29,Clay,R32,5,Rafael Jodar,Alex Michelsen,7-6(2) 6-7(5) 4-6 6-3 6-3,29,42,1461,1115
@@ -1379,23 +1379,23 @@ Roland Garros,Grand Slam,2026/05/29,Clay,R32,5,Jakub Mensik,Alex De Minaur,0-6 6
 Roland Garros,Grand Slam,2026/05/29,Clay,R32,5,Jesper De Jong,Karen Khachanov,7-5 5-7 6-2 6-7(2) 6-2,106,15,580,2320
 Roland Garros,Grand Slam,2026/05/29,Clay,R32,5,Joao Fonseca,Novak Djokovic,4-6 4-6 6-3 7-5 7-5,30,4,1435,4460
 Roland Garros,Grand Slam,2026/05/29,Clay,R32,5,Casper Ruud,Tommy Paul,4-6 6-7(4) 6-4 7-6(4) 7-5,16,21,2275,1945
-Roland Garros,Grand Slam,2026/05/30,Clay,R32,5,Alexander Zverev,Quentin Halys,6-4 6-3 5-7 6-2,3,90,5705,678
+Roland Garros,Grand Slam,2026/05/29,Clay,R32,5,Alexander Zverev,Quentin Halys,6-4 6-3 5-7 6-2,3,90,5705,678
 Roland Garros,Grand Slam,2026/05/30,Clay,R32,5,Flavio Cobolli,Learner Tien,6-2 6-2 6-3,14,18,2340,2180
 Roland Garros,Grand Slam,2026/05/30,Clay,R32,5,Zachary Svajda,Francisco Cerundolo,6-3 6-4 3-6 4-6 6-3,85,26,696,1570
 Roland Garros,Grand Slam,2026/05/30,Clay,R32,5,Matteo Berrettini,Francisco Comesana,7-6(3) 5-7 6-7(4) 6-4 7-6(13),105,102,585,598
 Roland Garros,Grand Slam,2026/05/30,Clay,R32,5,Matteo Arnaldi,Raphael Collignon,6-4 6-7(5) 5-7 6-4 7-6(4),104,62,586,866
 Roland Garros,Grand Slam,2026/05/30,Clay,R32,5,Juan Manuel Cerundolo,Martin Landaluce,6-4 6-7(7) 7-6(4) 6-7(4) 7-6(8),56,69,935,827
 Roland Garros,Grand Slam,2026/05/30,Clay,R32,5,Alejandro Tabilo,Moise Kouame,4-6 6-3 6-4 7-6(9),36,318,1278,165
-Roland Garros,Grand Slam,2026/05/31,Clay,R32,5,Felix Auger Aliassime,Brandon Nakashima,5-7 6-1 7-6(4) 7-6(1),6,35,4050,1295
-Roland Garros,Grand Slam,2026/05/31,Clay,R32,5,Frances Tiafoe,Jaime Faria,4-6 6-7(2) 7-6(4) 6-1 6-2,22,115,1905,548
+Roland Garros,Grand Slam,2026/05/30,Clay,R32,5,Felix Auger Aliassime,Brandon Nakashima,5-7 6-1 7-6(4) 7-6(1),6,35,4050,1295
+Roland Garros,Grand Slam,2026/05/30,Clay,R32,5,Frances Tiafoe,Jaime Faria,4-6 6-7(2) 7-6(4) 6-1 6-2,22,115,1905,548
 Roland Garros,Grand Slam,2026/05/31,Clay,R16,5,Rafael Jodar,Pablo Carreno Busta,4-6 4-6 6-1 6-2 6-2,29,89,1461,685
 Roland Garros,Grand Slam,2026/05/31,Clay,R16,5,Alexander Zverev,Jesper De Jong,7-6(3) 6-4 6-1,3,106,5705,580
 Roland Garros,Grand Slam,2026/05/31,Clay,R16,5,Jakub Mensik,Andrey Rublev,6-3 7-6(6) 4-6 2-6 6-3,27,13,1550,2460
-Roland Garros,Grand Slam,2026/06/01,Clay,R16,5,Joao Fonseca,Casper Ruud,7-5 7-6(8) 5-7 6-2,30,16,1435,2275
+Roland Garros,Grand Slam,2026/05/31,Clay,R16,5,Joao Fonseca,Casper Ruud,7-5 7-6(8) 5-7 6-2,30,16,1435,2275
 Roland Garros,Grand Slam,2026/06/01,Clay,R16,5,Flavio Cobolli,Zachary Svajda,6-2 6-3 6-7(3) 7-6(5),14,85,2340,696
 Roland Garros,Grand Slam,2026/06/01,Clay,R16,5,Felix Auger Aliassime,Alejandro Tabilo,6-3 7-5 6-1,6,36,4050,1278
 Roland Garros,Grand Slam,2026/06/01,Clay,R16,5,Matteo Berrettini,Juan Manuel Cerundolo,6-3 7-6(2) 7-6(6),105,56,585,935
-Roland Garros,Grand Slam,2026/06/02,Clay,R16,5,Matteo Arnaldi,Frances Tiafoe,7-6(5) 6-7(5) 3-6 7-6(3) 6-4,104,22,586,1905
+Roland Garros,Grand Slam,2026/06/01,Clay,R16,5,Matteo Arnaldi,Frances Tiafoe,7-6(5) 6-7(5) 3-6 7-6(3) 6-4,104,22,586,1905
 Roland Garros,Grand Slam,2026/06/02,Clay,QF,5,Alexander Zverev,Rafael Jodar,7-6(3) 6-1 6-3,3,29,5705,1461
 Roland Garros,Grand Slam,2026/06/02,Clay,QF,5,Jakub Mensik,Joao Fonseca,6-4 6-3 7-6(3),27,30,1550,1435
 Roland Garros,Grand Slam,2026/06/03,Clay,QF,5,Flavio Cobolli,Felix Auger Aliassime,4-6 6-4 6-4 6-4,14,6,2340,4050
@@ -1423,7 +1423,7 @@ Stuttgart,ATP 250,2026/06/09,Grass,R32,3,Giovanni Mpetshi Perricard,Roman Safiul
 's-Hertogenbosch,ATP 250,2026/06/09,Grass,R32,3,Adrian Mannarino,Gabriel Diallo,6-4 3-6 7-5,46,54,1031,935
 Stuttgart,ATP 250,2026/06/10,Grass,R16,3,Mattia Bellucci,Yannick Hanfmann,7-5 6-7(4) 6-2,78,59,777,906
 Stuttgart,ATP 250,2026/06/10,Grass,R16,3,Giovanni Mpetshi Perricard,Gauthier Onclin,7-6(1) 6-2,93,186,670,318
-Stuttgart,ATP 250,2026/06/10,Grass,R32,3,Nick Kyrgios,Corentin Moutet,6-3 6-4,1092,36,10,1283
+Stuttgart,ATP 250,2026/06/09,Grass,R32,3,Nick Kyrgios,Corentin Moutet,6-3 6-4,1092,36,10,1283
 's-Hertogenbosch,ATP 250,2026/06/10,Grass,R32,3,James Mccabe,Zizou Bergs,6-7(2) 6-2 7-6(4),233,40,248,1150
 's-Hertogenbosch,ATP 250,2026/06/10,Grass,R32,3,Thijs Boogaard,Yibing Wu,6-3 2-6 6-4,779,101,37,626
 's-Hertogenbosch,ATP 250,2026/06/10,Grass,R32,3,Kamil Majchrzak,Otto Virtanen,6-7(7) 6-4 7-6(4),76,158,782,393
@@ -1439,7 +1439,7 @@ Stuttgart,ATP 250,2026/06/11,Grass,R16,3,Frances Tiafoe,Rinky Hijikata,6-4 6-4,2
 's-Hertogenbosch,ATP 250,2026/06/11,Grass,R16,3,Kamil Majchrzak,James Mccabe,6-0 6-3,76,233,782,248
 Stuttgart,ATP 250,2026/06/11,Grass,R16,3,Sho Shimabukuro,Nick Kyrgios,4-6 7-6(5) 6-4,104,1092,604,10
 's-Hertogenbosch,ATP 250,2026/06/11,Grass,R16,3,Felix Auger Aliassime,Marton Fucsovics,6-3 6-4,4,75,4440,819
-Stuttgart,ATP 250,2026/06/12,Grass,R16,3,Taylor Fritz,Martin Landaluce,6-7(4) 7-5 7-6(3),9,58,3720,919
+Stuttgart,ATP 250,2026/06/11,Grass,R16,3,Taylor Fritz,Martin Landaluce,6-7(4) 7-5 7-6(3),9,58,3720,919
 Stuttgart,ATP 250,2026/06/12,Grass,QF,3,Alexander Bublik,Giovanni Mpetshi Perricard,7-6(5) 7-6(3),11,93,2930,670
 Stuttgart,ATP 250,2026/06/12,Grass,R16,3,Ben Shelton,Marcos Giron,6-7(4) 6-4 7-6(5),5,88,3920,705
 's-Hertogenbosch,ATP 250,2026/06/12,Grass,QF,3,Kamil Majchrzak,Felix Auger Aliassime,6-4 6-3,76,4,782,4440
@@ -1519,9 +1519,9 @@ Queen's Club,ATP 500,2026/06/20,Grass,SF,3,Tommy Paul,Ugo Humbert,6-3 6-3,28,33,
 Halle,ATP 500,2026/06/20,Grass,SF,3,Frances Tiafoe,Daniel Altmaier,6-1 6-3,26,81,1730,740
 Halle,ATP 500,2026/06/21,Grass,F,3,Frances Tiafoe,Taylor Fritz,6-4 6-4,26,9,1730,3635
 Queen's Club,ATP 500,2026/06/21,Grass,F,3,Francisco Cerundolo,Tommy Paul,6-7(4) 6-4 6-3,27,28,1660,1645
-Mallorca,ATP 250,2026/06/22,Grass,R32,3,Yannick Hanfmann,Adolfo Daniel Vallejo,7-6(2) 7-6(2),55,73,940,828
-Mallorca,ATP 250,2026/06/22,Grass,R32,3,Lorenzo Sonego,Mariano Navone,7-6(2) 2-6 6-4,72,38,833,1165
-Mallorca,ATP 250,2026/06/22,Grass,R32,3,Nuno Borges,Adrian Mannarino,6-2 6-2,53,40,945,1139
+Mallorca,ATP 250,2026/06/21,Grass,R32,3,Yannick Hanfmann,Adolfo Daniel Vallejo,7-6(2) 7-6(2),55,73,940,828
+Mallorca,ATP 250,2026/06/21,Grass,R32,3,Lorenzo Sonego,Mariano Navone,7-6(2) 2-6 6-4,72,38,833,1165
+Mallorca,ATP 250,2026/06/21,Grass,R32,3,Nuno Borges,Adrian Mannarino,6-2 6-2,53,40,945,1139
 Eastbourne,ATP 250,2026/06/22,Grass,R32,3,Juan Manuel Cerundolo,Raphael Collignon,6-4 4-6 7-6(5),45,43,1055,1069
 Eastbourne,ATP 250,2026/06/22,Grass,R32,3,Gabriel Diallo,Terence Atmane,6-7(7) 6-4 7-5,91,50,685,982
 Eastbourne,ATP 250,2026/06/22,Grass,R32,3,Jack Draper,Marcos Giron,6-4 7-6(5),160,86,360,705
@@ -1599,7 +1599,7 @@ Wimbledon,Grand Slam,2026/06/29,Grass,R128,5,Soonwoo Kwon,Martin Landaluce,6-4 6
 Wimbledon,Grand Slam,2026/06/29,Grass,R128,5,Fabian Marozsan,Thiago Agustin Tirante,7-5 6-3 6-4,53,55,970,961
 Wimbledon,Grand Slam,2026/06/29,Grass,R128,5,Dino Prizmic,Adam Walton,4-6 7-6(3) 6-4 6-2,89,85,691,704
 Wimbledon,Grand Slam,2026/06/29,Grass,R128,5,Jan Lennard Struff,Sebastian Baez,6-1 7-6(4) 4-6 2-6 7-5,74,57,804,935
-Wimbledon,Grand Slam,2026/06/29,Grass,R128,5,Felix Auger Aliassime,Aleksandr Shevchenko,6-3 6-1 6-4,4,99,4390,658
+Wimbledon,Grand Slam,2026/06/29,Grass,R128,5,Felix Auger Aliassime,Alexander Shevchenko,6-3 6-1 6-4,4,99,4390,658
 Wimbledon,Grand Slam,2026/06/29,Grass,R128,5,Alejandro Davidovich Fokina,Juan Manuel Cerundolo,6-4 6-4 7-6(2),23,42,2060,1108
 Wimbledon,Grand Slam,2026/06/29,Grass,R128,5,Nicolas Mejia,Adolfo Daniel Vallejo,4-6 6-4 7-5 7-6(2),165,72,349,828
 Wimbledon,Grand Slam,2026/06/29,Grass,R128,5,Novak Djokovic,Yibing Wu,6-4 5-7 6-4 6-4,8,102,3760,634
@@ -1720,10 +1720,10 @@ Bastad,ATP 250,2026/07/14,Clay,R32,3,Grigor Dimitrov,Dalibor Svrcina,7-6(5) 1-6 
 Bastad,ATP 250,2026/07/14,Clay,R32,3,Lautaro Midon,Facundo Diaz Acosta,3-6 6-4 6-2,213,110,261,604
 Bastad,ATP 250,2026/07/14,Clay,R32,3,Andrea Pellegrino,Nicolai Budkov Kjaer,6-3 6-2,138,118,459,530
 Bastad,ATP 250,2026/07/14,Clay,R32,3,Adolfo Daniel Vallejo,Miguel Damas,6-3 6-3,71,300,830,178
-Umag,ATP 250,2026/07/14,Clay,R32,3,Dino Prizmic,Vit Kopriva,6-1 6-3,84,64,741,893
-Umag,ATP 250,2026/07/14,Clay,R32,3,Luca Van Assche,Dusan Lajovic,2-6 7-5 6-4,86,152,737,378
+Umag,ATP 250,2026/07/13,Clay,R32,3,Dino Prizmic,Vit Kopriva,6-1 6-3,84,64,741,893
+Umag,ATP 250,2026/07/13,Clay,R32,3,Luca Van Assche,Dusan Lajovic,2-6 7-5 6-4,86,152,737,378
 Gstaad,ATP 250,2026/07/14,Clay,R32,3,Stefanos Tsitsipas,Ignacio Buse,6-4 6-4,85,33,740,1413
-Gstaad,ATP 250,2026/07/14,Clay,R32,3,Aleksandr Shevchenko,Alexandre Muller,3-6 6-3 6-4,100,132,658,494
+Gstaad,ATP 250,2026/07/14,Clay,R32,3,Alexander Shevchenko,Alexandre Muller,3-6 6-3 6-4,100,132,658,494
 Bastad,ATP 250,2026/07/14,Clay,R32,3,Sebastian Baez,Max Dahlin,4-6 6-4 6-1,56,1360,935,6
 Bastad,ATP 250,2026/07/14,Clay,R32,3,Nuno Borges,Moise Kouame,6-4 6-2,52,211,970,263
 Bastad,ATP 250,2026/07/14,Clay,R32,3,Daniel Altmaier,Hugo Gaston,6-2 7-5,60,107,924,619
@@ -1756,7 +1756,7 @@ Gstaad,ATP 250,2026/07/16,Clay,R16,3,Stefanos Tsitsipas,Jerome Kym,6-4 6-7(2) 7-
 Bastad,ATP 250,2026/07/16,Clay,R16,3,Andrey Rublev,Andrea Pellegrino,7-6(3) 6-7(7) 6-3,16,138,2230,459
 Bastad,ATP 250,2026/07/16,Clay,R16,3,Thiago Agustin Tirante,Nikoloz Basilashvili,7-5 3-6 6-4,61,135,921,474
 Umag,ATP 250,2026/07/16,Clay,QF,3,Daniel Merida,Titouan Droguet,6-1 6-3,82,119,750,528
-Umag,ATP 250,2026/07/16,Clay,R16,3,Alex Molcan,Dino Prizmic,3-6 7-6(5) 4-0 RET,101,84,649,741
+Umag,ATP 250,2026/07/15,Clay,R16,3,Alex Molcan,Dino Prizmic,3-6 7-6(5) 4-0 RET,101,84,649,741
 Umag,ATP 250,2026/07/16,Clay,QF,3,Roman Andres Burruchaga,Camilo Ugo Carabelli,6-2 2-6 6-3,67,58,875,930
 Bastad,ATP 250,2026/07/16,Clay,R16,3,Sebastian Baez,Jesper De Jong,6-4 6-2,56,73,935,808
 Bastad,ATP 250,2026/07/16,Clay,R16,3,Alejandro Tabilo,Lautaro Midon,6-4 6-7(5) 6-4,31,213,1438,261
@@ -1764,21 +1764,21 @@ Umag,ATP 250,2026/07/16,Clay,QF,3,Damir Dzumhur,Matteo Arnaldi,7-6(5) 6-7(4) 7-6
 Gstaad,ATP 250,2026/07/17,Clay,QF,3,Juan Manuel Cerundolo,Casper Ruud,3-6 7-5 6-2,45,13,1054,2435
 Gstaad,ATP 250,2026/07/17,Clay,QF,3,Raphael Collignon,Valentin Vacherot,7-6(7) 4-6 7-5,42,21,1091,2138
 Gstaad,ATP 250,2026/07/17,Clay,R16,3,Quentin Halys,Alexander Bublik,6-7(4) 6-4 7-6(5),90,11,706,2810
-Gstaad,ATP 250,2026/07/17,Clay,R16,3,Aleksandr Shevchenko,Dominic Stricker,7-6(5) 6-2,100,360,658,140
+Gstaad,ATP 250,2026/07/17,Clay,R16,3,Alexander Shevchenko,Dominic Stricker,7-6(5) 6-2,100,360,658,140
 Bastad,ATP 250,2026/07/17,Clay,QF,3,Luciano Darderi,Nuno Borges,7-6(9) 6-4,18,52,2210,970
 Bastad,ATP 250,2026/07/17,Clay,QF,3,Alejandro Tabilo,Thiago Agustin Tirante,W/O,31,61,1438,921
 Bastad,ATP 250,2026/07/17,Clay,QF,3,Adolfo Daniel Vallejo,Stefano Travaglia,7-6(5) 6-2,71,150,830,385
-Umag,ATP 250,2026/07/17,Clay,QF,3,Alex Molcan,Alejandro Davidovich Fokina,3-6 6-1 6-2,101,20,649,2160
+Umag,ATP 250,2026/07/16,Clay,QF,3,Alex Molcan,Alejandro Davidovich Fokina,3-6 6-1 6-2,101,20,649,2160
 Gstaad,ATP 250,2026/07/17,Clay,QF,3,Stefanos Tsitsipas,Arthur Rinderknech,6-3 3-6 6-3,85,28,740,1683
-Gstaad,ATP 250,2026/07/17,Clay,QF,3,Aleksandr Shevchenko,Quentin Halys,7-6(5) 6-3,100,90,658,706
+Gstaad,ATP 250,2026/07/17,Clay,QF,3,Alexander Shevchenko,Quentin Halys,7-6(5) 6-3,100,90,658,706
 Bastad,ATP 250,2026/07/17,Clay,QF,3,Andrey Rublev,Sebastian Baez,6-1 6-2,16,56,2230,935
-Umag,ATP 250,2026/07/18,Clay,SF,3,Daniel Merida,Roman Andres Burruchaga,6-4 6-2,82,67,750,875
-Umag,ATP 250,2026/07/18,Clay,SF,3,Damir Dzumhur,Alex Molcan,3-6 6-4 6-3,108,101,604,649
-Gstaad,ATP 250,2026/07/18,Clay,SF,3,Stefanos Tsitsipas,Aleksandr Shevchenko,6-4 3-6 6-3,85,100,740,658
+Umag,ATP 250,2026/07/17,Clay,SF,3,Daniel Merida,Roman Andres Burruchaga,6-4 6-2,82,67,750,875
+Umag,ATP 250,2026/07/17,Clay,SF,3,Damir Dzumhur,Alex Molcan,3-6 6-4 6-3,108,101,604,649
+Gstaad,ATP 250,2026/07/18,Clay,SF,3,Stefanos Tsitsipas,Alexander Shevchenko,6-4 3-6 6-3,85,100,740,658
 Gstaad,ATP 250,2026/07/18,Clay,SF,3,Raphael Collignon,Juan Manuel Cerundolo,1-6 7-6(5) 7-5,42,45,1091,1054
 Bastad,ATP 250,2026/07/18,Clay,SF,3,Luciano Darderi,Adolfo Daniel Vallejo,6-4 6-7(11) 6-3,18,71,2210,830
 Bastad,ATP 250,2026/07/18,Clay,SF,3,Andrey Rublev,Alejandro Tabilo,6-4 4-6 6-4,16,31,2230,1438
-Umag,ATP 250,2026/07/19,Clay,F,3,Daniel Merida,Damir Dzumhur,6-2 5-7 6-2,82,108,750,604
+Umag,ATP 250,2026/07/18,Clay,F,3,Daniel Merida,Damir Dzumhur,6-2 5-7 6-2,82,108,750,604
 Bastad,ATP 250,2026/07/19,Clay,F,3,Andrey Rublev,Luciano Darderi,6-4 6-3,16,18,2230,2210
 Gstaad,ATP 250,2026/07/19,Clay,F,3,Stefanos Tsitsipas,Raphael Collignon,6-4 6-7(3) 6-3,85,42,740,1091
 Kitzbuhel,ATP 250,2026/07/20,Clay,R32,3,Mariano Navone,Alexandre Muller,6-4 6-0,47,133,1005,494
@@ -1790,7 +1790,7 @@ Estoril,ATP 250,2026/07/20,Clay,R32,3,Tiago Torres,Nikoloz Basilashvili,6-4 6-2,
 Kitzbuhel,ATP 250,2026/07/20,Clay,R32,3,Ignacio Buse,Vit Kopriva,7-5 6-7(3) 6-1,35,68,1312,881
 Estoril,ATP 250,2026/07/20,Clay,R32,3,Luca Van Assche,Frederico Ferreira Silva,7-5 6-7(4) 6-1,78,235,755,240
 Estoril,ATP 250,2026/07/20,Clay,R32,3,Pedro Martinez,Henrique Rocha,7-5 7-5,159,123,358,517
-Kitzbuhel,ATP 250,2026/07/21,Clay,R32,3,Jan Lennard Struff,Aleksandr Shevchenko,3-6 7-6(5) 6-4,41,84,1104,736
+Kitzbuhel,ATP 250,2026/07/21,Clay,R32,3,Jan Lennard Struff,Alexander Shevchenko,3-6 7-6(5) 6-4,41,84,1104,736
 Kitzbuhel,ATP 250,2026/07/21,Clay,R32,3,Marco Trungelliti,Juan Manuel Cerundolo,6-2 6-1,95,50,678,989
 Estoril,ATP 250,2026/07/21,Clay,R32,3,Pablo Carreno Busta,Vilius Gaubas,6-1 6-3,65,128,896,507
 Kitzbuhel,ATP 250,2026/07/21,Clay,R32,3,Daniel Altmaier,Raphael Collignon,6-3 6-2,61,37,924,1234
@@ -1833,79 +1833,79 @@ Estoril,ATP 250,2026/07/24,Clay,QF,3,Alexander Blockx,Roman Andres Burruchaga,6-
 Estoril,ATP 250,2026/07/24,Clay,QF,3,Luciano Darderi,Jaime Faria,2-6 7-5 6-2,21,88,2125,718
 Kitzbuhel,ATP 250,2026/07/25,Clay,F,3,Quentin Halys,Alexander Bublik,6-4 7-6(6),83,11,743,2610
 Estoril,ATP 250,2026/07/25,Clay,SF,3,Luca Van Assche,Hugo Gaston,6-4 7-5,78,109,755,602
-Estoril,ATP 250,2026/07/26,Clay,SF,3,Alexander Blockx,Luciano Darderi,5-7 7-6(1) 7-6(5),38,21,1218,2125
+Estoril,ATP 250,2026/07/25,Clay,SF,3,Alexander Blockx,Luciano Darderi,5-7 7-6(1) 7-6(5),38,21,1218,2125
 Estoril,ATP 250,2026/07/26,Clay,F,3,Luca Van Assche,Alexander Blockx,6-4 4-6 7-5,78,38,755,1218
 Washington,ATP 500,2026/07/27,Hard,R32,3,Lorenzo Musetti,Matteo Arnaldi,6-0 3-1 RET,15,35,2315,1349
 Washington,ATP 500,2026/07/27,Hard,R32,3,Alejandro Tabilo,Tallon Griekspoor,7-6(3) 4-6 6-4,30,67,1558,895
 Washington,ATP 500,2026/07/27,Hard,R32,3,Taylor Fritz,Zizou Bergs,6-3 6-4,10,36,3300,1340
-Washington,ATP 500,2026/07/28,Hard,R32,3,Kei Nishikori,Juncheng Shang,6-7(3) 6-3 6-4,721,270,45,205
-Washington,ATP 500,2026/07/28,Hard,R32,3,Aleksandar Vukic,Zachary Svajda,6-3 6-1,105,76,624,781
-Los Cabos,ATP 250,2026/07/28,Hard,R32,3,Bernard Tomic,Alex Hernandez,6-1 6-0,171,498,339,89
-Los Cabos,ATP 250,2026/07/28,Hard,R32,3,Tristan Boyer,Gabriel Diallo,7-5 6-2,162,99,350,645
-Washington,ATP 500,2026/07/28,Hard,R32,3,Terence Atmane,Frances Tiafoe,4-6 6-3 6-4,56,19,967,2180
-Los Cabos,ATP 250,2026/07/28,Hard,R32,3,Coleman Wong,Darwin Blanch,6-3 6-4,108,226,588,249
-Los Cabos,ATP 250,2026/07/28,Hard,R32,3,Cameron Norrie,Aleksandar Kovacevic,6-4 6-1,39,95,1165,673
+Washington,ATP 500,2026/07/27,Hard,R32,3,Kei Nishikori,Juncheng Shang,6-7(3) 6-3 6-4,721,270,45,205
+Washington,ATP 500,2026/07/27,Hard,R32,3,Aleksandar Vukic,Zachary Svajda,6-3 6-1,105,76,624,781
+Los Cabos,ATP 250,2026/07/27,Hard,R32,3,Bernard Tomic,Alex Hernandez,6-1 6-0,171,498,339,89
+Los Cabos,ATP 250,2026/07/27,Hard,R32,3,Tristan Boyer,Gabriel Diallo,7-5 6-2,162,99,350,645
+Washington,ATP 500,2026/07/27,Hard,R32,3,Terence Atmane,Frances Tiafoe,4-6 6-3 6-4,56,19,967,2180
+Los Cabos,ATP 250,2026/07/27,Hard,R32,3,Coleman Wong,Darwin Blanch,6-3 6-4,108,226,588,249
+Los Cabos,ATP 250,2026/07/27,Hard,R32,3,Cameron Norrie,Aleksandar Kovacevic,6-4 6-1,39,95,1165,673
 Washington,ATP 500,2026/07/28,Hard,R32,3,Kamil Majchrzak,Tommy Paul,7-5 7-6(4),72,21,857,2025
 Washington,ATP 500,2026/07/28,Hard,R32,3,Ugo Humbert,Andres Martin,6-2 7-5,29,381,1575,129
 Washington,ATP 500,2026/07/28,Hard,R32,3,Rafael Jodar,Arthur Fils,7-6(5) 6-3,24,22,1927,1990
 Washington,ATP 500,2026/07/28,Hard,R32,3,Adrian Mannarino,Learner Tien,7-5 6-4,47,16,1005,2245
 Washington,ATP 500,2026/07/28,Hard,R32,3,Alex Michelsen,Mackenzie Mcdonald,6-4 7-5,40,145,1165,422
 Washington,ATP 500,2026/07/28,Hard,R32,3,Cruz Hewitt,Marcos Giron,6-3 6-4,612,85,61,730
-Washington,ATP 500,2026/07/29,Hard,R32,3,Jakub Mensik,Trevor Svajda,6-2 6-7(5) 6-3,17,436,2205,106
-Washington,ATP 500,2026/07/29,Hard,R32,3,Ben Shelton,Martin Damm,6-4 4-6 6-4,8,104,3580,628
-Washington,ATP 500,2026/07/29,Hard,R32,3,Brandon Nakashima,Tomas Martin Etcheverry,6-3 6-4,33,31,1360,1510
-Los Cabos,ATP 250,2026/07/29,Hard,R32,3,Edward Winter,Moise Kouame,6-1 6-4,391,213,124,263
+Washington,ATP 500,2026/07/28,Hard,R32,3,Jakub Mensik,Trevor Svajda,6-2 6-7(5) 6-3,17,436,2205,106
+Washington,ATP 500,2026/07/28,Hard,R32,3,Ben Shelton,Martin Damm,6-4 4-6 6-4,8,104,3580,628
+Washington,ATP 500,2026/07/28,Hard,R32,3,Brandon Nakashima,Tomas Martin Etcheverry,6-3 6-4,33,31,1360,1510
+Los Cabos,ATP 250,2026/07/28,Hard,R32,3,Edward Winter,Moise Kouame,6-1 6-4,391,213,124,263
 Los Cabos,ATP 250,2026/07/29,Hard,R32,3,Michael Zheng,Martin Landaluce,6-4 6-3,118,63,552,920
-Los Cabos,ATP 250,2026/07/29,Hard,R32,3,Jenson Brooksby,Corentin Moutet,6-4 6-4,77,57,770,965
-Los Cabos,ATP 250,2026/07/29,Hard,R32,3,Denis Shapovalov,Rinky Hijikata,2-6 6-3 6-2,68,93,890,677
-Los Cabos,ATP 250,2026/07/29,Hard,R32,3,James Duckworth,Aidan Mayo,4-6 6-3 6-4,83,689,746,49
-Los Cabos,ATP 250,2026/07/29,Hard,R32,3,Arthur Gea,Soonwoo Kwon,6-4 6-7(8) 6-2,127,158,502,360
-Los Cabos,ATP 250,2026/07/29,Hard,R32,3,Rodrigo Pacheco Mendez,Sho Shimabukuro,6-7(4) 7-5 6-2,320,94,163,677
-Washington,ATP 500,2026/07/30,Hard,R16,3,Taylor Fritz,Kamil Majchrzak,6-3 6-4,10,72,3300,857
-Washington,ATP 500,2026/07/30,Hard,R16,3,Lorenzo Musetti,Aleksandar Vukic,6-3 5-7 6-3,15,105,2315,624
-Washington,ATP 500,2026/07/30,Hard,R32,3,Alex De Minaur,Stefanos Tsitsipas,6-4 3-6 6-3,6,51,3660,980
-Los Cabos,ATP 250,2026/07/30,Hard,R32,3,Dalibor Svrcina,Adam Walton,6-7(2) 7-6(2) 6-3,116,96,554,670
-Washington,ATP 500,2026/07/30,Hard,R16,3,Alex Michelsen,Adrian Mannarino,6-4 7-6(3),40,47,1165,1005
-Washington,ATP 500,2026/07/30,Hard,R16,3,Rafael Jodar,Kei Nishikori,6-3 6-2,24,721,1927,45
-Los Cabos,ATP 250,2026/07/30,Hard,R16,3,Coleman Wong,Jiri Lehecka,1-6 6-3 6-4,108,12,588,2470
-Los Cabos,ATP 250,2026/07/30,Hard,R16,3,Francisco Cerundolo,Tristan Boyer,6-7(4) 4-3 RET,20,162,2060,350
-Los Cabos,ATP 250,2026/07/30,Hard,R16,3,Jenson Brooksby,Edward Winter,6-3 6-4,77,391,770,124
-Los Cabos,ATP 250,2026/07/30,Hard,R16,3,Dalibor Svrcina,Luciano Darderi,3-0 RET,116,23,554,1975
-Los Cabos,ATP 250,2026/07/30,Hard,R16,3,Bernard Tomic,Karen Khachanov,6-2 6-4,171,26,339,1780
-Los Cabos,ATP 250,2026/07/30,Hard,R16,3,Denis Shapovalov,Rodrigo Pacheco Mendez,6-3 6-2,68,320,890,163
-Los Cabos,ATP 250,2026/07/30,Hard,R16,3,Arthur Gea,Michael Zheng,0-6 6-4 6-0,127,118,502,552
-Los Cabos,ATP 250,2026/07/30,Hard,R16,3,Cameron Norrie,James Duckworth,6-4 6-4,39,83,1165,746
+Los Cabos,ATP 250,2026/07/28,Hard,R32,3,Jenson Brooksby,Corentin Moutet,6-4 6-4,77,57,770,965
+Los Cabos,ATP 250,2026/07/28,Hard,R32,3,Denis Shapovalov,Rinky Hijikata,2-6 6-3 6-2,68,93,890,677
+Los Cabos,ATP 250,2026/07/28,Hard,R32,3,James Duckworth,Aidan Mayo,4-6 6-3 6-4,83,689,746,49
+Los Cabos,ATP 250,2026/07/28,Hard,R32,3,Arthur Gea,Soonwoo Kwon,6-4 6-7(8) 6-2,127,158,502,360
+Los Cabos,ATP 250,2026/07/28,Hard,R32,3,Rodrigo Pacheco Mendez,Sho Shimabukuro,6-7(4) 7-5 6-2,320,94,163,677
+Washington,ATP 500,2026/07/29,Hard,R16,3,Taylor Fritz,Kamil Majchrzak,6-3 6-4,10,72,3300,857
+Washington,ATP 500,2026/07/29,Hard,R16,3,Lorenzo Musetti,Aleksandar Vukic,6-3 5-7 6-3,15,105,2315,624
+Washington,ATP 500,2026/07/29,Hard,R32,3,Alex De Minaur,Stefanos Tsitsipas,6-4 3-6 6-3,6,51,3660,980
+Los Cabos,ATP 250,2026/07/29,Hard,R32,3,Dalibor Svrcina,Adam Walton,6-7(2) 7-6(2) 6-3,116,96,554,670
+Washington,ATP 500,2026/07/29,Hard,R16,3,Alex Michelsen,Adrian Mannarino,6-4 7-6(3),40,47,1165,1005
+Washington,ATP 500,2026/07/29,Hard,R16,3,Rafael Jodar,Kei Nishikori,6-3 6-2,24,721,1927,45
+Los Cabos,ATP 250,2026/07/29,Hard,R16,3,Coleman Wong,Jiri Lehecka,1-6 6-3 6-4,108,12,588,2470
+Los Cabos,ATP 250,2026/07/29,Hard,R16,3,Francisco Cerundolo,Tristan Boyer,6-7(4) 4-3 RET,20,162,2060,350
+Los Cabos,ATP 250,2026/07/29,Hard,R16,3,Jenson Brooksby,Edward Winter,6-3 6-4,77,391,770,124
+Los Cabos,ATP 250,2026/07/29,Hard,R16,3,Dalibor Svrcina,Luciano Darderi,3-0 RET,116,23,554,1975
+Los Cabos,ATP 250,2026/07/29,Hard,R16,3,Bernard Tomic,Karen Khachanov,6-2 6-4,171,26,339,1780
+Los Cabos,ATP 250,2026/07/29,Hard,R16,3,Denis Shapovalov,Rodrigo Pacheco Mendez,6-3 6-2,68,320,890,163
+Los Cabos,ATP 250,2026/07/29,Hard,R16,3,Arthur Gea,Michael Zheng,0-6 6-4 6-0,127,118,502,552
+Los Cabos,ATP 250,2026/07/29,Hard,R16,3,Cameron Norrie,James Duckworth,6-4 6-4,39,83,1165,746
 Washington,ATP 500,2026/07/30,Hard,R16,3,Brandon Nakashima,Jakub Mensik,7-6(5) 3-6 6-4,33,17,1360,2205
 Washington,ATP 500,2026/07/30,Hard,R16,3,Alex De Minaur,Cruz Hewitt,6-2 6-3,6,612,3660,61
-Los Cabos,ATP 250,2026/07/31,Hard,QF,3,Arthur Gea,Francisco Cerundolo,6-7(11) 6-4 6-0,127,20,502,2060
-Los Cabos,ATP 250,2026/07/31,Hard,QF,3,Coleman Wong,Jenson Brooksby,6-1 7-5,108,77,588,770
-Washington,ATP 500,2026/07/31,Hard,R16,3,Ben Shelton,Ugo Humbert,6-7(3) 6-3 6-4,8,29,3580,1575
-Washington,ATP 500,2026/07/31,Hard,R16,3,Alejandro Tabilo,Terence Atmane,6-3 7-6(6),30,56,1558,967
+Los Cabos,ATP 250,2026/07/30,Hard,QF,3,Arthur Gea,Francisco Cerundolo,6-7(11) 6-4 6-0,127,20,502,2060
+Los Cabos,ATP 250,2026/07/30,Hard,QF,3,Coleman Wong,Jenson Brooksby,6-1 7-5,108,77,588,770
+Washington,ATP 500,2026/07/30,Hard,R16,3,Ben Shelton,Ugo Humbert,6-7(3) 6-3 6-4,8,29,3580,1575
+Washington,ATP 500,2026/07/30,Hard,R16,3,Alejandro Tabilo,Terence Atmane,6-3 7-6(6),30,56,1558,967
 Los Cabos,ATP 250,2026/07/31,Hard,QF,3,Cameron Norrie,Bernard Tomic,6-1 6-0,39,171,1165,339
-Los Cabos,ATP 250,2026/07/31,Hard,QF,3,Denis Shapovalov,Dalibor Svrcina,6-4 6-2,68,116,890,554
+Los Cabos,ATP 250,2026/07/30,Hard,QF,3,Denis Shapovalov,Dalibor Svrcina,6-4 6-2,68,116,890,554
 Washington,ATP 500,2026/07/31,Hard,QF,3,Brandon Nakashima,Alex De Minaur,7-6(5) 6-4,33,6,1360,3660
-Washington,ATP 500,2026/08/01,Hard,QF,3,Taylor Fritz,Alex Michelsen,6-1 3-6 7-6(6),10,40,3300,1165
-Washington,ATP 500,2026/08/01,Hard,QF,3,Rafael Jodar,Lorenzo Musetti,1-6 6-1 6-4,24,15,1927,2315
-Washington,ATP 500,2026/08/01,Hard,QF,3,Alejandro Tabilo,Ben Shelton,4-6 7-5 6-4,30,8,1558,3580
-Los Cabos,ATP 250,2026/08/01,Hard,SF,3,Denis Shapovalov,Cameron Norrie,6-3 5-7 6-4,68,39,890,1165
-Los Cabos,ATP 250,2026/08/01,Hard,SF,3,Arthur Gea,Coleman Wong,7-6(7) 6-3,127,108,502,588
-Washington,ATP 500,2026/08/02,Hard,SF,3,Taylor Fritz,Brandon Nakashima,6-3 3-6 6-3,10,33,3300,1360
-Washington,ATP 500,2026/08/02,Hard,SF,3,Rafael Jodar,Alejandro Tabilo,6-7(6) 6-4 6-4,24,30,1927,1558
-Los Cabos,ATP 250,2026/08/02,Hard,F,3,Arthur Gea,Denis Shapovalov,6-3 6-4,127,68,502,890
+Washington,ATP 500,2026/07/31,Hard,QF,3,Taylor Fritz,Alex Michelsen,6-1 3-6 7-6(6),10,40,3300,1165
+Washington,ATP 500,2026/07/31,Hard,QF,3,Rafael Jodar,Lorenzo Musetti,1-6 6-1 6-4,24,15,1927,2315
+Washington,ATP 500,2026/07/31,Hard,QF,3,Alejandro Tabilo,Ben Shelton,4-6 7-5 6-4,30,8,1558,3580
+Los Cabos,ATP 250,2026/07/31,Hard,SF,3,Denis Shapovalov,Cameron Norrie,6-3 5-7 6-4,68,39,890,1165
+Los Cabos,ATP 250,2026/07/31,Hard,SF,3,Arthur Gea,Coleman Wong,7-6(7) 6-3,127,108,502,588
+Washington,ATP 500,2026/08/01,Hard,SF,3,Taylor Fritz,Brandon Nakashima,6-3 3-6 6-3,10,33,3300,1360
+Washington,ATP 500,2026/08/01,Hard,SF,3,Rafael Jodar,Alejandro Tabilo,6-7(6) 6-4 6-4,24,30,1927,1558
+Los Cabos,ATP 250,2026/08/01,Hard,F,3,Arthur Gea,Denis Shapovalov,6-3 6-4,127,68,502,890
 Washington,ATP 500,2026/08/03,Hard,F,3,Taylor Fritz,Rafael Jodar,7-6(2) 6-4,10,24,3300,1927
 Canada Masters,ATP 1000,2026/08/02,Hard,R128,3,Jaume Munar,Rinky Hijikata,7-6(3) 6-3,45,93,1020,677
 Canada Masters,ATP 1000,2026/08/02,Hard,R128,3,Juncheng Shang,Adolfo Daniel Vallejo,6-3 6-3,281,66,195,918
-Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Vit Kopriva,Alexis Galarneau,6-4 6-4,71,175,868,320
-Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,James Duckworth,Christopher O'connell,6-3 6-1,86,133,721,461
-Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Titouan Droguet,Luca Van Assche,6-4 2-6 7-6(7),119,49,532,998
-Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Nicolas Mejia,Martin Landaluce,4-6 6-4 6-3,129,64,485,920
-Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Mariano Navone,Matteo Berrettini,6-3 6-7(5) 6-3,44,40,1030,1088
-Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Nuno Borges,Aleksandar Kovacevic,6-7(7) 6-2 6-4,55,95,970,676
-Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Yannick Hanfmann,Benjamin Bonzi,6-1 4-6 6-2,57,103,961,639
+Canada Masters,ATP 1000,2026/08/03,Hard,R128,3,Vit Kopriva,Alexis Galarneau,6-4 6-4,71,175,868,320
+Canada Masters,ATP 1000,2026/08/03,Hard,R128,3,James Duckworth,Christopher O'connell,6-3 6-1,86,133,721,461
+Canada Masters,ATP 1000,2026/08/03,Hard,R128,3,Titouan Droguet,Luca Van Assche,6-4 2-6 7-6(7),119,49,532,998
+Canada Masters,ATP 1000,2026/08/03,Hard,R128,3,Nicolas Mejia,Martin Landaluce,4-6 6-4 6-3,129,64,485,920
+Canada Masters,ATP 1000,2026/08/03,Hard,R128,3,Mariano Navone,Matteo Berrettini,6-3 6-7(5) 6-3,44,40,1030,1088
+Canada Masters,ATP 1000,2026/08/03,Hard,R128,3,Nuno Borges,Aleksandar Kovacevic,6-7(7) 6-2 6-4,55,95,970,676
+Canada Masters,ATP 1000,2026/08/03,Hard,R128,3,Yannick Hanfmann,Benjamin Bonzi,6-1 4-6 6-2,57,103,961,639
 Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Miomir Kecmanovic,Michael Zheng,6-4 4-6 7-6(5),62,113,925,565
 Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Alex Michelsen,Jan Lennard Struff,6-1 3-6 6-1,42,41,1065,1066
 Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Marin Cilic,Sho Shimabukuro,7-6(2) 6-1,85,94,721,677
-Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Gabriel Diallo,Kyrian Jacquet,6-7(1) 6-3 6-2,108,121,595,521
+Canada Masters,ATP 1000,2026/08/03,Hard,R128,3,Gabriel Diallo,Kyrian Jacquet,6-7(1) 6-3 6-2,108,121,595,521
 Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Corentin Moutet,Marton Fucsovics,6-1 6-2,59,83,945,740
 Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Cameron Norrie,Camilo Ugo Carabelli,7-6(5) 6-4,37,76,1255,790
 Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Daniel Altmaier,Aleksandar Vukic,6-7(2) 7-6(5) 6-4,60,101,939,649
@@ -1921,17 +1921,17 @@ Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Jacob Fearnley,Adrian Mannarino,7
 Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Alexei Popyrin,Roman Andres Burruchaga,4-6 7-5 6-3,139,56,430,962
 Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Valentin Royer,Pablo Carreno Busta,1-6 7-5 6-2,78,68,763,891
 Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Zachary Svajda,Denis Shapovalov,4-6 6-4 3-0 RET,87,43,719,1045
-Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Brandon Nakashima,Daniel Altmaier,6-2 6-1,31,60,1510,939
-Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Jiri Lehecka,Vit Kopriva,6-4 6-2,12,71,2380,868
-Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Juncheng Shang,Andrey Rublev,7-5 4-6 7-6(5),281,16,195,2230
-Canada Masters,ATP 1000,2026/08/05,Hard,R128,3,Terence Atmane,Jack Draper,6-3 2-6 6-2,46,143,1007,410
-Canada Masters,ATP 1000,2026/08/05,Hard,R128,3,Juan Manuel Cerundolo,Hamad Medjedovic,6-4 6-2,52,73,989,844
-Canada Masters,ATP 1000,2026/08/05,Hard,R128,3,Tallon Griekspoor,Lorenzo Sonego,7-6(5) 7-5,69,88,885,718
-Canada Masters,ATP 1000,2026/08/05,Hard,R128,3,Fabian Marozsan,Shintaro Mochizuki,6-4 6-3,61,117,930,547
-Canada Masters,ATP 1000,2026/08/05,Hard,R128,3,Botic Van De Zandschulp,Giovanni Mpetshi Perricard,6-2 3-6 6-3,70,91,882,690
+Canada Masters,ATP 1000,2026/08/04,Hard,R64,3,Brandon Nakashima,Daniel Altmaier,6-2 6-1,31,60,1510,939
+Canada Masters,ATP 1000,2026/08/04,Hard,R64,3,Jiri Lehecka,Vit Kopriva,6-4 6-2,12,71,2380,868
+Canada Masters,ATP 1000,2026/08/04,Hard,R64,3,Juncheng Shang,Andrey Rublev,7-5 4-6 7-6(5),281,16,195,2230
+Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Terence Atmane,Jack Draper,6-3 2-6 6-2,46,143,1007,410
+Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Juan Manuel Cerundolo,Hamad Medjedovic,6-4 6-2,52,73,989,844
+Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Tallon Griekspoor,Lorenzo Sonego,7-6(5) 7-5,69,88,885,718
+Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Fabian Marozsan,Shintaro Mochizuki,6-4 6-3,61,117,930,547
+Canada Masters,ATP 1000,2026/08/04,Hard,R128,3,Botic Van De Zandschulp,Giovanni Mpetshi Perricard,6-2 3-6 6-3,70,91,882,690
 Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Luciano Darderi,Gabriel Diallo,6-4 2-3 RET,22,108,2025,595
-Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Alex De Minaur,James Duckworth,6-2 7-6(6),7,86,3560,721
-Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Frances Tiafoe,Marin Cilic,5-7 6-2 6-2,20,85,2105,721
+Canada Masters,ATP 1000,2026/08/04,Hard,R64,3,Alex De Minaur,James Duckworth,6-2 7-6(6),7,86,3560,721
+Canada Masters,ATP 1000,2026/08/04,Hard,R64,3,Frances Tiafoe,Marin Cilic,5-7 6-2 6-2,20,85,2105,721
 Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Yannick Hanfmann,Flavio Cobolli,7-6(5) 7-6(2),57,9,961,3330
 Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Lorenzo Musetti,Nicolas Mejia,7-6(8) 6-2,13,129,2375,485
 Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Mariano Navone,Valentin Vacherot,1-6 6-3 6-3,44,18,1030,2176
@@ -1945,58 +1945,58 @@ Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Hubert Hurkacz,Alejandro Tabilo,6-
 Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Thiago Agustin Tirante,Taylor Fritz,7-5 6-3,65,8,919,3400
 Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Arthur Fils,Zachary Svajda,6-4 3-6 6-1,24,87,1940,719
 Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Arthur Rinderknech,Miomir Kecmanovic,6-7(5) 6-4 6-4,29,62,1623,925
-Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Daniel Merida,Ugo Humbert,6-3 6-3,63,28,925,1625
-Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Tallon Griekspoor,Alexander Zverev,6-7(3) 6-2 6-4,69,3,885,8120
-Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Jakub Mensik,Jacob Fearnley,6-3 3-6 6-3,17,110,2205,574
-Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Alex Michelsen,Francisco Cerundolo,6-3 6-4,42,23,1065,2010
-Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Rafael Jodar,Corentin Moutet,4-6 6-1 6-3,15,59,2243,945
-Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Terence Atmane,Karen Khachanov,6-4 7-6(3),46,39,1007,1130
-Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Matteo Arnaldi,Fabian Marozsan,7-5 2-6 6-4,35,61,1299,930
-Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Alexei Popyrin,Raphael Collignon,6-4 6-3,139,38,430,1234
-Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Botic Van De Zandschulp,Daniil Medvedev,6-3 7-6(5),70,6,882,3620
+Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Daniel Merida,Ugo Humbert,6-3 6-3,63,28,925,1625
+Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Tallon Griekspoor,Alexander Zverev,6-7(3) 6-2 6-4,69,3,885,8120
+Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Jakub Mensik,Jacob Fearnley,6-3 3-6 6-3,17,110,2205,574
+Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Alex Michelsen,Francisco Cerundolo,6-3 6-4,42,23,1065,2010
+Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Rafael Jodar,Corentin Moutet,4-6 6-1 6-3,15,59,2243,945
+Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Terence Atmane,Karen Khachanov,6-4 7-6(3),46,39,1007,1130
+Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Matteo Arnaldi,Fabian Marozsan,7-5 2-6 6-4,35,61,1299,930
+Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Alexei Popyrin,Raphael Collignon,6-4 6-3,139,38,430,1234
+Canada Masters,ATP 1000,2026/08/05,Hard,R64,3,Botic Van De Zandschulp,Daniil Medvedev,6-3 7-6(5),70,6,882,3620
 Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Learner Tien,Gael Monfils,6-3 0-6 6-3,19,347,2155,150
 Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Tommy Paul,Valentin Royer,6-4 7-6(5),21,78,2075,763
 Canada Masters,ATP 1000,2026/08/06,Hard,R64,3,Titouan Droguet,Jaime Faria,7-6(2) 6-2,119,79,532,760
 Canada Masters,ATP 1000,2026/08/06,Hard,R32,3,Arthur Fils,Mariano Navone,6-3 6-2,24,44,1940,1030
-Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Cameron Norrie,Alex De Minaur,5-7 7-6(5) 6-1,37,7,1255,3560
-Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Jiri Lehecka,Alexander Blockx,6-3 6-4,12,32,2380,1353
-Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Luciano Darderi,Juncheng Shang,4-6 6-1 6-4,22,281,2025,195
-Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Nuno Borges,Yannick Hanfmann,6-4 6-2,55,57,970,961
-Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Rafael Jodar,Lorenzo Musetti,6-4 6-3,15,13,2243,2375
+Canada Masters,ATP 1000,2026/08/06,Hard,R32,3,Cameron Norrie,Alex De Minaur,5-7 7-6(5) 6-1,37,7,1255,3560
+Canada Masters,ATP 1000,2026/08/06,Hard,R32,3,Jiri Lehecka,Alexander Blockx,6-3 6-4,12,32,2380,1353
+Canada Masters,ATP 1000,2026/08/06,Hard,R32,3,Luciano Darderi,Juncheng Shang,4-6 6-1 6-4,22,281,2025,195
+Canada Masters,ATP 1000,2026/08/06,Hard,R32,3,Nuno Borges,Yannick Hanfmann,6-4 6-2,55,57,970,961
+Canada Masters,ATP 1000,2026/08/06,Hard,R32,3,Rafael Jodar,Lorenzo Musetti,6-4 6-3,15,13,2243,2375
 Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Brandon Nakashima,Titouan Droguet,4-6 6-2 7-5,31,119,1510,532
 Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Arthur Rinderknech,Frances Tiafoe,6-2 2-0 RET,29,20,1623,2105
 Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Tallon Griekspoor,Matteo Arnaldi,3-6 6-4 6-3,69,35,885,1299
 Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Daniel Merida,Alex Michelsen,6-4 6-7(4) 6-1,63,42,925,1065
 Canada Masters,ATP 1000,2026/08/08,Hard,R32,3,Thiago Agustin Tirante,Alexei Popyrin,6-3 6-4,65,139,919,430
-Canada Masters,ATP 1000,2026/08/08,Hard,R32,3,Ben Shelton,Zizou Bergs,6-3 6-2,10,34,2680,1340
-Canada Masters,ATP 1000,2026/08/08,Hard,R32,3,Joao Fonseca,Casper Ruud,7-6(6) 6-3,27,14,1700,2345
-Canada Masters,ATP 1000,2026/08/08,Hard,R32,3,Jakub Mensik,Terence Atmane,7-5 6-4,17,46,2205,1007
-Canada Masters,ATP 1000,2026/08/08,Hard,R32,3,Botic Van De Zandschulp,Hubert Hurkacz,3-6 7-6(4) 7-5,70,72,882,865
+Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Ben Shelton,Zizou Bergs,6-3 6-2,10,34,2680,1340
+Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Joao Fonseca,Casper Ruud,7-6(6) 6-3,27,14,1700,2345
+Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Jakub Mensik,Terence Atmane,7-5 6-4,17,46,2205,1007
+Canada Masters,ATP 1000,2026/08/07,Hard,R32,3,Botic Van De Zandschulp,Hubert Hurkacz,3-6 7-6(4) 7-5,70,72,882,865
 Canada Masters,ATP 1000,2026/08/08,Hard,R16,3,Luciano Darderi,Nuno Borges,4-6 6-3 7-5,22,55,2025,970
 Canada Masters,ATP 1000,2026/08/08,Hard,R32,3,Learner Tien,Tommy Paul,6-3 6-2,19,21,2155,2075
-Canada Masters,ATP 1000,2026/08/09,Hard,R16,3,Brandon Nakashima,Arthur Rinderknech,7-6(4) 5-7 7-5,31,29,1510,1623
+Canada Masters,ATP 1000,2026/08/08,Hard,R16,3,Brandon Nakashima,Arthur Rinderknech,7-6(4) 5-7 7-5,31,29,1510,1623
 Canada Masters,ATP 1000,2026/08/09,Hard,R16,3,Rafael Jodar,Jiri Lehecka,6-3 6-3,15,12,2243,2380
 Canada Masters,ATP 1000,2026/08/09,Hard,R16,3,Arthur Fils,Cameron Norrie,6-2 7-6(8),24,37,1940,1255
 Canada Masters,ATP 1000,2026/08/09,Hard,R16,3,Learner Tien,Thiago Agustin Tirante,6-4 6-4,19,65,2155,919
 Canada Masters,ATP 1000,2026/08/09,Hard,R16,3,Daniel Merida,Tallon Griekspoor,6-3 6-1,63,69,925,885
-Canada Masters,ATP 1000,2026/08/10,Hard,R16,3,Ben Shelton,Joao Fonseca,6-3 7-6(3),10,27,2680,1700
+Canada Masters,ATP 1000,2026/08/09,Hard,R16,3,Ben Shelton,Joao Fonseca,6-3 7-6(3),10,27,2680,1700
 Canada Masters,ATP 1000,2026/08/10,Hard,R16,3,Jakub Mensik,Botic Van De Zandschulp,6-4 7-5,17,70,2205,882
 Canada Masters,ATP 1000,2026/08/11,Hard,QF,3,Brandon Nakashima,Luciano Darderi,6-2 6-3,31,22,1510,2025
 Canada Masters,ATP 1000,2026/08/11,Hard,QF,3,Rafael Jodar,Arthur Fils,7-6(5) 6-3,15,24,2243,1940
-Canada Masters,ATP 1000,2026/08/12,Hard,QF,3,Ben Shelton,Jakub Mensik,6-3 6-1,10,17,2680,2205
-Canada Masters,ATP 1000,2026/08/12,Hard,QF,3,Learner Tien,Daniel Merida,6-3 6-2,19,63,2155,925
-Canada Masters,ATP 1000,2026/08/13,Hard,SF,3,Brandon Nakashima,Rafael Jodar,7-6(3) 6-4,31,15,1510,2243
+Canada Masters,ATP 1000,2026/08/11,Hard,QF,3,Ben Shelton,Jakub Mensik,6-3 6-1,10,17,2680,2205
+Canada Masters,ATP 1000,2026/08/11,Hard,QF,3,Learner Tien,Daniel Merida,6-3 6-2,19,63,2155,925
+Canada Masters,ATP 1000,2026/08/12,Hard,SF,3,Brandon Nakashima,Rafael Jodar,7-6(3) 6-4,31,15,1510,2243
 Canada Masters,ATP 1000,2026/08/13,Hard,SF,3,Ben Shelton,Learner Tien,6-2 6-3,10,19,2680,2155
 Canada Masters,ATP 1000,2026/08/14,Hard,F,3,Ben Shelton,Brandon Nakashima,6-3 7-6(4),10,31,2680,1510
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Mariano Navone,Raphael Collignon,6-3 7-6(3),44,38,1066,1222
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Miomir Kecmanovic,Camilo Ugo Carabelli,6-3 6-3,66,76,930,790
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Martin Landaluce,Jack Draper,6-3 7-5,67,143,922,410
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Cameron Norrie,Dino Prizmic,3-6 6-1 6-4,35,101,1345,652
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Denis Shapovalov,Adrian Mannarino,6-1 6-4,48,52,1045,1005
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Jan Lennard Struff,Roman Andres Burruchaga,7-6(4) 2-6 6-3,43,61,1069,962
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Thiago Agustin Tirante,Jan Choinski,7-6(9) 6-7(7) 7-6(4),50,77,1011,770
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Rinky Hijikata,Gael Monfils,2-6 7-6(5) 6-3,95,305,673,180
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Terence Atmane,Marton Fucsovics,3-1 RET,45,82,1057,750
+Cincinnati Masters,ATP 1000,2026/08/13,Hard,R128,3,Mariano Navone,Raphael Collignon,6-3 7-6(3),44,38,1066,1222
+Cincinnati Masters,ATP 1000,2026/08/13,Hard,R128,3,Miomir Kecmanovic,Camilo Ugo Carabelli,6-3 6-3,66,76,930,790
+Cincinnati Masters,ATP 1000,2026/08/13,Hard,R128,3,Martin Landaluce,Jack Draper,6-3 7-5,67,143,922,410
+Cincinnati Masters,ATP 1000,2026/08/13,Hard,R128,3,Cameron Norrie,Dino Prizmic,3-6 6-1 6-4,35,101,1345,652
+Cincinnati Masters,ATP 1000,2026/08/13,Hard,R128,3,Denis Shapovalov,Adrian Mannarino,6-1 6-4,48,52,1045,1005
+Cincinnati Masters,ATP 1000,2026/08/13,Hard,R128,3,Jan Lennard Struff,Roman Andres Burruchaga,7-6(4) 2-6 6-3,43,61,1069,962
+Cincinnati Masters,ATP 1000,2026/08/13,Hard,R128,3,Thiago Agustin Tirante,Jan Choinski,7-6(9) 6-7(7) 7-6(4),50,77,1011,770
+Cincinnati Masters,ATP 1000,2026/08/13,Hard,R128,3,Rinky Hijikata,Gael Monfils,2-6 7-6(5) 6-3,95,305,673,180
+Cincinnati Masters,ATP 1000,2026/08/13,Hard,R128,3,Terence Atmane,Marton Fucsovics,3-1 RET,45,82,1057,750
 Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Mattia Bellucci,Zachary Svajda,7-6(0) 7-6(4),81,84,751,749
 Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Hubert Hurkacz,Sho Shimabukuro,6-2 6-4,69,90,915,697
 Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Adolfo Daniel Vallejo,Kyrian Jacquet,6-2 6-4,70,119,914,551
@@ -2008,32 +2008,32 @@ Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Yannick Hanfmann,Luca Van Ass
 Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Alex Michelsen,Jesper De Jong,6-4 6-4,41,106,1090,618
 Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Matteo Berrettini,Titouan Droguet,3-6 6-1 6-4,42,111,1085,594
 Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Pablo Carreno Busta,Tomas Machac,6-3 6-2,72,62,885,960
-Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Botic Van De Zandschulp,Aleksandr Shevchenko,6-4 6-4,59,89,969,699
+Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Botic Van De Zandschulp,Alexander Shevchenko,6-4 6-4,59,89,969,699
 Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Juan Manuel Cerundolo,Mark Lajal,6-4 6-4,51,159,1006,361
 Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,James Duckworth,J.J. Wolf,7-5 7-6(0),86,285,743,195
 Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Christopher O'connell,Kamil Majchrzak,6-4 7-6(5),129,68,491,917
-Cincinnati Masters,ATP 1000,2026/08/15,Hard,R128,3,Nuno Borges,Thanasi Kokkinakis,5-7 7-6(3) 7-6(4),47,440,1045,108
-Cincinnati Masters,ATP 1000,2026/08/15,Hard,R128,3,Lorenzo Sonego,Juncheng Shang,6-3 6-3,88,228,718,245
-Cincinnati Masters,ATP 1000,2026/08/15,Hard,R128,3,Adam Walton,Nicolas Mejia,7-6(5) 6-0,98,122,670,530
-Cincinnati Masters,ATP 1000,2026/08/15,Hard,R128,3,Jaime Faria,Jenson Brooksby,6-3 6-2,79,74,762,840
-Cincinnati Masters,ATP 1000,2026/08/15,Hard,R128,3,Daniel Merida,Marin Cilic,3-6 6-1 6-1,40,80,1117,751
-Cincinnati Masters,ATP 1000,2026/08/15,Hard,R128,3,Marco Trungelliti,Hamad Medjedovic,7-5 7-6(2),91,73,693,854
-Cincinnati Masters,ATP 1000,2026/08/15,Hard,R128,3,Michael Zheng,Fabian Marozsan,3-6 6-1 7-6(1),110,63,595,950
+Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Nuno Borges,Thanasi Kokkinakis,5-7 7-6(3) 7-6(4),47,440,1045,108
+Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Lorenzo Sonego,Juncheng Shang,6-3 6-3,88,228,718,245
+Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Adam Walton,Nicolas Mejia,7-6(5) 6-0,98,122,670,530
+Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Jaime Faria,Jenson Brooksby,6-3 6-2,79,74,762,840
+Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Daniel Merida,Marin Cilic,3-6 6-1 6-1,40,80,1117,751
+Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Marco Trungelliti,Hamad Medjedovic,7-5 7-6(2),91,73,693,854
+Cincinnati Masters,ATP 1000,2026/08/14,Hard,R128,3,Michael Zheng,Fabian Marozsan,3-6 6-1 7-6(1),110,63,595,950
 Cincinnati Masters,ATP 1000,2026/08/15,Hard,R128,3,Aleksandar Kovacevic,Karen Khachanov,5-7 6-3 7-6(2),96,39,673,1140
 Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Flavio Cobolli,Miomir Kecmanovic,6-1 4-6 6-3,10,66,3330,930
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Terence Atmane,Tomas Martin Etcheverry,6-3 7-6(4),45,31,1057,1470
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Thiago Agustin Tirante,Novak Djokovic,2-6 6-4 6-4,50,5,1011,3760
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Alex De Minaur,Quentin Halys,1-6 6-3 7-6(4),8,57,3560,980
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Jakub Mensik,Mattia Bellucci,7-5 2-6 7-6(5),16,81,2395,751
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Adolfo Daniel Vallejo,Valentin Vacherot,6-3 6-3,70,19,914,2186
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Rinky Hijikata,Luciano Darderi,6-4 6-2,95,20,673,2175
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Alejandro Tabilo,Jan Lennard Struff,6-3 6-4,29,43,1688,1069
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Alexander Blockx,Mariano Navone,6-3 6-4,32,44,1396,1066
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Martin Landaluce,Matteo Arnaldi,6-4 4-6 6-4,67,34,922,1349
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Arthur Fery,James Duckworth,6-4 2-6 7-6(4),37,86,1285,743
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Tommy Paul,Hubert Hurkacz,6-4 6-7(3) 6-3,24,69,2075,915
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Jiri Lehecka,Matteo Berrettini,6-4 6-7(3) 6-3,14,42,2470,1085
-Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Rafael Jodar,Denis Shapovalov,7-5 4-6 7-5,11,48,2621,1045
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Terence Atmane,Tomas Martin Etcheverry,6-3 7-6(4),45,31,1057,1470
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Thiago Agustin Tirante,Novak Djokovic,2-6 6-4 6-4,50,5,1011,3760
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Alex De Minaur,Quentin Halys,1-6 6-3 7-6(4),8,57,3560,980
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Jakub Mensik,Mattia Bellucci,7-5 2-6 7-6(5),16,81,2395,751
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Adolfo Daniel Vallejo,Valentin Vacherot,6-3 6-3,70,19,914,2186
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Rinky Hijikata,Luciano Darderi,6-4 6-2,95,20,673,2175
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Alejandro Tabilo,Jan Lennard Struff,6-3 6-4,29,43,1688,1069
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Alexander Blockx,Mariano Navone,6-3 6-4,32,44,1396,1066
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Martin Landaluce,Matteo Arnaldi,6-4 4-6 6-4,67,34,922,1349
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Arthur Fery,James Duckworth,6-4 2-6 7-6(4),37,86,1285,743
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Tommy Paul,Hubert Hurkacz,6-4 6-7(3) 6-3,24,69,2075,915
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Jiri Lehecka,Matteo Berrettini,6-4 6-7(3) 6-3,14,42,2470,1085
+Cincinnati Masters,ATP 1000,2026/08/15,Hard,R64,3,Rafael Jodar,Denis Shapovalov,7-5 4-6 7-5,11,48,2621,1045
 Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Arthur Fils,Yannick Hanfmann,7-6(5) 6-1,21,55,2140,986
 Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Alexander Zverev,Cameron Norrie,3-6 6-3 6-3,3,35,8090,1345
 Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Christopher O'connell,Casper Ruud,7-5 1-2 RET,129,17,491,2385
@@ -2045,92 +2045,92 @@ Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Nuno Borges,Francisco Cerundol
 Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Taylor Fritz,Alex Michelsen,6-3 6-4,9,41,3375,1090
 Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Lorenzo Musetti,Daniel Altmaier,6-4 6-2,15,65,2415,944
 Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Juan Manuel Cerundolo,Arthur Rinderknech,4-6 7-6(3) 7-6(5),51,28,1006,1723
-Cincinnati Masters,ATP 1000,2026/08/17,Hard,R64,3,Andrey Rublev,Pablo Carreno Busta,7-6(5) 6-1,18,72,2230,885
-Cincinnati Masters,ATP 1000,2026/08/17,Hard,R64,3,Learner Tien,Sebastian Baez,6-3 7-6(4),12,53,2545,1005
-Cincinnati Masters,ATP 1000,2026/08/17,Hard,R64,3,Brandon Nakashima,Aleksandar Kovacevic,6-2 7-5,22,96,2135,673
-Cincinnati Masters,ATP 1000,2026/08/17,Hard,R64,3,Adam Walton,Ignacio Buse,6-4 6-3,98,36,670,1335
-Cincinnati Masters,ATP 1000,2026/08/17,Hard,R64,3,Daniel Merida,Zizou Bergs,6-3 6-2,40,33,1117,1365
-Cincinnati Masters,ATP 1000,2026/08/17,Hard,R64,3,Jaime Faria,Ben Shelton,6-4 6-4,79,6,762,3670
+Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Andrey Rublev,Pablo Carreno Busta,7-6(5) 6-1,18,72,2230,885
+Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Learner Tien,Sebastian Baez,6-3 7-6(4),12,53,2545,1005
+Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Brandon Nakashima,Aleksandar Kovacevic,6-2 7-5,22,96,2135,673
+Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Adam Walton,Ignacio Buse,6-4 6-3,98,36,670,1335
+Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Daniel Merida,Zizou Bergs,6-3 6-2,40,33,1117,1365
+Cincinnati Masters,ATP 1000,2026/08/16,Hard,R64,3,Jaime Faria,Ben Shelton,6-4 6-4,79,6,762,3670
 Cincinnati Masters,ATP 1000,2026/08/17,Hard,R64,3,Frances Tiafoe,Lorenzo Sonego,6-3 6-4,23,88,2130,718
 Cincinnati Masters,ATP 1000,2026/08/17,Hard,R32,3,Thiago Agustin Tirante,Martin Landaluce,7-6(5) 7-6(4),50,67,1011,922
 Cincinnati Masters,ATP 1000,2026/08/17,Hard,R32,3,Flavio Cobolli,Alexander Blockx,7-5 4-6 7-5,10,32,3330,1396
-Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Alex De Minaur,Arthur Fery,7-5 7-6(3),8,37,3560,1285
-Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Rafael Jodar,Alejandro Tabilo,6-2 6-1,11,29,2621,1688
-Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Alexander Zverev,Terence Atmane,7-6(4) 7-6(6),3,45,8090,1057
-Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Jakub Mensik,Rinky Hijikata,6-3 6-4,16,95,2395,673
+Cincinnati Masters,ATP 1000,2026/08/17,Hard,R32,3,Alex De Minaur,Arthur Fery,7-5 7-6(3),8,37,3560,1285
+Cincinnati Masters,ATP 1000,2026/08/17,Hard,R32,3,Rafael Jodar,Alejandro Tabilo,6-2 6-1,11,29,2621,1688
+Cincinnati Masters,ATP 1000,2026/08/17,Hard,R32,3,Alexander Zverev,Terence Atmane,7-6(4) 7-6(6),3,45,8090,1057
+Cincinnati Masters,ATP 1000,2026/08/17,Hard,R32,3,Jakub Mensik,Rinky Hijikata,6-3 6-4,16,95,2395,673
 Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Arthur Fils,Jiri Lehecka,6-1 6-7(7) 6-3,21,14,2140,2470
 Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Tommy Paul,Adolfo Daniel Vallejo,3-6 6-3 6-4,24,70,2075,914
 Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Nuno Borges,Andrey Rublev,6-3 6-4,47,18,1045,2230
 Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Taylor Fritz,Daniel Merida,6-3 6-4,9,40,3375,1117
 Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Lorenzo Musetti,Michael Zheng,6-1 6-3,15,110,2415,595
-Cincinnati Masters,ATP 1000,2026/08/19,Hard,R32,3,Brandon Nakashima,Daniil Medvedev,6-7(3) 7-6(4) 6-1,22,7,2135,3580
-Cincinnati Masters,ATP 1000,2026/08/19,Hard,R32,3,Jaime Faria,Adam Walton,4-6 6-4 7-6(3),79,98,762,670
-Cincinnati Masters,ATP 1000,2026/08/19,Hard,R32,3,Felix Auger Aliassime,Juan Manuel Cerundolo,7-5 6-1,4,51,4740,1006
+Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Brandon Nakashima,Daniil Medvedev,6-7(3) 7-6(4) 6-1,22,7,2135,3580
+Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Jaime Faria,Adam Walton,4-6 6-4 7-6(3),79,98,762,670
+Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Felix Auger Aliassime,Juan Manuel Cerundolo,7-5 6-1,4,51,4740,1006
 Cincinnati Masters,ATP 1000,2026/08/19,Hard,R32,3,Frances Tiafoe,Learner Tien,6-4 4-6 6-4,23,12,2130,2545
-Cincinnati Masters,ATP 1000,2026/08/19,Hard,R32,3,Christopher O'connell,Joao Fonseca,W/O,129,26,491,1800
+Cincinnati Masters,ATP 1000,2026/08/18,Hard,R32,3,Christopher O'connell,Joao Fonseca,W/O,129,26,491,1800
 Cincinnati Masters,ATP 1000,2026/08/19,Hard,R16,3,Flavio Cobolli,Rafael Jodar,4-6 7-6(3) 6-3,10,11,3330,2621
 Cincinnati Masters,ATP 1000,2026/08/19,Hard,R16,3,Thiago Agustin Tirante,Jakub Mensik,5-7 6-4 6-4,50,16,1011,2395
-Cincinnati Masters,ATP 1000,2026/08/20,Hard,R16,3,Tommy Paul,Alexander Zverev,4-6 7-6(6) 6-4,24,3,2075,8090
-Cincinnati Masters,ATP 1000,2026/08/20,Hard,R16,3,Arthur Fils,Alex De Minaur,6-3 6-4,21,8,2140,3560
-Cincinnati Masters,ATP 1000,2026/08/20,Hard,R16,3,Brandon Nakashima,Nuno Borges,6-3 6-7(5) 6-3,22,47,2135,1045
+Cincinnati Masters,ATP 1000,2026/08/19,Hard,R16,3,Tommy Paul,Alexander Zverev,4-6 7-6(6) 6-4,24,3,2075,8090
+Cincinnati Masters,ATP 1000,2026/08/19,Hard,R16,3,Arthur Fils,Alex De Minaur,6-3 6-4,21,8,2140,3560
+Cincinnati Masters,ATP 1000,2026/08/19,Hard,R16,3,Brandon Nakashima,Nuno Borges,6-3 6-7(5) 6-3,22,47,2135,1045
 Cincinnati Masters,ATP 1000,2026/08/20,Hard,R16,3,Lorenzo Musetti,Jaime Faria,7-5 6-2,15,79,2415,762
 Cincinnati Masters,ATP 1000,2026/08/20,Hard,R16,3,Frances Tiafoe,Felix Auger Aliassime,6-3 6-4,23,4,2130,4740
 Cincinnati Masters,ATP 1000,2026/08/20,Hard,R16,3,Taylor Fritz,Christopher O'connell,6-4 6-3,9,129,3375,491
-Cincinnati Masters,ATP 1000,2026/08/21,Hard,QF,3,Flavio Cobolli,Tommy Paul,2-6 6-3 6-4,10,24,3330,2075
-Cincinnati Masters,ATP 1000,2026/08/22,Hard,QF,3,Arthur Fils,Thiago Agustin Tirante,6-3 6-2,21,50,2140,1011
-Cincinnati Masters,ATP 1000,2026/08/22,Hard,QF,3,Brandon Nakashima,Taylor Fritz,7-6(9) 4-6 6-3,22,9,2135,3375
-Cincinnati Masters,ATP 1000,2026/08/22,Hard,QF,3,Frances Tiafoe,Lorenzo Musetti,7-6(2) 7-5,23,15,2130,2415
+Cincinnati Masters,ATP 1000,2026/08/20,Hard,QF,3,Flavio Cobolli,Tommy Paul,2-6 6-3 6-4,10,24,3330,2075
+Cincinnati Masters,ATP 1000,2026/08/21,Hard,QF,3,Arthur Fils,Thiago Agustin Tirante,6-3 6-2,21,50,2140,1011
+Cincinnati Masters,ATP 1000,2026/08/21,Hard,QF,3,Brandon Nakashima,Taylor Fritz,7-6(9) 4-6 6-3,22,9,2135,3375
+Cincinnati Masters,ATP 1000,2026/08/21,Hard,QF,3,Frances Tiafoe,Lorenzo Musetti,7-6(2) 7-5,23,15,2130,2415
 Cincinnati Masters,ATP 1000,2026/08/22,Hard,SF,3,Arthur Fils,Flavio Cobolli,6-3 6-4,21,10,2140,3330
-Cincinnati Masters,ATP 1000,2026/08/23,Hard,SF,3,Frances Tiafoe,Brandon Nakashima,7-5 6-3,23,22,2130,2135
-Cincinnati Masters,ATP 1000,2026/08/24,Hard,F,3,Arthur Fils,Frances Tiafoe,6-3 1-6 6-0,21,23,2140,2130
+Cincinnati Masters,ATP 1000,2026/08/22,Hard,SF,3,Frances Tiafoe,Brandon Nakashima,7-5 6-3,23,22,2130,2135
+Cincinnati Masters,ATP 1000,2026/08/23,Hard,F,3,Arthur Fils,Frances Tiafoe,6-3 1-6 6-0,21,23,2140,2130
 Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Rinky Hijikata,Darwin Blanch,6-4 7-6(2),85,241,709,232
-Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Mattia Bellucci,Martin Landaluce,6-4 6-7(3) 6-1,96,65,656,922
-Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Jenson Brooksby,Giovanni Mpetshi Perricard,6-3 6-2,73,104,800,600
-Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Francisco Comesana,Yibing Wu,6-3 6-4,123,113,503,551
-Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Miomir Kecmanovic,Sho Shimabukuro,6-4 6-3,64,87,925,705
-Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Adolfo Daniel Vallejo,Pablo Carreno Busta,6-4 3-0 RET,61,66,948,899
+Winston-Salem,ATP 250,2026/08/23,Hard,R64,3,Mattia Bellucci,Martin Landaluce,6-4 6-7(3) 6-1,96,65,656,922
+Winston-Salem,ATP 250,2026/08/23,Hard,R64,3,Jenson Brooksby,Giovanni Mpetshi Perricard,6-3 6-2,73,104,800,600
+Winston-Salem,ATP 250,2026/08/23,Hard,R64,3,Francisco Comesana,Yibing Wu,6-3 6-4,123,113,503,551
+Winston-Salem,ATP 250,2026/08/23,Hard,R64,3,Miomir Kecmanovic,Sho Shimabukuro,6-4 6-3,64,87,925,705
+Winston-Salem,ATP 250,2026/08/23,Hard,R64,3,Adolfo Daniel Vallejo,Pablo Carreno Busta,6-4 3-0 RET,61,66,948,899
 Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,James Duckworth,Quinn Vandecasteele,6-2 6-1,79,456,763,102
 Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Dhakshineswar Suresh,Marcos Giron,6-3 7-5,394,77,124,765
-Winston-Salem,ATP 250,2026/08/25,Hard,R64,3,Mees Rottgering,Jan Choinski,7-5 2-6 6-4,389,75,127,773
-Winston-Salem,ATP 250,2026/08/25,Hard,R64,3,Benjamin Bonzi,Kamil Majchrzak,6-4 7-6(7),109,72,572,827
-Winston-Salem,ATP 250,2026/08/25,Hard,R64,3,Martin Damm,Abdullah Shelbayh,6-4 7-6(2),92,256,675,218
-Winston-Salem,ATP 250,2026/08/25,Hard,R64,3,Cruz Hewitt,Sebastian Gorzny,1-6 7-6(3) 6-4,368,760,139,39
-Winston-Salem,ATP 250,2026/08/25,Hard,R64,3,Lorenzo Sonego,Pierre Hugues Herbert,7-6(4) 4-6 6-3,91,288,683,194
-Winston-Salem,ATP 250,2026/08/25,Hard,R64,3,Adam Walton,Jesper De Jong,6-2 6-4,93,99,670,628
-Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Stefanos Tsitsipas,Jenson Brooksby,6-4 7-6(6),53,73,1000,800
+Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Mees Rottgering,Jan Choinski,7-5 2-6 6-4,389,75,127,773
+Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Benjamin Bonzi,Kamil Majchrzak,6-4 7-6(7),109,72,572,827
+Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Martin Damm,Abdullah Shelbayh,6-4 7-6(2),92,256,675,218
+Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Cruz Hewitt,Sebastian Gorzny,1-6 7-6(3) 6-4,368,760,139,39
+Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Lorenzo Sonego,Pierre Hugues Herbert,7-6(4) 4-6 6-3,91,288,683,194
+Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Adam Walton,Jesper De Jong,6-2 6-4,93,99,670,628
+Winston-Salem,ATP 250,2026/08/24,Hard,R32,3,Stefanos Tsitsipas,Jenson Brooksby,6-4 7-6(6),53,73,1000,800
 Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Daniel Altmaier,Francisco Comesana,6-1 7-6(6),57,123,964,503
-Winston-Salem,ATP 250,2026/08/25,Hard,R64,3,Hugo Grenier,Roman Safiullin,7-6(6) 4-6 6-3,255,98,218,634
-Winston-Salem,ATP 250,2026/08/25,Hard,R64,3,Aleksandar Kovacevic,Felix Balshaw,6-4 7-6(4),89,257,690,218
+Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Hugo Grenier,Roman Safiullin,7-6(6) 4-6 6-3,255,98,218,634
+Winston-Salem,ATP 250,2026/08/24,Hard,R64,3,Aleksandar Kovacevic,Felix Balshaw,6-4 7-6(4),89,257,690,218
 Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Luciano Darderi,Mattia Bellucci,2-6 6-4 6-2,22,96,2175,656
 Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Botic Van De Zandschulp,Adolfo Daniel Vallejo,6-2 6-0,71,61,834,948
-Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Arthur Fery,Cruz Hewitt,6-1 7-5,37,368,1253,139
-Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Ignacio Buse,Adam Walton,6-2 5-7 6-3,36,93,1310,670
-Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Juan Manuel Cerundolo,Dhakshineswar Suresh,7-6(10) 6-3,51,394,1040,124
-Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Aleksandar Kovacevic,Luca Van Assche,6-1 7-6(6),89,40,690,1140
-Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Benjamin Bonzi,Quentin Halys,2-6 7-6(5) 6-3,109,52,572,1030
+Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Arthur Fery,Cruz Hewitt,6-1 7-5,37,368,1253,139
+Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Ignacio Buse,Adam Walton,6-2 5-7 6-3,36,93,1310,670
+Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Juan Manuel Cerundolo,Dhakshineswar Suresh,7-6(10) 6-3,51,394,1040,124
+Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Aleksandar Kovacevic,Luca Van Assche,6-1 7-6(6),89,40,690,1140
+Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Benjamin Bonzi,Quentin Halys,2-6 7-6(5) 6-3,109,52,572,1030
 Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Lorenzo Sonego,Adrian Mannarino,6-1 7-6(5),91,67,683,895
-Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Martin Damm,Daniil Medvedev,7-5 6-3,92,8,675,3580
-Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Rinky Hijikata,Raphael Collignon,3-6 7-6(7) 7-6(5),85,38,709,1207
-Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,James Duckworth,Mariano Navone,6-3 7-6(5),79,48,763,1065
+Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Martin Damm,Daniil Medvedev,7-5 6-3,92,8,675,3580
+Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Rinky Hijikata,Raphael Collignon,3-6 7-6(7) 7-6(5),85,38,709,1207
+Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,James Duckworth,Mariano Navone,6-3 7-6(5),79,48,763,1065
 Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Sebastian Baez,Hugo Grenier,7-5 7-6(2),50,255,1044,218
-Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Mees Rottgering,Tomas Machac,6-2 7-6(1),389,58,127,960
+Winston-Salem,ATP 250,2026/08/25,Hard,R32,3,Mees Rottgering,Tomas Machac,6-2 7-6(1),389,58,127,960
 Winston-Salem,ATP 250,2026/08/26,Hard,R32,3,Fabian Marozsan,Miomir Kecmanovic,6-3 6-4,63,64,930,925
 Winston-Salem,ATP 250,2026/08/26,Hard,R16,3,Botic Van De Zandschulp,Luciano Darderi,6-1 6-0,71,22,834,2175
 Winston-Salem,ATP 250,2026/08/26,Hard,R16,3,Benjamin Bonzi,Rinky Hijikata,6-1 6-1,109,85,572,709
-Winston-Salem,ATP 250,2026/08/27,Hard,R16,3,Aleksandar Kovacevic,Stefanos Tsitsipas,6-3 7-6(1),89,53,690,1000
-Winston-Salem,ATP 250,2026/08/27,Hard,R16,3,Ignacio Buse,Daniel Altmaier,7-6(5) 7-5,36,57,1310,964
-Winston-Salem,ATP 250,2026/08/27,Hard,R16,3,Arthur Fery,Mees Rottgering,6-3 6-3,37,389,1253,127
-Winston-Salem,ATP 250,2026/08/27,Hard,R16,3,Juan Manuel Cerundolo,Sebastian Baez,6-2 4-0 RET,51,50,1040,1044
-Winston-Salem,ATP 250,2026/08/27,Hard,R16,3,James Duckworth,Lorenzo Sonego,7-5 6-3,79,91,763,683
+Winston-Salem,ATP 250,2026/08/26,Hard,R16,3,Aleksandar Kovacevic,Stefanos Tsitsipas,6-3 7-6(1),89,53,690,1000
+Winston-Salem,ATP 250,2026/08/26,Hard,R16,3,Ignacio Buse,Daniel Altmaier,7-6(5) 7-5,36,57,1310,964
+Winston-Salem,ATP 250,2026/08/26,Hard,R16,3,Arthur Fery,Mees Rottgering,6-3 6-3,37,389,1253,127
+Winston-Salem,ATP 250,2026/08/26,Hard,R16,3,Juan Manuel Cerundolo,Sebastian Baez,6-2 4-0 RET,51,50,1040,1044
+Winston-Salem,ATP 250,2026/08/26,Hard,R16,3,James Duckworth,Lorenzo Sonego,7-5 6-3,79,91,763,683
 Winston-Salem,ATP 250,2026/08/27,Hard,R16,3,Fabian Marozsan,Martin Damm,2-6 6-3 6-3,63,92,930,675
 Winston-Salem,ATP 250,2026/08/27,Hard,QF,3,Benjamin Bonzi,Botic Van De Zandschulp,7-6(5) 6-4,109,71,572,834
-Winston-Salem,ATP 250,2026/08/28,Hard,QF,3,Ignacio Buse,Juan Manuel Cerundolo,7-6(4) 4-6 6-2,36,51,1310,1040
+Winston-Salem,ATP 250,2026/08/27,Hard,QF,3,Ignacio Buse,Juan Manuel Cerundolo,7-6(4) 4-6 6-2,36,51,1310,1040
 Winston-Salem,ATP 250,2026/08/28,Hard,QF,3,Arthur Fery,Aleksandar Kovacevic,3-6 7-5 6-3,37,89,1253,690
 Winston-Salem,ATP 250,2026/08/28,Hard,QF,3,James Duckworth,Fabian Marozsan,6-7(4) 6-2 6-4,79,63,763,930
-Winston-Salem,ATP 250,2026/08/29,Hard,SF,3,Ignacio Buse,Benjamin Bonzi,6-2 4-6 6-1,36,109,1310,572
-Winston-Salem,ATP 250,2026/08/29,Hard,SF,3,Arthur Fery,James Duckworth,6-4 1-2 RET,37,79,1253,763
-Winston-Salem,ATP 250,2026/08/30,Hard,F,3,Ignacio Buse,Arthur Fery,6-3 6-2,36,37,1310,1253
-Us Open,Grand Slam,2026/09/01,Hard,R128,5,Alexander Zverev,Lorenzo Sonego,6-4 3-6 6-7(7) 7-5 6-4,2,89,7790,698
+Winston-Salem,ATP 250,2026/08/28,Hard,SF,3,Ignacio Buse,Benjamin Bonzi,6-2 4-6 6-1,36,109,1310,572
+Winston-Salem,ATP 250,2026/08/28,Hard,SF,3,Arthur Fery,James Duckworth,6-4 1-2 RET,37,79,1253,763
+Winston-Salem,ATP 250,2026/08/29,Hard,F,3,Ignacio Buse,Arthur Fery,6-3 6-2,36,37,1310,1253
+Us Open,Grand Slam,2026/09/02,Hard,R128,5,Alexander Zverev,Lorenzo Sonego,6-4 3-6 6-7(7) 7-5 6-4,2,89,7790,698
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Quentin Halys,Facundo Diaz Acosta,6-4 7-5 6-7(7) 6-1,52,82,1030,732
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Alexei Popyrin,Grigor Dimitrov,3-6 6-3 6-2 6-4,130,137,458,432
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Alejandro Tabilo,Yannick Hanfmann,6-3 6-2 6-7(7) 6-3,28,54,1688,991
@@ -2169,7 +2169,7 @@ Us Open,Grand Slam,2026/08/30,Hard,R128,5,Arthur Rinderknech,Sho Shimabukuro,6-7
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Valentin Vacherot,Aleksandar Kovacevic,6-2 6-3 7-5,23,84,2168,730
 Us Open,Grand Slam,2026/08/30,Hard,R128,5,Kamil Majchrzak,Hamad Medjedovic,6-3 6-3 6-3,73,79,827,764
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Rei Sakamoto,Aleksandar Vukic,6-4 6-7(5) 6-4 3-6 6-4,157,96,357,659
-Us Open,Grand Slam,2026/08/31,Hard,R128,5,Frances Tiafoe,Martin Damm,6-4 4-6 3-6 6-3 6-4,12,90,2680,697
+Us Open,Grand Slam,2026/09/01,Hard,R128,5,Frances Tiafoe,Martin Damm,6-4 4-6 3-6 6-3 6-4,12,90,2680,697
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Brandon Nakashima,Sebastian Baez,6-2 6-1 6-0,17,51,2485,1044
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Alex Michelsen,Federico Cina,6-4 6-1 6-0,46,181,1070,312
 Us Open,Grand Slam,2026/08/30,Hard,R128,5,Daniel Merida,Marton Fucsovics,6-4 6-4 6-2,39,122,1157,510
@@ -2186,15 +2186,15 @@ Us Open,Grand Slam,2026/08/30,Hard,R128,5,Jiri Lehecka,Pablo Carreno Busta,6-1 7
 Us Open,Grand Slam,2026/08/30,Hard,R128,5,Toby Samuel,Tomas Machac,6-2 6-3 6-2,110,58,567,960
 Us Open,Grand Slam,2026/08/30,Hard,R128,5,Lloyd Harris,Jack Kennedy,6-4 6-2 6-2,139,394,428,129
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Stefanos Tsitsipas,Arthur Fils,4-6 7-6(3) 6-1 6-4,53,11,1015,3140
-Us Open,Grand Slam,2026/08/30,Hard,R128,5,Alexander Bublik,J.J. Wolf,6-4 6-2 3-6 6-1,16,253,2525,225
+Us Open,Grand Slam,2026/08/31,Hard,R128,5,Alexander Bublik,J.J. Wolf,6-4 6-2 3-6 6-1,16,253,2525,225
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Adrian Mannarino,Thiago Agustin Tirante,4-6 3-6 6-3 6-3 6-3,67,42,895,1125
-Us Open,Grand Slam,2026/08/30,Hard,R128,5,Dino Prizmic,Aleksandr Shevchenko,2-6 6-3 6-3 5-7 7-5,102,98,618,655
+Us Open,Grand Slam,2026/08/30,Hard,R128,5,Dino Prizmic,Alexander Shevchenko,2-6 6-3 6-3 5-7 7-5,102,98,618,655
 Us Open,Grand Slam,2026/08/30,Hard,R128,5,Tommy Paul,Coleman Wong,6-7(3) 6-1 6-3 6-3,21,94,2225,668
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,James Duckworth,Matteo Arnaldi,5-7 6-3 6-2 7-6(8),71,36,853,1349
 Us Open,Grand Slam,2026/08/30,Hard,R128,5,Yibing Wu,Adam Walton,7-6(2) 6-2 7-5,113,93,551,670
 Us Open,Grand Slam,2026/08/30,Hard,R128,5,Jaime Faria,Jenson Brooksby,6-3 7-6(4) 4-6 1-6 6-2,72,74,847,803
 Us Open,Grand Slam,2026/08/31,Hard,R128,5,Carlos Alcaraz,Roman Safiullin,6-4 6-4 6-4,3,99,7160,634
-Us Open,Grand Slam,2026/09/03,Hard,R64,5,Alexander Zverev,Quentin Halys,6-4 4-6 7-6(3) 6-7(3) 6-3,2,52,7790,1030
+Us Open,Grand Slam,2026/09/04,Hard,R64,5,Alexander Zverev,Quentin Halys,6-4 4-6 7-6(3) 6-7(3) 6-3,2,52,7790,1030
 Us Open,Grand Slam,2026/09/03,Hard,R64,5,Alejandro Tabilo,Alexei Popyrin,2-6 7-6(4) 7-6(3) 6-2,28,130,1688,458
 Us Open,Grand Slam,2026/09/03,Hard,R64,5,Luciano Darderi,Dalibor Svrcina,6-3 6-7(5) 6-4 6-4,22,134,2175,445
 Us Open,Grand Slam,2026/09/03,Hard,R64,5,Dane Sweeny,Lorenzo Musetti,3-6 6-1 6-2 6-2,123,14,506,2605
@@ -2225,24 +2225,24 @@ Us Open,Grand Slam,2026/09/02,Hard,R64,5,Stefanos Tsitsipas,Lloyd Harris,6-7(1) 
 Us Open,Grand Slam,2026/09/02,Hard,R64,5,Alexander Bublik,Adrian Mannarino,6-3 6-1 6-1,16,67,2525,895
 Us Open,Grand Slam,2026/09/02,Hard,R64,5,Tommy Paul,Dino Prizmic,6-2 6-3 5-7 6-4,21,102,2225,618
 Us Open,Grand Slam,2026/09/02,Hard,R64,5,Yibing Wu,James Duckworth,7-5 6-3 6-1,113,71,551,853
-Us Open,Grand Slam,2026/09/02,Hard,R64,5,Carlos Alcaraz,Jaime Faria,4-6 6-0 6-3 6-2,3,72,7160,847
-Us Open,Grand Slam,2026/09/05,Hard,R32,5,Alexander Zverev,Alejandro Tabilo,6-2 7-6(2) 6-2,2,28,7790,1688
+Us Open,Grand Slam,2026/09/03,Hard,R64,5,Carlos Alcaraz,Jaime Faria,4-6 6-0 6-3 6-2,3,72,7160,847
+Us Open,Grand Slam,2026/09/06,Hard,R32,5,Alexander Zverev,Alejandro Tabilo,6-2 7-6(2) 6-2,2,28,7790,1688
 Us Open,Grand Slam,2026/09/05,Hard,R32,5,Luciano Darderi,Dane Sweeny,6-4 6-3 6-3,22,123,2175,506
 Us Open,Grand Slam,2026/09/05,Hard,R32,5,Arthur Gea,Michael Zheng,7-6(7) 3-6 4-6 6-3 6-2,87,107,709,590
 Us Open,Grand Slam,2026/09/05,Hard,R32,5,Botic Van De Zandschulp,Zizou Bergs,3-6 7-6(3) 4-6 7-6(6) 6-3,70,37,868,1345
 Us Open,Grand Slam,2026/09/05,Hard,R32,5,Karen Khachanov,Benjamin Bonzi,6-3 6-2 6-4,50,97,1050,656
-Us Open,Grand Slam,2026/09/05,Hard,R32,5,Learner Tien,Jakub Mensik,6-3 1-6 6-7(2) 6-3 6-4,15,18,2565,2445
+Us Open,Grand Slam,2026/09/06,Hard,R32,5,Learner Tien,Jakub Mensik,6-3 1-6 6-7(2) 6-3 6-4,15,18,2565,2445
 Us Open,Grand Slam,2026/09/05,Hard,R32,5,Francisco Cerundolo,Taylor Fritz,3-6 4-6 6-3 6-4 6-4,25,10,1980,3475
 Us Open,Grand Slam,2026/09/05,Hard,R32,5,Alexander Blockx,Flavio Cobolli,6-7(4) 6-3 6-0 6-3,34,6,1396,3720
 Us Open,Grand Slam,2026/09/04,Hard,R32,5,Daniil Medvedev,Arthur Rinderknech,6-4 6-4 6-4,8,29,3580,1683
 Us Open,Grand Slam,2026/09/04,Hard,R32,5,Frances Tiafoe,Valentin Vacherot,6-4 6-2 6-4,12,23,2680,2168
 Us Open,Grand Slam,2026/09/04,Hard,R32,5,Alex Michelsen,Daniel Merida,7-6(5) 6-4 6-3,46,39,1070,1157
 Us Open,Grand Slam,2026/09/04,Hard,R32,5,Tomas Martin Etcheverry,Mariano Navone,6-4 6-4 6-3,32,49,1440,1065
-Us Open,Grand Slam,2026/09/04,Hard,R32,5,Ben Shelton,Denis Shapovalov,7-6(3) 6-7(5) 6-3 6-4,9,48,3480,1065
+Us Open,Grand Slam,2026/09/05,Hard,R32,5,Ben Shelton,Denis Shapovalov,7-6(3) 6-7(5) 6-3 6-4,9,48,3480,1065
 Us Open,Grand Slam,2026/09/04,Hard,R32,5,Stefanos Tsitsipas,Jiri Lehecka,2-6 6-1 7-6(3) 6-1,53,19,1015,2420
 Us Open,Grand Slam,2026/09/04,Hard,R32,5,Tommy Paul,Alexander Bublik,6-4 3-6 6-7(4) 6-1 6-3,21,16,2225,2525
 Us Open,Grand Slam,2026/09/04,Hard,R32,5,Carlos Alcaraz,Yibing Wu,6-3 6-4 6-1,3,113,7160,551
-Us Open,Grand Slam,2026/09/07,Hard,R16,5,Alexander Zverev,Luciano Darderi,6-2 6-2 7-6(3),2,22,7790,2175
+Us Open,Grand Slam,2026/09/08,Hard,R16,5,Alexander Zverev,Luciano Darderi,6-2 6-2 7-6(3),2,22,7790,2175
 Us Open,Grand Slam,2026/09/07,Hard,R16,5,Botic Van De Zandschulp,Arthur Gea,3-6 6-7(0) 7-6(7) 7-6(3) 6-4,70,87,868,709
 Us Open,Grand Slam,2026/09/07,Hard,R16,5,Karen Khachanov,Learner Tien,7-5 4-6 6-7(6) 6-1 6-4,50,15,1050,2565
 Us Open,Grand Slam,2026/09/07,Hard,R16,5,Alexander Blockx,Francisco Cerundolo,6-3 4-6 7-5 7-5,34,25,1396,1980
@@ -2250,10 +2250,10 @@ Us Open,Grand Slam,2026/09/06,Hard,R16,5,Frances Tiafoe,Daniil Medvedev,7-6(1) 6
 Us Open,Grand Slam,2026/09/06,Hard,R16,5,Alex Michelsen,Tomas Martin Etcheverry,7-6(6) 6-4 6-4,46,32,1070,1440
 Us Open,Grand Slam,2026/09/06,Hard,R16,5,Ben Shelton,Stefanos Tsitsipas,6-2 6-3 6-4,9,53,3480,1015
 Us Open,Grand Slam,2026/09/06,Hard,R16,5,Carlos Alcaraz,Tommy Paul,6-4 6-3 6-4,3,21,7160,2225
-Us Open,Grand Slam,2026/09/09,Hard,QF,5,Alexander Zverev,Botic Van De Zandschulp,6-2 7-5 6-1,2,70,7790,868
+Us Open,Grand Slam,2026/09/10,Hard,QF,5,Alexander Zverev,Botic Van De Zandschulp,6-2 7-5 6-1,2,70,7790,868
 Us Open,Grand Slam,2026/09/09,Hard,QF,5,Karen Khachanov,Alexander Blockx,6-2 7-5 3-2 RET,50,34,1050,1396
 Us Open,Grand Slam,2026/09/08,Hard,QF,5,Frances Tiafoe,Alex Michelsen,5-7 3-6 7-5 6-3 7-6(6),12,46,2680,1070
-Us Open,Grand Slam,2026/09/08,Hard,QF,5,Ben Shelton,Carlos Alcaraz,6-7(5) 6-1 6-3 1-6 7-6(7),9,3,3480,7160
+Us Open,Grand Slam,2026/09/09,Hard,QF,5,Ben Shelton,Carlos Alcaraz,6-7(5) 6-1 6-3 1-6 7-6(7),9,3,3480,7160
 Us Open,Grand Slam,2026/09/11,Hard,SF,5,Alexander Zverev,Karen Khachanov,6-3 7-6(7) 7-6(6),2,50,7790,1050
 Us Open,Grand Slam,2026/09/11,Hard,SF,5,Ben Shelton,Frances Tiafoe,4-6 6-3 6-3 7-5,9,12,3480,2680
 Us Open,Grand Slam,2026/09/13,Hard,F,5,Alexander Zverev,Ben Shelton,6-3 7-6(2) 5-7 6-2,2,9,7790,3480
@@ -2299,9 +2299,9 @@ Davis Cup Wg1 R1: Bra Vs Sui,D,2026/09/18,Hard,RR,3,Joao Fonseca,Dominic Stricke
 Davis Cup Wg1 R1: Bra Vs Sui,D,2026/09/18,Hard,RR,3,Gustavo Heide,Stan Wawrinka,4-6 7-6(4) 6-4,123,134,503,436
 Davis Cup Wg1 R1: Bra Vs Sui,D,2026/09/19,Hard,RR,3,Remy Bertola,Matheus Pucinelli De Almeida,3-6 6-4 [10-8],187,249,292,223
 Davis Cup Wg1 R1: Per Vs Par,D,2026/09/18,Clay,RR,3,Ignacio Buse,Hernando Jose Escurra Isnardi,7-6(4) 4-6 7-5,35,2151,1460,1
-Davis Cup Wg1 R1: Per Vs Par,D,2026/09/18,Clay,RR,3,Juan Pablo Varillas,Adolfo Daniel Vallejo,5-7 7-6(6) 6-3,190,58,288,939
+Davis Cup Wg1 R1: Per Vs Par,D,2026/09/19,Clay,RR,3,Juan Pablo Varillas,Adolfo Daniel Vallejo,5-7 7-6(6) 6-3,190,58,288,939
 Davis Cup Wg1 R1: Per Vs Par,D,2026/09/19,Clay,RR,3,Adolfo Daniel Vallejo,Ignacio Buse,5-7 7-5 7-6(3),58,35,939,1460
-Davis Cup Wg1 R1: Per Vs Par,D,2026/09/19,Clay,RR,3,Juan Pablo Varillas,Hernando Jose Escurra Isnardi,6-2 6-4,190,2151,288,1
+Davis Cup Wg1 R1: Per Vs Par,D,2026/09/20,Clay,RR,3,Juan Pablo Varillas,Hernando Jose Escurra Isnardi,6-2 6-4,190,2151,288,1
 Davis Cup Wg1 R1: Nzl Vs Jpn,D,2026/09/19,Hard,RR,3,Rei Sakamoto,Anton Shepp,7-5 6-4,135,500,429,90
 Davis Cup Wg1 R1: Nzl Vs Jpn,D,2026/09/19,Hard,RR,3,Sho Shimabukuro,James Watt,3-6 6-3 6-4,96,938,640,23
 Davis Cup Wg1 R1: Nzl Vs Jpn,D,2026/09/20,Hard,RR,3,Sho Shimabukuro,Anton Shepp,6-3 6-3,96,500,640,90
@@ -2325,9 +2325,9 @@ Davis Cup Wg1 R1: Arg Vs Tur,D,2026/09/20,Hard,RR,3,Francisco Cerundolo,Mert Alk
 Davis Cup Wg2 R1: Ina Vs Rou,D,2026/09/18,Hard,RR,3,Cezar Cretu,Gunawan Trismuwantara,6-2 6-4,271,2202,203,1
 Davis Cup Wg2 R1: Ina Vs Rou,D,2026/09/18,Hard,RR,3,Radu Mihai Papoe,Rafalentino Ali Da Costa,6-7(5) 6-1 6-2,315,1608,171,3
 Davis Cup Wg2 R1: Ina Vs Rou,D,2026/09/19,Hard,RR,3,Gabriel Ghetu,Lucky Candra Kurniawan,7-6(2) 7-6(1),561,2081,71,1
-Davis Cup Wg2 R1: Kaz Vs Tha,D,2026/09/18,Hard,RR,3,Aleksandr Shevchenko,Maximus Jones,6-4 1-6 7-5,93,463,655,101
+Davis Cup Wg2 R1: Kaz Vs Tha,D,2026/09/18,Hard,RR,3,Alexander Shevchenko,Maximus Jones,6-4 1-6 7-5,93,463,655,101
 Davis Cup Wg2 R1: Kaz Vs Tha,D,2026/09/18,Hard,RR,3,Timofey Skatov,Kasidit Samrej,6-4 7-6(4),198,387,280,132
-Davis Cup Wg2 R1: Kaz Vs Tha,D,2026/09/19,Hard,RR,3,Kasidit Samrej,Aleksandr Shevchenko,1-6 6-2 6-3,387,93,132,655
+Davis Cup Wg2 R1: Kaz Vs Tha,D,2026/09/19,Hard,RR,3,Kasidit Samrej,Alexander Shevchenko,1-6 6-2 6-3,387,93,132,655
 Davis Cup Wg2 R1: Kaz Vs Tha,D,2026/09/19,Hard,RR,3,Timofey Skatov,Maximus Jones,6-4 4-6 6-4,198,463,280,101
 Davis Cup Wg2 R1: Tun Vs Pak,D,2026/09/18,Hard,RR,3,Aziz Dougaz,Muhammad Shoaib,6-2 6-3,419,928,115,24
 Davis Cup Wg2 R1: Tun Vs Pak,D,2026/09/18,Hard,RR,3,Moez Echargui,Muzammil Murtaza,6-1 6-1,215,1392,259,6
@@ -2341,7 +2341,7 @@ Davis Cup Wg2 R1: Uru Vs Est,D,2026/09/18,Clay,RR,3,Joaquin Aguilar Cardozo,Mark
 Davis Cup Wg2 R1: Uru Vs Est,D,2026/09/18,Clay,RR,3,Franco Roncadelli,Kristjan Tamm,6-4 6-2,261,1095,212,14
 Davis Cup Wg2 R1: Uru Vs Est,D,2026/09/19,Clay,RR,3,Francisco Llanes,Denis Maijorov,6-4 6-2,,,,
 Davis Cup Wg2 R1: Bol Vs Hkg,D,2026/09/18,Clay,RR,3,Hugo Dellien,Fu Wang Choi,6-4 6-1,129,,460,
-Davis Cup Wg2 R1: Bol Vs Hkg,D,2026/09/18,Clay,RR,3,Juan Carlos Prado Angelo,Tsz Fu Wong,6-2 6-1,153,,364,
+Davis Cup Wg2 R1: Bol Vs Hkg,D,2026/09/19,Clay,RR,3,Juan Carlos Prado Angelo,Tsz Fu Wong,6-2 6-1,153,,364,
 Davis Cup Wg2 R1: Bol Vs Hkg,D,2026/09/19,Clay,RR,3,Sin Hang Tam,Boris Arias,1-6 7-6(5) [13-11],,1289,,8
 Davis Cup Wg2 R1: Cyp Vs Ukr,D,2026/09/19,Hard,RR,3,Georgii Kravchenko,Photos Photiades,6-4 6-1,311,1996,178,1
 Davis Cup Wg2 R1: Cyp Vs Ukr,D,2026/09/19,Hard,RR,3,Oleksii Krutykh,Menelaos Efstathiou,6-2 1-6 6-4,443,653,107,53
@@ -2377,7 +2377,7 @@ Chengdu,ATP 250,2026/09/24,Hard,R32,3,Adrian Mannarino,Juncheng Shang,7-6(9) 6-2
 Hangzhou,ATP 250,2026/09/24,Hard,R32,3,Roman Safiullin,Fajing Sun,6-2 6-0,102,314,594,172
 Chengdu,ATP 250,2026/09/24,Hard,R32,3,Lloyd Harris,Aleksandar Kovacevic,6-3 6-4,136,80,428,730
 Chengdu,ATP 250,2026/09/24,Hard,R32,3,Martin Damm,Shintaro Mochizuki,6-1 6-4,106,125,583,478
-Chengdu,ATP 250,2026/09/24,Hard,R32,3,Hubert Hurkacz,Aleksandr Shevchenko,6-3 7-6(10),46,109,1120,568
+Chengdu,ATP 250,2026/09/24,Hard,R32,3,Hubert Hurkacz,Alexander Shevchenko,6-3 7-6(10),46,109,1120,568
 Hangzhou,ATP 250,2026/09/24,Hard,R32,3,Adolfo Daniel Vallejo,Jie Cui,6-1 6-7(2) 6-4,58,456,939,105
 Chengdu,ATP 250,2026/09/24,Hard,R32,3,Juan Manuel Cerundolo,Yi Zhou,6-4 6-3,53,273,986,203
 Hangzhou,ATP 250,2026/09/24,Hard,R32,3,Coleman Wong,Zhizhen Zhang,6-3 6-3,108,168,578,340
@@ -2422,7 +2422,7 @@ Tokyo,ATP 500,2026/09/30,Hard,R32,3,Matteo Arnaldi,Rei Sakamoto,2-6 6-4 6-4,37,1
 Tokyo,ATP 500,2026/09/30,Hard,R32,3,Arthur Fils,Luca Van Assche,6-3 6-2,9,43,3150,1180
 Tokyo,ATP 500,2026/09/30,Hard,R32,3,Alejandro Tabilo,Tommy Paul,6-1 6-2,31,16,1565,2375
 Tokyo,ATP 500,2026/09/30,Hard,R32,3,Valentin Vacherot,Alexander Blockx,7-6(2) 7-6(4),18,28,2250,1787
-Tokyo,ATP 500,2026/09/30,Hard,R32,3,Jiri Lehecka,Zizou Bergs,6-3 6-7(3) 6-3,23,38,2120,1320
+Tokyo,ATP 500,2026/10/01,Hard,R32,3,Jiri Lehecka,Zizou Bergs,6-3 6-7(3) 6-3,23,38,2120,1320
 Beijing,ATP 500,2026/09/30,Hard,R32,3,Arthur Gea,Zhizhen Zhang,6-4 6-3,58,165,918,340
 Beijing,ATP 500,2026/09/30,Hard,R32,3,Karen Khachanov,Felix Auger Aliassime,6-3 6-3,27,5,1800,3890
 Beijing,ATP 500,2026/09/30,Hard,R32,3,Jan Lennard Struff,Thiago Agustin Tirante,6-1 6-4,59,52,909,1010
@@ -2634,7 +2634,7 @@ Brussels,ATP 250,2026/10/22,Hard,R16,3,Zizou Bergs,Damir Dzumhur,6-2 6-4,41,83,1
 Lyon,ATP 250,2026/10/22,Hard,R16,3,Flavio Cobolli,Stan Wawrinka,6-2 6-4,6,140,3640,401
 Lyon,ATP 250,2026/10/22,Hard,R16,3,Brandon Nakashima,Kyrian Jacquet,6-4 6-3,17,85,2375,703
 Almaty,ATP 250,2026/10/22,Hard,R16,3,Alexander Bublik,Fabian Marozsan,W/O,19,64,2275,860
-Brussels,ATP 250,2026/10/20,Hard,R16,3,Arthur Fils,Jaume Munar,W/O,10,51,3325,1010
+Brussels,ATP 250,2026/10/22,Hard,R16,3,Arthur Fils,Jaume Munar,W/O,10,51,3325,1010
 Almaty,ATP 250,2026/10/23,Hard,QF,3,Nikoloz Basilashvili,Adrian Mannarino,6-3 6-1,128,79,453,743
 Almaty,ATP 250,2026/10/23,Hard,QF,3,Stefanos Tsitsipas,James Duckworth,6-3 6-4,39,73,1330,774
 Almaty,ATP 250,2026/10/23,Hard,QF,3,Daniil Medvedev,Terence Atmane,6-4 6-4,5,98,3660,616
